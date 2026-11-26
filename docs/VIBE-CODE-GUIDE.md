@@ -33,11 +33,11 @@ Vibe Code é uma abordagem de desenvolvimento onde você:
 
 ### Vantagens
 
-| Benefício | Descrição |
+| Benefício | Descriçêo |
 |-----------|-----------|
 | **Velocidade** | Crie vídeos complexos em minutos |
-| **Baixa barreira** | Não precisa decorar sintaxe |
-| **Exploração** | Experimente ideias rapidamente |
+| **Baixa barreira** | Nêo precisa decorar sintaxe |
+| **Exploraçêo** | Experimente ideias rapidamente |
 | **Aprendizado** | Aprenda vendo o código gerado |
 
 ### Fluxo de Trabalho
@@ -102,12 +102,12 @@ IDE baseada no VS Code com IA integrada.
 
 ### GitHub Copilot
 
-Extensão para VS Code/IDEs JetBrains.
+Extensêo para VS Code/IDEs JetBrains.
 
 **Vantagens:**
 - Autocomplete em tempo real
 - Chat para perguntas
-- Integração com GitHub
+- Integraçêo com GitHub
 
 ### Windsurf
 
@@ -153,7 +153,7 @@ npm install -g @anthropic-ai/claude-code
 export ANTHROPIC_API_KEY="sua-chave-aqui"
 ```
 
-### 5. Iniciar Sessão
+### 5. Iniciar Sessêo
 
 ```bash
 cd meu-video
@@ -164,7 +164,7 @@ claude
 
 ## Primeiros Passos
 
-### Sessão Exemplo
+### Sessêo Exemplo
 
 ```
 👤 Você: Olá! Quero criar um vídeo simples com texto "Hello World"
@@ -193,7 +193,7 @@ claude
 | O que você quer | Como pedir |
 |-----------------|------------|
 | Criar vídeo | "Crie um vídeo de 10 segundos com..." |
-| Adicionar animação | "Adicione fade in no texto" |
+| Adicionar animaçêo | "Adicione fade in no texto" |
 | Mudar estilo | "Mude a cor de fundo para preto" |
 | Adicionar elemento | "Adicione uma imagem no canto" |
 | Visualizar | "Abra o preview" |
@@ -203,11 +203,11 @@ claude
 
 ## Prompts Úteis
 
-### Criação
+### Criaçêo
 
 ```
-"Crie um vídeo de introdução para YouTube com:
-- Duração: 5 segundos
+"Crie um vídeo de introduçêo para YouTube com:
+- Duraçêo: 5 segundos
 - Logo centralizado com efeito bounce
 - Texto do canal aparecendo abaixo
 - Fundo com gradiente escuro"
@@ -219,7 +219,7 @@ claude
 
 ```
 "Crie um slideshow com 5 imagens, cada uma aparecendo por 3 segundos
-com transição de fade entre elas"
+com transiçêo de fade entre elas"
 ```
 
 ### Animações
@@ -268,7 +268,7 @@ com transição de fade entre elas"
 "Adicione efeito sonoro quando o logo aparecer"
 ```
 
-### Renderização
+### Renderizaçêo
 
 ```
 "Renderize em 4K (3840x2160)"
@@ -489,14 +489,14 @@ export const Particulas = () => {
 ```
 Crie uma intro profissional para YouTube:
 
-1. Duração: 5 segundos (150 frames a 30fps)
-2. Resolução: 1920x1080
+1. Duraçêo: 5 segundos (150 frames a 30fps)
+2. Resoluçêo: 1920x1080
 
 Sequência:
 - 0-1s: Fundo escuro com partículas aparecendo
 - 1-3s: Logo centralizado com bounce (logo.png)
 - 2-4s: Nome do canal "INEMA TDS" aparece abaixo com fade + slide up
-- 3-5s: Tagline "Tecnologia & Inovação" aparece menor
+- 3-5s: Tagline "Tecnologia & Inovaçêo" aparece menor
 
 Estilo:
 - Cores: fundo #0a0a0a, texto com gradiente azul/roxo
@@ -510,8 +510,8 @@ Estilo:
 ```
 Crie um vídeo para Instagram Stories:
 
-1. Resolução: 1080x1920 (vertical)
-2. Duração: 15 segundos
+1. Resoluçêo: 1080x1920 (vertical)
+2. Duraçêo: 15 segundos
 
 Conteúdo:
 - Fundo com gradiente animado (cores mudando suavemente)
@@ -526,14 +526,14 @@ Estilo:
 - Animações suaves
 ```
 
-### Projeto 3: Apresentação Animada
+### Projeto 3: Apresentaçêo Animada
 
 **Prompt Completo:**
 ```
-Crie uma apresentação de slides animada:
+Crie uma apresentaçêo de slides animada:
 
 1. 5 slides, 4 segundos cada
-2. Transição: fade entre slides
+2. Transiçêo: fade entre slides
 
 Slides:
 1. Título "Relatório Anual 2024"
@@ -570,7 +570,7 @@ Passo 5: "Adicione áudio"
 ### 3. Use Referências
 
 ```
-"Faça uma animação no estilo Apple - minimalista,
+"Faça uma animaçêo no estilo Apple - minimalista,
 movimentos suaves, fundo branco"
 ```
 
@@ -613,19 +613,19 @@ Verifique se registrou no Root.tsx:
 "Mostre meu arquivo Root.tsx"
 ```
 
-### Vídeo não renderiza
+### Vídeo nêo renderiza
 
 ```
 "Execute npx remotion render com --log=verbose para ver os erros"
 ```
 
-### Animação muito rápida/lenta
+### Animaçêo muito rápida/lenta
 
 ```
-"Ajuste a duração da animação de [X] para [Y] frames"
+"Ajuste a duraçêo da animaçêo de [X] para [Y] frames"
 ```
 
-### Fonte não carrega
+### Fonte nêo carrega
 
 ```
 "Use @remotion/google-fonts para carregar a fonte [nome]"
@@ -635,7 +635,7 @@ Verifique se registrou no Root.tsx:
 
 ## Recursos Adicionais
 
-- [Documentação Remotion](https://remotion.dev/docs)
+- [Documentaçêo Remotion](https://remotion.dev/docs)
 - [API Reference](https://remotion.dev/api)
 - [Exemplos Oficiais](https://remotion.dev/showcase)
 - [Discord Remotion](https://remotion.dev/discord)

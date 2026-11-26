@@ -17,15 +17,15 @@ Remotion permite criar vídeos usando **React**, **CSS**, **Canvas**, **SVG**, *
 
 ### Por que usar Remotion?
 
-- **Reutilização**: Componentes React podem ser reutilizados em diferentes vídeos
+- **Reutilizaçêo**: Componentes React podem ser reutilizados em diferentes vídeos
 - **Programático**: Use variáveis, loops, APIs e lógica para criar vídeos dinâmicos
 - **Versionamento**: Seu vídeo é código, pode ser versionado com Git
-- **Automação**: Gere milhares de vídeos personalizados automaticamente
+- **Automaçêo**: Gere milhares de vídeos personalizados automaticamente
 - **Tecnologias Web**: Use CSS, animações, fontes, SVG, Canvas, Three.js, etc.
 
 ---
 
-## Instalação
+## Instalaçêo
 
 ### Requisitos
 
@@ -70,7 +70,7 @@ meu-video/
 │   ├── Root.tsx          # Registro das composições
 │   ├── Composition.tsx   # Seu componente de vídeo
 │   └── index.ts
-├── remotion.config.ts    # Configuração do Remotion
+├── remotion.config.ts    # Configuraçêo do Remotion
 └── package.json
 ```
 
@@ -110,7 +110,7 @@ export const MeuVideo = () => {
 };
 ```
 
-#### 2. Registre a composição
+#### 2. Registre a composiçêo
 
 ```tsx
 // src/Root.tsx
@@ -166,7 +166,7 @@ const MeuComponente = () => {
 };
 ```
 
-### Interpolação
+### Interpolaçêo
 
 Use `interpolate()` para animar valores baseado no frame:
 
@@ -179,7 +179,7 @@ const AnimacaoOpacidade = () => {
   // Opacidade vai de 0 a 1 entre os frames 0 e 30
   const opacity = interpolate(frame, [0, 30], [0, 1]);
 
-  // Posição X vai de -100 a 0 entre os frames 0 e 60
+  // Posiçêo X vai de -100 a 0 entre os frames 0 e 60
   const translateX = interpolate(frame, [0, 60], [-100, 0]);
 
   return (
@@ -195,7 +195,7 @@ const AnimacaoOpacidade = () => {
 };
 ```
 
-#### Opções de interpolação
+#### Opções de interpolaçêo
 
 ```tsx
 import { interpolate, Easing } from "remotion";
@@ -209,7 +209,7 @@ const valor = interpolate(
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
 
-    // Easing (curva de animação)
+    // Easing (curva de animaçêo)
     easing: Easing.bezier(0.25, 0.1, 0.25, 1),
   }
 );
@@ -874,7 +874,7 @@ export const TextoComFonte = () => {
 
 ---
 
-## Renderização
+## Renderizaçêo
 
 ### Linha de comando
 
@@ -924,7 +924,7 @@ await renderMedia({
 npm install @remotion/lambda
 ```
 
-Renderize vídeos na nuvem sem servidor. Veja a [documentação do Lambda](https://remotion.dev/docs/lambda).
+Renderize vídeos na nuvem sem servidor. Veja a [documentaçêo do Lambda](https://remotion.dev/docs/lambda).
 
 ---
 
@@ -979,7 +979,7 @@ export const VideoPersonalizado = ({ nome, cor }: z.infer<typeof meuSchema>) => 
   );
 };
 
-// Registrar composição
+// Registrar composiçêo
 <Composition
   id="VideoPersonalizado"
   component={VideoPersonalizado}
@@ -998,7 +998,7 @@ export const VideoPersonalizado = ({ nome, cor }: z.infer<typeof meuSchema>) => 
 Renderizar com props:
 
 ```bash
-npx remotion render VideoPersonalizado --props='{"nome": "João", "cor": "#e74c3c"}'
+npx remotion render VideoPersonalizado --props='{"nome": "Joêo", "cor": "#e74c3c"}'
 ```
 
 ---
@@ -1027,7 +1027,7 @@ const MeuComponente = () => {
 };
 ```
 
-### Organização
+### Organizaçêo
 
 ```
 src/
@@ -1048,7 +1048,7 @@ src/
 
 ## Recursos Adicionais
 
-- **Documentação oficial**: https://remotion.dev/docs
+- **Documentaçêo oficial**: https://remotion.dev/docs
 - **API Reference**: https://remotion.dev/api
 - **Exemplos**: https://remotion.dev/showcase
 - **Discord**: https://remotion.dev/discord
