@@ -55,7 +55,7 @@ const Home: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <div style={container}>
-        <div className="cinematics" style={outer}>
+        <div className="cARCKHÉtics" style={outer}>
           <Player
             component={Main}
             inputProps={inputProps}

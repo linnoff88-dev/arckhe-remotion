@@ -1,5 +1,5 @@
 ï»¿<p align="center">
-  <img src="assets/remotion-banner.png" alt="Remotion by INEMA TDS" width="800">
+  <img src="assets/remotion-banner.png" alt="Remotion by ARCKHÉ TDS" width="800">
 </p>
 
 <p align="center">
@@ -371,7 +371,7 @@ import { MeuVideo } from "./MeuVideo";
 
 ```bash
 # Clone e instale
-git clone https://github.com/inematds/remotion.git
+git clone https://github.com/linnoff88-dev/remotion.git
 cd remotion
 bun install
 
@@ -397,7 +397,7 @@ Remotion requer licenêÂ§a comercial para alguns usos empresariais. Veja [LI
 
 <p align="center">
   Feito com ê¢ÂÂ¤ê¯Â¸Â pelo time <a href="https://remotion.dev">Remotion</a><br>
-  Fork mantido por <a href="https://github.com/inematds">INEMA TDS</a>
+  Fork mantido por <a href="https://github.com/linnoff88-dev">ARCKHÉ TDS</a>
 </p>
 
 ---

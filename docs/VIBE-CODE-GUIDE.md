@@ -495,7 +495,7 @@ Crie uma intro profissional para YouTube:
 Sequência:
 - 0-1s: Fundo escuro com partículas aparecendo
 - 1-3s: Logo centralizado com bounce (logo.png)
-- 2-4s: Nome do canal "INEMA TDS" aparece abaixo com fade + slide up
+- 2-4s: Nome do canal "ARCKHÉ TDS" aparece abaixo com fade + slide up
 - 3-5s: Tagline "Tecnologia & Inovaçêo" aparece menor
 
 Estilo:
@@ -644,5 +644,5 @@ Verifique se registrou no Root.tsx:
 ---
 
 <p align="center">
-  <strong>Feito com Vibe Code por INEMA TDS</strong>
+  <strong>Feito com Vibe Code por ARCKHÉ TDS</strong>
 </p>
