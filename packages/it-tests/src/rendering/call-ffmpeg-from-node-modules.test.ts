@@ -1,4 +1,4 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import {execSync} from 'child_process';
 import path from 'path';

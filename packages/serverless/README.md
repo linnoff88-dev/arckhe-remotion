@@ -1,4 +1,4 @@
-# @remotion/serverless
+# @arckhe-remotion/serverless
  
 A runtime for distributed rendering
  

@@ -1,4 +1,4 @@
-# @remotion/example
+# @arckhe-remotion/example
  
 ## Usage
  

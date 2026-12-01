@@ -1,11 +1,11 @@
-import {LicensingInternals} from '@remotion/licensing';
+import {LicensingInternals} from '@arckhe-remotion/licensing';
 import type {ExecaChildProcess} from 'execa';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import type {_InternalTypes} from 'remotion';
-import type {VideoConfig} from 'remotion/no-react';
-import {NoReactInternals} from 'remotion/no-react';
+import type {VideoConfig} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {type RenderMediaOnDownload} from './assets/download-and-map-assets-to-file';
 import type {Bitrate} from './bitrate';
 import type {BrowserExecutable} from './browser-executable';

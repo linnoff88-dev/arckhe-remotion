@@ -1,6 +1,6 @@
 import {selectAsync} from './composition-prompts';
 
-import type {getCompositions, LogLevel} from '@remotion/renderer';
+import type {getCompositions, LogLevel} from '@arckhe-remotion/renderer';
 import {chalk} from './chalk';
 type Await<T> = T extends PromiseLike<infer U> ? U : T;
 

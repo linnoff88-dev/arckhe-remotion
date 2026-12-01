@@ -1,5 +1,5 @@
-import type {LogLevel, LogOptions} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {LogLevel, LogOptions} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import fs from 'node:fs';
 import path from 'node:path';
 import {chalk} from './chalk';
@@ -122,7 +122,7 @@ export const validateVersionsBeforeCommand = async (
 		return;
 	}
 
-	// Could be a global install of @remotion/cli.
+	// Could be a global install of @arckhe-remotion/cli.
 	// If you render a bundle with a different version, it will give a warning accordingly.
 	if (installedVersions.length === 0 && incorrectExtraPackages.length === 0) {
 		return;
@@ -250,7 +250,7 @@ export const versionsCommand = async (
 		Log.info({indent: false, logLevel}, 'No Remotion packages found.');
 		Log.info(
 			{indent: false, logLevel},
-			'Maybe @remotion/cli is installed globally.',
+			'Maybe @arckhe-remotion/cli is installed globally.',
 		);
 
 		Log.info(

@@ -1,4 +1,4 @@
-import {BundlerInternals} from '@remotion/bundler';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
 import fs from 'node:fs';
 import path from 'node:path';
 import {isMainThread} from 'node:worker_threads';
@@ -69,7 +69,7 @@ export const loadConfigFile = async (
 	}
 
 	if (process.env.PATCH_BUN_DEVELOPMENT) {
-		str = str.replace('@remotion/cli/config', './config');
+		str = str.replace('@arckhe-remotion/cli/config', './config');
 	}
 
 	// Exectute the contents of the config file

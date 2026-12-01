@@ -1,4 +1,4 @@
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import minimist from 'minimist';
 import type {CommandLineOptions} from './parse-command-line';
 

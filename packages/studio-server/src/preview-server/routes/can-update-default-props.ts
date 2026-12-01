@@ -1,7 +1,7 @@
 import type {
 	CanUpdateDefaultPropsRequest,
 	CanUpdateDefaultPropsResponse,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import {readFileSync} from 'node:fs';
 import {updateDefaultProps} from '../../codemods/update-default-props';
 import type {ApiHandler} from '../api-types';

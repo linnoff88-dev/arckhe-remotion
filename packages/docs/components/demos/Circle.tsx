@@ -1,4 +1,4 @@
-import { Circle } from "@remotion/shapes";
+import { Circle } from "@arckhe-remotion/shapes";
 import React from "react";
 import { AbsoluteFill } from "remotion";
 

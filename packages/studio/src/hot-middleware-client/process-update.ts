@@ -11,7 +11,7 @@
  * Original copyright Tobias Koppers @sokra (MIT license)
  */
 
-import type {HotMiddlewareOptions, ModuleMap} from '@remotion/studio-shared';
+import type {HotMiddlewareOptions, ModuleMap} from '@arckhe-remotion/studio-shared';
 import {showNotification} from '../components/Notifications/NotificationCenter';
 import {reloadUrl} from '../helpers/url-state';
 

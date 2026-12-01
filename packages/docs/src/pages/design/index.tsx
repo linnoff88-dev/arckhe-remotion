@@ -1,5 +1,5 @@
 import Head from '@docusaurus/Head';
-import {DesignPage} from '@remotion/promo-pages/dist/design.js';
+import {DesignPage} from '@arckhe-remotion/promo-pages/dist/design.js';
 import Layout from '@theme/Layout';
 import React from 'react';
 
@@ -10,7 +10,7 @@ export default () => {
 				<title>Remotion | Design</title>
 				<meta
 					name="description"
-					content="Example usage for @remotion/design components."
+					content="Example usage for @arckhe-remotion/design components."
 				/>
 			</Head>
 			<DesignPage />

@@ -1,6 +1,6 @@
-import type {LogLevel, RenderMediaOnDownload} from '@remotion/renderer';
-import type {DownloadProgress} from '@remotion/studio-server';
-import {StudioServerInternals} from '@remotion/studio-server';
+import type {LogLevel, RenderMediaOnDownload} from '@arckhe-remotion/renderer';
+import type {DownloadProgress} from '@arckhe-remotion/studio-server';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {Log} from './log';
 
 export const makeOnDownload = ({

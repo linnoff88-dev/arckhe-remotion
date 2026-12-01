@@ -1,4 +1,4 @@
-# @remotion/discord-poster
+# @arckhe-remotion/discord-poster
  
 ## Usage
  

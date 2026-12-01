@@ -1,4 +1,4 @@
-# @remotion/example-videos
+# @arckhe-remotion/example-videos
  
 ## Usage
  

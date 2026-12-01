@@ -72,7 +72,7 @@ staticFile("public/relative.png")
 			code: `
 import {staticFile} from 'remotion';
 
-staticFile("/Users/jonathanburger/remotion/packages/eslint-plugin")
+staticFile("/Users/jonathanburger/arckhe-remotion/packages/eslint-plugin")
       `,
 			errors: [
 				{

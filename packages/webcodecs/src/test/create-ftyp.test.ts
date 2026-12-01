@@ -1,4 +1,4 @@
-import {MediaParserInternals} from '@remotion/media-parser';
+import {MediaParserInternals} from '@arckhe-remotion/media-parser';
 import {expect, test} from 'bun:test';
 import {createIsoBaseMediaFtyp} from '../create/iso-base-media/create-ftyp';
 

@@ -31,19 +31,19 @@ const rules = {
 };
 
 const recommendedRuleConfig = {
-	'@remotion/warn-native-media-tag': 'error',
-	'@remotion/deterministic-randomness': 'error',
-	'@remotion/no-string-assets': 'error',
-	'@remotion/even-dimensions': 'error',
-	'@remotion/duration-in-frames': 'error',
-	'@remotion/from-0': 'error',
-	'@remotion/volume-callback': 'error',
-	'@remotion/use-gif-component': 'error',
-	'@remotion/staticfile-no-relative': 'error',
-	'@remotion/staticfile-no-remote': 'error',
-	'@remotion/no-background-image': 'error',
-	'@remotion/non-pure-animation': 'warn',
-	'@remotion/v4-config-import': 'error',
+	'@arckhe-remotion/warn-native-media-tag': 'error',
+	'@arckhe-remotion/deterministic-randomness': 'error',
+	'@arckhe-remotion/no-string-assets': 'error',
+	'@arckhe-remotion/even-dimensions': 'error',
+	'@arckhe-remotion/duration-in-frames': 'error',
+	'@arckhe-remotion/from-0': 'error',
+	'@arckhe-remotion/volume-callback': 'error',
+	'@arckhe-remotion/use-gif-component': 'error',
+	'@arckhe-remotion/staticfile-no-relative': 'error',
+	'@arckhe-remotion/staticfile-no-remote': 'error',
+	'@arckhe-remotion/no-background-image': 'error',
+	'@arckhe-remotion/non-pure-animation': 'warn',
+	'@arckhe-remotion/v4-config-import': 'error',
 } as const;
 
 const configs = {

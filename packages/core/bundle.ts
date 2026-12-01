@@ -16,7 +16,7 @@ const output = await build({
 	entrypoints: ['src/index.ts'],
 	naming: '[name].mjs',
 	target: 'browser',
-	external: ['remotion', 'remotion/no-react', 'react', 'react-dom'],
+	external: ['remotion', 'arckhe-remotion/no-react', 'react', 'react-dom'],
 });
 
 const [file] = output.outputs;
@@ -42,7 +42,7 @@ const [noReactFile] = noReactOutput.outputs;
 const noReactText = await noReactFile.text();
 
 if (noReactText.includes('createContext')) {
-	throw new Error('remotion/no-react.mjs should not import React');
+	throw new Error('arckhe-remotion/no-react.mjs should not import React');
 }
 
 await Bun.write('dist/esm/no-react.mjs', noReactText);

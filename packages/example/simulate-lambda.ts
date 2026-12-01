@@ -1,9 +1,9 @@
-import {bundle} from '@remotion/bundler';
+import {bundle} from '@arckhe-remotion/bundler';
 import {
 	RenderInternals,
 	renderMedia,
 	selectComposition,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import {$} from 'bun';
 import path from 'node:path';
 import {webpackOverride} from './src/webpack-override.mjs';

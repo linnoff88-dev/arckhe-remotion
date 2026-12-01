@@ -4,7 +4,7 @@ import {
 	getAvailableModels,
 	getLoadedModels,
 	type WhisperWebModel,
-} from '@remotion/whisper-web';
+} from '@arckhe-remotion/whisper-web';
 import {useCallback, useEffect, useState} from 'react';
 import {formatBytes} from '../../lib/format-bytes';
 import {Label} from '../ui/label';
@@ -15,7 +15,7 @@ import {
 	SelectItem,
 	SelectTrigger,
 	SelectValue,
-} from '@remotion/design';
+} from '@arckhe-remotion/design';
 
 export default function DownloadModel({
 	selectedModel,

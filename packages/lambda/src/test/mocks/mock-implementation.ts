@@ -1,8 +1,8 @@
-import type {AwsProvider} from '@remotion/lambda-client';
-import {estimatePrice, LambdaClientInternals} from '@remotion/lambda-client';
-import {REMOTION_BUCKET_PREFIX} from '@remotion/lambda-client/constants';
-import {RenderInternals} from '@remotion/renderer';
-import type {ProviderSpecifics} from '@remotion/serverless';
+import type {AwsProvider} from '@arckhe-remotion/lambda-client';
+import {estimatePrice, LambdaClientInternals} from '@arckhe-remotion/lambda-client';
+import {REMOTION_BUCKET_PREFIX} from '@arckhe-remotion/lambda-client/constants';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {ProviderSpecifics} from '@arckhe-remotion/serverless';
 import {createReadStream, writeFileSync} from 'fs';
 import path from 'path';
 import {

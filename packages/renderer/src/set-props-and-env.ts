@@ -1,4 +1,4 @@
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import type {Page} from './browser/BrowserPage';
 import {DEFAULT_TIMEOUT} from './browser/TimeoutSettings';
 import {gotoPageOrThrow} from './goto-page-or-throw';
@@ -282,7 +282,7 @@ const innerSetPropsAndEnv = async ({
 			[
 				`Incompatible site: When visiting ${urlToVisit}, a bundle was found, but one that is not compatible with this version of Remotion. Found version: ${siteVersion} - Required version: ${requiredVersion}. To resolve this error:`,
 				'When using server-side rendering:',
-				` ▸ Use 'bundle()' with '@remotion/bundler' of version ${VERSION} to create a compatible bundle.`,
+				` ▸ Use 'bundle()' with '@arckhe-remotion/bundler' of version ${VERSION} to create a compatible bundle.`,
 				'When using the Remotion Lambda:',
 				' ▸ Use `npx remotion lambda sites create` to redeploy the site with the latest version.',
 				' ℹ Use --site-name with the same name as before to overwrite your site.',
@@ -299,7 +299,7 @@ const innerSetPropsAndEnv = async ({
 					logLevel,
 				},
 				[
-					`The site was bundled with version ${remotionVersion} of @remotion/bundler, while @remotion/renderer is on version ${VERSION}. You may not have the newest bugfixes and features.`,
+					`The site was bundled with version ${remotionVersion} of @arckhe-remotion/bundler, while @arckhe-remotion/renderer is on version ${VERSION}. You may not have the newest bugfixes and features.`,
 					`To resolve this warning:`,
 					'▸ Use `npx remotion lambda sites create` to redeploy the site with the latest version.',
 					'  ℹ Use --site-name with the same name as before to overwrite your site.',
@@ -312,7 +312,7 @@ const innerSetPropsAndEnv = async ({
 					indent,
 					logLevel,
 				},
-				`The site was bundled with an old version of Remotion, while @remotion/renderer is on version ${VERSION}. You may not have the newest bugfixes and features. Re-bundle the site to fix this issue.`,
+				`The site was bundled with an old version of Remotion, while @arckhe-remotion/renderer is on version ${VERSION}. You may not have the newest bugfixes and features. Re-bundle the site to fix this issue.`,
 			);
 		}
 	}

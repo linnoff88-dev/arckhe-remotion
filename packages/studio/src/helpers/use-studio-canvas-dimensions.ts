@@ -1,5 +1,5 @@
-import type {Size} from '@remotion/player';
-import {PlayerInternals} from '@remotion/player';
+import type {Size} from '@arckhe-remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import {useContext, useMemo} from 'react';
 import {Internals} from 'remotion';
 import type {AssetMetadata} from './get-asset-metadata';

@@ -69,7 +69,7 @@ export const makeAudioManager = () => {
 				iterator.prepareForDeletion();
 				iterators.splice(iterators.indexOf(iterator), 1);
 				Internals.Log.verbose(
-					{logLevel, tag: '@remotion/media'},
+					{logLevel, tag: '@arckhe-remotion/media'},
 					`Deleted duplicate iterator for ${iterator.src}`,
 				);
 			}
@@ -110,7 +110,7 @@ export const makeAudioManager = () => {
 			attempts >= maxAttempts
 		) {
 			Internals.Log.warn(
-				{logLevel, tag: '@remotion/media'},
+				{logLevel, tag: '@arckhe-remotion/media'},
 				`Audio cache: Exceeded max cache size after ${maxAttempts} attempts. Still ${(await getTotalCacheStats()).totalSize} bytes used, target was ${maxCacheSize} bytes.`,
 			);
 		}

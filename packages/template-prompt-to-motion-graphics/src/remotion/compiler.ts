@@ -10,20 +10,20 @@ import {
   Sequence,
   Img,
 } from "remotion";
-import * as RemotionShapes from "@remotion/shapes";
-import { Lottie } from "@remotion/lottie";
-import { ThreeCanvas } from "@remotion/three";
+import * as RemotionShapes from "@arckhe-remotion/shapes";
+import { Lottie } from "@arckhe-remotion/lottie";
+import { ThreeCanvas } from "@arckhe-remotion/three";
 import * as THREE from "three";
 import {
   TransitionSeries,
   linearTiming,
   springTiming,
-} from "@remotion/transitions";
-import { fade } from "@remotion/transitions/fade";
-import { slide } from "@remotion/transitions/slide";
-import { wipe } from "@remotion/transitions/wipe";
-import { flip } from "@remotion/transitions/flip";
-import { clockWipe } from "@remotion/transitions/clock-wipe";
+} from "@arckhe-remotion/transitions";
+import { fade } from "@arckhe-remotion/transitions/fade";
+import { slide } from "@arckhe-remotion/transitions/slide";
+import { wipe } from "@arckhe-remotion/transitions/wipe";
+import { flip } from "@arckhe-remotion/transitions/flip";
+import { clockWipe } from "@arckhe-remotion/transitions/clock-wipe";
 
 export interface CompilationResult {
   Component: React.ComponentType | null;

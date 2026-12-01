@@ -1,10 +1,10 @@
-import {getVideoMetadata, VideoMetadata} from '@remotion/media-utils';
+import {getVideoMetadata, VideoMetadata} from '@arckhe-remotion/media-utils';
 import {
 	ThreeCanvas,
 	useOffthreadVideoTexture,
 	useVideoTexture,
-} from '@remotion/three';
-import {zColor} from '@remotion/zod-types';
+} from '@arckhe-remotion/three';
+import {zColor} from '@arckhe-remotion/zod-types';
 import React, {useEffect, useRef, useState} from 'react';
 import {
 	AbsoluteFill,

@@ -1,7 +1,7 @@
-import {BundlerInternals} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import {StudioServerInternals} from '@remotion/studio-server';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {existsSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'fs';
 import path from 'path';
 import {chalk} from './chalk';

@@ -1,4 +1,4 @@
-import type {Caption} from '@remotion/captions';
+import type {Caption} from '@arckhe-remotion/captions';
 import type {TranscriptionJson} from './transcribe';
 
 type ToCaptionsInput = {

@@ -18,7 +18,7 @@ export const BundlerInternals = {
 	internalBundle,
 };
 
-export type {GitSource} from '@remotion/studio-shared';
+export type {GitSource} from '@arckhe-remotion/studio-shared';
 export {
 	bundle,
 	BundleOptions,

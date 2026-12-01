@@ -1,4 +1,4 @@
-import {exampleVideos} from '@remotion/example-videos';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
 import {expect, test} from 'bun:test';
 import {getStsdBox} from '../containers/iso-base-media/traversal';
 import {parseMedia} from '../parse-media';

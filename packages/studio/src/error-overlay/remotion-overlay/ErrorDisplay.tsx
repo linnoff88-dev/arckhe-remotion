@@ -1,4 +1,4 @@
-import {getLocationFromBuildError} from '@remotion/studio-shared';
+import {getLocationFromBuildError} from '@arckhe-remotion/studio-shared';
 import React, {useMemo} from 'react';
 import {HORIZONTAL_SCROLLBAR_CLASSNAME} from '../../components/Menu/is-menu-item';
 import {Spacing} from '../../components/layout';

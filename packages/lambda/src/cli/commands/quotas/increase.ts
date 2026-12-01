@@ -8,12 +8,12 @@ import {
 	AwsRegion,
 	LambdaClientInternals,
 	RequestHandler,
-} from '@remotion/lambda-client';
+} from '@arckhe-remotion/lambda-client';
 import {
 	BINARY_NAME,
 	LAMBDA_CONCURRENCY_LIMIT_QUOTA,
-} from '@remotion/lambda-client/constants';
-import type {LogLevel, LogOptions} from '@remotion/renderer';
+} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel, LogOptions} from '@arckhe-remotion/renderer';
 import {exit} from 'node:process';
 import {QUOTAS_COMMAND} from '.';
 import {forceFlagProvided} from '../../args';

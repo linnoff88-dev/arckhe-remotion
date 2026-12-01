@@ -1,9 +1,9 @@
-import {CliInternals} from '@remotion/cli';
-import type {BrowserSafeApis} from '@remotion/renderer/client';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type {AwsRegion, DeleteAfter, RuntimePreference} from '../client';
 
 import {StorageClass} from '@aws-sdk/client-s3';
-import type {Privacy} from '@remotion/serverless';
+import type {Privacy} from '@arckhe-remotion/serverless';
 
 type LambdaCommandLineOptions = {
 	help: boolean;

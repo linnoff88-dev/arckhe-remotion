@@ -1,4 +1,4 @@
-import type {FileNameAndSize, GetFolderFiles} from '@remotion/serverless';
+import type {FileNameAndSize, GetFolderFiles} from '@arckhe-remotion/serverless';
 import fs from 'fs';
 import path from 'path';
 export const getFolderFiles: GetFolderFiles = (folder) => {

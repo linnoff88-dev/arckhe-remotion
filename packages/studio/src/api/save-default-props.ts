@@ -35,7 +35,7 @@ export const saveDefaultProps = async ({
 	const z = await import('zod');
 	let zodTypes: ZodTypesType | null = null;
 	try {
-		zodTypes = await import('@remotion/zod-types');
+		zodTypes = await import('@arckhe-remotion/zod-types');
 	} catch {}
 
 	const {generatedDefaultProps, composition} = calcNewProps(

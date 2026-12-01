@@ -1,4 +1,4 @@
-# @remotion/docs
+# @arckhe-remotion/docs
  
 ## Usage
  

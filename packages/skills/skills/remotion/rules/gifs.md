@@ -90,14 +90,14 @@ Use the `style` prop for additional CSS (use `width` and `height` props for sizi
 
 ## Getting GIF duration
 
-Use `getGifDurationInSeconds()` from `@remotion/gif` to get the duration of a GIF.
+Use `getGifDurationInSeconds()` from `@arckhe-remotion/gif` to get the duration of a GIF.
 
 ```bash
-npx remotion add @remotion/gif
+npx remotion add @arckhe-remotion/gif
 ```
 
 ```tsx
-import { getGifDurationInSeconds } from "@remotion/gif";
+import { getGifDurationInSeconds } from "@arckhe-remotion/gif";
 import { staticFile } from "remotion";
 
 const duration = await getGifDurationInSeconds(staticFile("animation.gif"));
@@ -107,7 +107,7 @@ console.log(duration); // e.g. 2.5
 This is useful for setting the composition duration to match the GIF:
 
 ```tsx
-import { getGifDurationInSeconds } from "@remotion/gif";
+import { getGifDurationInSeconds } from "@arckhe-remotion/gif";
 import { staticFile, CalculateMetadataFunction } from "remotion";
 
 const calculateMetadata: CalculateMetadataFunction = async () => {
@@ -120,17 +120,17 @@ const calculateMetadata: CalculateMetadataFunction = async () => {
 
 ## Alternative
 
-If `<AnimatedImage>` does not work (only supported in Chrome and Firefox), you can use `<Gif>` from `@remotion/gif` instead.
+If `<AnimatedImage>` does not work (only supported in Chrome and Firefox), you can use `<Gif>` from `@arckhe-remotion/gif` instead.
 
 ```bash
-npx remotion add @remotion/gif # If project uses npm
-bunx remotion add @remotion/gif # If project uses bun
-yarn remotion add @remotion/gif # If project uses yarn
-pnpm exec remotion add @remotion/gif # If project uses pnpm
+npx remotion add @arckhe-remotion/gif # If project uses npm
+bunx remotion add @arckhe-remotion/gif # If project uses bun
+yarn remotion add @arckhe-remotion/gif # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/gif # If project uses pnpm
 ```
 
 ```tsx
-import { Gif } from "@remotion/gif";
+import { Gif } from "@arckhe-remotion/gif";
 import { staticFile } from "remotion";
 
 export const MyComposition = () => {

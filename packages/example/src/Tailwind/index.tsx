@@ -1,4 +1,4 @@
-import {Circle} from '@remotion/shapes';
+import {Circle} from '@arckhe-remotion/shapes';
 import {Loop, Sequence, useCurrentFrame} from 'remotion';
 
 export const Tailwind = () => {

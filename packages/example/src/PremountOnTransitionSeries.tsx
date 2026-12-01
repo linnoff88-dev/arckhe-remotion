@@ -1,4 +1,4 @@
-import {TransitionSeries} from '@remotion/transitions';
+import {TransitionSeries} from '@arckhe-remotion/transitions';
 import {Html5Video, Sequence} from 'remotion';
 
 // test case: Nested sequences should be considered premounted

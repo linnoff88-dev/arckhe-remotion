@@ -1,4 +1,4 @@
-import {getLottieMetadata, Lottie, LottieAnimationData} from '@remotion/lottie';
+import {getLottieMetadata, Lottie, LottieAnimationData} from '@arckhe-remotion/lottie';
 import {AnimationItem} from 'lottie-web';
 import {useCallback, useEffect, useState} from 'react';
 import {staticFile, useCurrentFrame, useDelayRender} from 'remotion';

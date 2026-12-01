@@ -1,6 +1,6 @@
-import type {AwsProvider} from '@remotion/lambda-client';
-import type {CreateFunction} from '@remotion/serverless';
-import {VERSION} from 'remotion/version';
+import type {AwsProvider} from '@arckhe-remotion/lambda-client';
+import type {CreateFunction} from '@arckhe-remotion/serverless';
+import {VERSION} from 'arckhe-remotion/version';
 import {addFunction} from './mock-functions';
 
 export const mockCreateFunction: CreateFunction<AwsProvider> = (input) => {

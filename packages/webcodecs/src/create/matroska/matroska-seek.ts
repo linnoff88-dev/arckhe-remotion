@@ -1,4 +1,4 @@
-import type {MediaParserInternalTypes} from '@remotion/media-parser';
+import type {MediaParserInternalTypes} from '@arckhe-remotion/media-parser';
 import {makeMatroskaBytes, padMatroskaBytes} from './matroska-utils';
 
 export type Seek = {

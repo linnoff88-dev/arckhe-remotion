@@ -2,7 +2,7 @@ import {
   makeCancelSignal,
   renderMedia,
   selectComposition,
-} from "@remotion/renderer";
+} from "@arckhe-remotion/renderer";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
 

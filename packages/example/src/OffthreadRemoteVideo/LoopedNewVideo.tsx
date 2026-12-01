@@ -1,4 +1,4 @@
-import {Video} from '@remotion/media';
+import {Video} from '@arckhe-remotion/media';
 import {CalculateMetadataFunction, Composition} from 'remotion';
 // https://www.remotion.dev/docs/mediabunny/metadata
 import {getMediaMetadata} from '../get-media-metadata';

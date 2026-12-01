@@ -1,4 +1,4 @@
-# @remotion/react18-tests
+# @arckhe-remotion/react18-tests
  
 ## Usage
  

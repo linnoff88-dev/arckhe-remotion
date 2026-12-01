@@ -1,4 +1,4 @@
-import { parseMedia } from "@remotion/media-parser";
+import { parseMedia } from "@arckhe-remotion/media-parser";
 import { CanvasLayout } from "../../config/layout";
 import {
   Cameras,

@@ -1,6 +1,6 @@
-import {CliInternals} from '@remotion/cli';
-import {BINARY_NAME} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {BINARY_NAME} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {quit} from '../../helpers/quit';
 import {Log} from '../../log';
 import {ROLE_SUBCOMMAND, roleSubcommand} from './role';

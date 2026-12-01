@@ -1,6 +1,6 @@
-import {exampleVideos} from '@remotion/example-videos';
-import {nodeReader} from '@remotion/media-parser/node';
-import {nodeWriter} from '@remotion/media-parser/node-writer';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
+import {nodeReader} from '@arckhe-remotion/media-parser/node';
+import {nodeWriter} from '@arckhe-remotion/media-parser/node-writer';
 import {expect, test} from 'bun:test';
 import {unlinkSync} from 'node:fs';
 import {convertMedia} from '../convert-media';

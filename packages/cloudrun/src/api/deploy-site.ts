@@ -2,10 +2,10 @@ import {
 	BundlerInternals,
 	type GitSource,
 	type WebpackOverrideFn,
-} from '@remotion/bundler';
-import type {ToOptions} from '@remotion/renderer';
-import type {BrowserSafeApis} from '@remotion/renderer/client';
-import {wrapWithErrorHandling} from '@remotion/renderer/error-handling';
+} from '@arckhe-remotion/bundler';
+import type {ToOptions} from '@arckhe-remotion/renderer';
+import type {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
 import {cloudrunDeleteFile, cloudrunLs} from '../functions/helpers/io';
 import type {Privacy} from '../shared/constants';
 import {getSitesKey} from '../shared/constants';

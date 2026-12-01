@@ -47,7 +47,7 @@ export const useKeybinding = () => {
 					: e.ctrlKey;
 
 				// Apparently, e.key can be undefined in Edge:
-				// https://github.com/remotion-dev/remotion/issues/5637
+				// https://github.com/remotion-dev/arckhe-remotion/issues/5637
 				if (!e.key) {
 					return;
 				}

@@ -1,6 +1,6 @@
-import type {LogLevel} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import {StudioServerInternals} from '@remotion/studio-server';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {ConfigInternals} from './config';
 import {getNumberOfSharedAudioTags} from './config/number-of-shared-audio-tags';
 import {convertEntryPointToServeUrl} from './convert-entry-point-to-serve-url';
@@ -140,7 +140,7 @@ export const studioCommand = async (
 	const gitSource = getGitSource({remotionRoot, disableGitSource, logLevel});
 
 	await StudioServerInternals.startStudio({
-		previewEntry: require.resolve('@remotion/studio/previewEntry'),
+		previewEntry: require.resolve('@arckhe-remotion/studio/previewEntry'),
 		browserArgs: parsedCli['browser-args'],
 		browserFlag: parsedCli.browser,
 		logLevel,

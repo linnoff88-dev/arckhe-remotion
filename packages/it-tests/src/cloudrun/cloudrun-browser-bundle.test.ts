@@ -1,22 +1,22 @@
-import {BundlerInternals} from '@remotion/bundler';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
 import {describe, expect, test} from 'bun:test';
 import fs from 'fs';
 import {tmpdir} from 'os';
 import path from 'path';
 
-test('Should not be able to bundle @remotion/cloudrun directly', async () => {
+test('Should not be able to bundle @arckhe-remotion/cloudrun directly', async () => {
 	expect(() =>
 		BundlerInternals.esbuild.build({
 			platform: 'node',
 			target: 'node16',
 			bundle: true,
-			entryPoints: [require.resolve('@remotion/cloudrun')],
+			entryPoints: [require.resolve('@arckhe-remotion/cloudrun')],
 			logLevel: 'silent',
 		}),
 	).toThrow(/Could not resolve "@swc\/wasm"/);
 });
 
-describe('Should be able to bundle @remotion/cloudrun/client with ESBuild', () => {
+describe('Should be able to bundle @arckhe-remotion/cloudrun/client with ESBuild', () => {
 	const outfile = path.join(tmpdir(), 'esbuild-test.js');
 
 	test('Should build without errors', async () => {
@@ -25,7 +25,7 @@ describe('Should be able to bundle @remotion/cloudrun/client with ESBuild', () =
 			target: 'node16',
 			bundle: true,
 			outfile,
-			entryPoints: [require.resolve('@remotion/cloudrun/client')],
+			entryPoints: [require.resolve('@arckhe-remotion/cloudrun/client')],
 		});
 		expect(errors.length).toBe(0);
 		expect(warnings.length).toBe(0);
@@ -43,7 +43,7 @@ describe('Should be able to bundle @remotion/cloudrun/client with ESBuild', () =
 
 	test('Bundle should not include Renderer', async () => {
 		const file = await fs.promises.readFile(outfile, 'utf-8');
-		expect(file).not.toContain('@remotion/renderer');
+		expect(file).not.toContain('@arckhe-remotion/renderer');
 	});
 
 	test('Should be able to delete it', () => {

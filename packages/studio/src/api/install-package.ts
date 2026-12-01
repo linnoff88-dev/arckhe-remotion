@@ -1,4 +1,4 @@
-import type {InstallPackageResponse} from '@remotion/studio-shared';
+import type {InstallPackageResponse} from '@arckhe-remotion/studio-shared';
 import {getRemotionEnvironment} from 'remotion';
 import {callApi} from '../components/call-api';
 

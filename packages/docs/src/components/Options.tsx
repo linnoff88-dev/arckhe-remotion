@@ -1,5 +1,5 @@
-import type {AnyRemotionOption} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import type {AnyRemotionOption} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type React from 'react';
 import type {JSX} from 'react';
 

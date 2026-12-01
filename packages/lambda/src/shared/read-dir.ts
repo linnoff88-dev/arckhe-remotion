@@ -1,4 +1,4 @@
-import type {ReadDir} from '@remotion/serverless';
+import type {ReadDir} from '@arckhe-remotion/serverless';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import {getEtagOfFile} from './get-etag';

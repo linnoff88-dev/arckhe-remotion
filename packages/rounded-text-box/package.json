@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/rounded-text-box"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/rounded-text-box"
 	},
-	"name": "@remotion/rounded-text-box",
+	"name": "@arckhe-remotion/rounded-text-box",
 	"version": "4.0.417",
 	"description": "Create a TikTok-like multiline text box SVG path with rounded corners",
 	"main": "dist/cjs/index.js",
@@ -24,11 +24,11 @@
 		}
 	},
 	"dependencies": {
-		"@remotion/layout-utils": "workspace:*",
-		"@remotion/paths": "workspace:*"
+		"@arckhe-remotion/layout-utils": "workspace:*",
+		"@arckhe-remotion/paths": "workspace:*"
 	},
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"author": "Jonny Burger <jonny@remotion.dev>",
@@ -38,7 +38,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"keywords": [
 		"remotion",

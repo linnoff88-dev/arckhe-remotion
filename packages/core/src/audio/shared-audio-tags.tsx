@@ -162,7 +162,7 @@ export const SharedAudioContextProvider: React.FC<{
 	const effectToUse = React.useInsertionEffect ?? React.useLayoutEffect;
 
 	// Disconnecting the SharedElementSourceNodes if the Player unmounts to prevent leak.
-	// https://github.com/remotion-dev/remotion/issues/6285
+	// https://github.com/remotion-dev/arckhe-remotion/issues/6285
 	// But useInsertionEffect will fire before other effects, meaning the
 	// nodes might still be used. Using rAF to ensure it's after other effects.
 	effectToUse(() => {

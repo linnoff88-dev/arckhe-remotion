@@ -212,7 +212,7 @@ const AudioForPreviewAssertedShowing: React.FC<NewAudioForPreviewProps> = ({
 							throw errorToUse;
 						} else {
 							Internals.Log.warn(
-								{logLevel, tag: '@remotion/media'},
+								{logLevel, tag: '@arckhe-remotion/media'},
 								fallbackMessage,
 							);
 							setShouldFallbackToNativeAudio(true);
@@ -256,7 +256,7 @@ const AudioForPreviewAssertedShowing: React.FC<NewAudioForPreviewProps> = ({
 						setMediaDurationInSeconds(result.durationInSeconds);
 
 						Internals.Log.trace(
-							{logLevel, tag: '@remotion/media'},
+							{logLevel, tag: '@arckhe-remotion/media'},
 							`[AudioForPreview] MediaPlayer initialized successfully`,
 						);
 					}
@@ -273,7 +273,7 @@ const AudioForPreviewAssertedShowing: React.FC<NewAudioForPreviewProps> = ({
 						throw errorToUse;
 					} else {
 						Internals.Log.error(
-							{logLevel, tag: '@remotion/media'},
+							{logLevel, tag: '@arckhe-remotion/media'},
 							'[AudioForPreview] Failed to initialize MediaPlayer',
 							error,
 						);
@@ -293,7 +293,7 @@ const AudioForPreviewAssertedShowing: React.FC<NewAudioForPreviewProps> = ({
 			}
 
 			Internals.Log.error(
-				{logLevel, tag: '@remotion/media'},
+				{logLevel, tag: '@arckhe-remotion/media'},
 				'[AudioForPreview] MediaPlayer initialization failed',
 				errorToUse,
 			);
@@ -303,7 +303,7 @@ const AudioForPreviewAssertedShowing: React.FC<NewAudioForPreviewProps> = ({
 		return () => {
 			if (mediaPlayerRef.current) {
 				Internals.Log.trace(
-					{logLevel, tag: '@remotion/media'},
+					{logLevel, tag: '@arckhe-remotion/media'},
 					`[AudioForPreview] Disposing MediaPlayer`,
 				);
 				mediaPlayerRef.current.dispose();
@@ -435,7 +435,7 @@ const AudioForPreviewAssertedShowing: React.FC<NewAudioForPreviewProps> = ({
 			// Might be disposed
 		});
 		Internals.Log.trace(
-			{logLevel, tag: '@remotion/media'},
+			{logLevel, tag: '@arckhe-remotion/media'},
 			`[AudioForPreview] Updating target time to ${currentTime.toFixed(3)}s`,
 		);
 	}, [currentTime, logLevel, mediaPlayerReady]);

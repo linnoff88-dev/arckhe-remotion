@@ -1,8 +1,8 @@
-import {RenderInternals, ensureBrowser} from '@remotion/renderer';
-import {ServerlessRoutines} from '@remotion/serverless';
+import {RenderInternals, ensureBrowser} from '@arckhe-remotion/renderer';
+import {ServerlessRoutines} from '@arckhe-remotion/serverless';
 import {beforeAll, expect, test} from 'bun:test';
 import path from 'path';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import {getWebhookCalls, resetWebhookCalls} from '../mock-implementation';
 import {mockImplementation} from '../mocks/mock-implementation';
 import {waitUntilDone} from './wait-until-done';

@@ -1,4 +1,4 @@
-import {ThreeCanvas} from '@remotion/three';
+import {ThreeCanvas} from '@arckhe-remotion/three';
 import React from 'react';
 import {useVideoConfig} from 'remotion';
 import {Mesh} from './Mesh';

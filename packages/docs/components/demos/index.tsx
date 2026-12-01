@@ -1,5 +1,5 @@
 import {useColorMode} from '@docusaurus/theme-common';
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React, {useCallback, useMemo, useState} from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Control} from './control';

@@ -11,7 +11,7 @@ import {
 	SelectItem,
 	SelectTrigger,
 	SelectValue,
-} from '@remotion/design';
+} from '@arckhe-remotion/design';
 
 export const AudioCodecSelection: React.FC<{
 	readonly audioTrackOptions: AudioOperation[];

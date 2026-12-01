@@ -1,9 +1,9 @@
-import type {MandatoryLegacyBundleOptions} from '@remotion/bundler';
-import {BundlerInternals} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {BundlingState, CopyingState} from '@remotion/studio-server';
-import type {GitSource} from '@remotion/studio-shared';
+import type {MandatoryLegacyBundleOptions} from '@arckhe-remotion/bundler';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {BundlingState, CopyingState} from '@arckhe-remotion/studio-server';
+import type {GitSource} from '@arckhe-remotion/studio-shared';
 import {existsSync} from 'fs';
 import path from 'path';
 import {ConfigInternals} from './config';

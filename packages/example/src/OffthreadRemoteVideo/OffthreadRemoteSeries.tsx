@@ -1,5 +1,5 @@
-import {parseMedia} from '@remotion/media-parser';
-import {StudioInternals} from '@remotion/studio';
+import {parseMedia} from '@arckhe-remotion/media-parser';
+import {StudioInternals} from '@arckhe-remotion/studio';
 import {
 	CalculateMetadataFunction,
 	OffthreadVideo,

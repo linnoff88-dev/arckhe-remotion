@@ -1,5 +1,5 @@
-import {PathInternals, interpolatePath} from '@remotion/paths';
-import {makeCircle, makePolygon} from '@remotion/shapes';
+import {PathInternals, interpolatePath} from '@arckhe-remotion/paths';
+import {makeCircle, makePolygon} from '@arckhe-remotion/shapes';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 
 export const ShapesMorph: React.FC = () => {

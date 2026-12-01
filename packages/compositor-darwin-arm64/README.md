@@ -1,4 +1,4 @@
-# @remotion/compositor-darwin-arm64
+# @arckhe-remotion/compositor-darwin-arm64
  
 MacOS Apple Silicon binary for the Remotion Rust code
  

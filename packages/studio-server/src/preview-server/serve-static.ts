@@ -6,7 +6,7 @@
  * MIT Licensed
  */
 
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {createReadStream, existsSync, promises} from 'node:fs';
 import type {IncomingMessage, ServerResponse} from 'node:http';
 import {getValueContentRangeHeader} from './dev-middleware/middleware';

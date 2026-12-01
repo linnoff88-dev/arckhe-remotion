@@ -1,4 +1,4 @@
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 
 export const joinBackticks = (captions: Caption[]): Caption[] => {
   const newCaptions: Caption[] = [];

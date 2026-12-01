@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {z} from 'zod';
 
 export const REMOTION_COLOR_BRAND = '__remotion-color';

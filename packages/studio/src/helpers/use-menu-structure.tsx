@@ -1,6 +1,6 @@
 import {useContext, useMemo} from 'react';
 import {Internals} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {restartStudio} from '../api/restart-studio';
 import {askAiModalRef} from '../components/AskAiModal';
 import type {Menu} from '../components/Menu/MenuItem';
@@ -258,7 +258,7 @@ export const useMenuStructure = (
 						label: 'Changelog',
 						onClick: () => {
 							closeMenu();
-							openExternal('https://github.com/remotion-dev/remotion/releases');
+							openExternal('https://github.com/remotion-dev/arckhe-remotion/releases');
 						},
 						type: 'item' as const,
 						keyHint: null,
@@ -273,7 +273,7 @@ export const useMenuStructure = (
 						onClick: () => {
 							closeMenu();
 							openExternal(
-								'https://github.com/remotion-dev/remotion/blob/main/LICENSE.md',
+								'https://github.com/remotion-dev/arckhe-remotion/blob/main/LICENSE.md',
 							);
 						},
 						type: 'item' as const,
@@ -791,7 +791,7 @@ export const useMenuStructure = (
 						onClick: () => {
 							closeMenu();
 							openExternal(
-								'https://github.com/remotion-dev/remotion/issues/new/choose',
+								'https://github.com/remotion-dev/arckhe-remotion/issues/new/choose',
 							);
 						},
 						type: 'item' as const,

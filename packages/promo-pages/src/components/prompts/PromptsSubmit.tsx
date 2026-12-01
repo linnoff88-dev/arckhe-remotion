@@ -6,7 +6,7 @@ import {
 	TabsList,
 	TabsTrigger,
 	Textarea,
-} from '@remotion/design';
+} from '@arckhe-remotion/design';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {REMOTION_PRO_ORIGIN} from './config';
 import {MuxPlayer} from './MuxPlayer';

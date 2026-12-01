@@ -1,10 +1,10 @@
-import type {ExtraPackage, PackageManager, Pkgs} from '@remotion/studio-shared';
+import type {ExtraPackage, PackageManager, Pkgs} from '@arckhe-remotion/studio-shared';
 import {
 	apiDocs,
 	descriptions,
 	extraPackages,
 	installableMap,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import React, {useCallback, useContext, useEffect} from 'react';
 import {VERSION} from 'remotion';
 import {installPackages} from '../api/install-package';
@@ -127,7 +127,7 @@ export const InstallPackageModal: React.FC<{
 							.filter(([, install]) => install)
 							.map(([pkgShort]) => {
 								const pkg =
-									pkgShort === 'core' ? 'remotion' : `@remotion/${pkgShort}`;
+									pkgShort === 'core' ? 'remotion' : `@arckhe-remotion/${pkgShort}`;
 								const isInstalled =
 									window.remotion_installedPackages?.includes(pkg) ?? false;
 								const link = apiDocs[pkgShort as Pkgs];

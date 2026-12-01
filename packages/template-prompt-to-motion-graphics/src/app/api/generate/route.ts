@@ -77,11 +77,11 @@ This allows users to easily customize the animation.
 
 \`\`\`tsx
 import { useCurrentFrame, useVideoConfig, AbsoluteFill, interpolate, spring, Sequence } from "remotion";
-import { TransitionSeries, linearTiming, springTiming } from "@remotion/transitions";
-import { fade } from "@remotion/transitions/fade";
-import { slide } from "@remotion/transitions/slide";
-import { Circle, Rect, Triangle, Star, Ellipse, Pie } from "@remotion/shapes";
-import { ThreeCanvas } from "@remotion/three";
+import { TransitionSeries, linearTiming, springTiming } from "@arckhe-remotion/transitions";
+import { fade } from "@arckhe-remotion/transitions/fade";
+import { slide } from "@arckhe-remotion/transitions/slide";
+import { Circle, Rect, Triangle, Star, Ellipse, Pie } from "@arckhe-remotion/shapes";
+import { ThreeCanvas } from "@arckhe-remotion/three";
 import { useState, useEffect } from "react";
 \`\`\`
 

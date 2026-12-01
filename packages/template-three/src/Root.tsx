@@ -11,7 +11,7 @@ import { getMediaMetadata } from "./helpers/get-media-metadata";
 // Remotion Docs:
 // https://remotion.dev/docs
 
-// @remotion/three Docs:
+// @arckhe-remotion/three Docs:
 // https://remotion.dev/docs/three
 
 // React Three Fiber Docs:

@@ -22,7 +22,7 @@ const warnAboutMatroskaOnce = (src: string, logLevel: LogLevel) => {
 	warned[src] = true;
 
 	Internals.Log.warn(
-		{logLevel, tag: '@remotion/media'},
+		{logLevel, tag: '@arckhe-remotion/media'},
 		`Audio from ${src} will need to be read from the beginning. https://www.remotion.dev/docs/media/support#matroska-limitation`,
 	);
 };
@@ -148,7 +148,7 @@ export const makeAudioIterator = ({
 			const last = openTimestamps[openTimestamps.length - 1];
 
 			Internals.Log.verbose(
-				{logLevel, tag: '@remotion/media'},
+				{logLevel, tag: '@arckhe-remotion/media'},
 				'Open audio samples for src',
 				src,
 				`${first.toFixed(3)}...${last.toFixed(3)}`,

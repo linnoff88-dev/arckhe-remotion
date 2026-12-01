@@ -1,9 +1,9 @@
-import type {AwsProvider, AwsRegion} from '@remotion/lambda-client';
+import type {AwsProvider, AwsRegion} from '@arckhe-remotion/lambda-client';
 import type {
 	BucketWithLocation,
 	CloudProvider,
 	Privacy,
-} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
 import {Readable} from 'stream';
 
 export const mockBucketStore: BucketWithLocation<AwsProvider>[] = [];

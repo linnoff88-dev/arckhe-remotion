@@ -1,6 +1,6 @@
-import type {AudioCodec, Codec} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import {NoReactAPIs} from '@remotion/renderer/pure';
+import type {AudioCodec, Codec} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {NoReactAPIs} from '@arckhe-remotion/renderer/pure';
 import type {RenderType} from './RenderModalAdvanced';
 
 export const getDefaultCodecs = ({

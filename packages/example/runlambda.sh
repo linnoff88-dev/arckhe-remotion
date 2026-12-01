@@ -1,7 +1,7 @@
 set -e
 cd ..
 cd ..
-bunx turbo run make --filter=@remotion/lambda
+bunx turbo run make --filter=@arckhe-remotion/lambda
 cd packages/lambda
 bun run makeruntime
 cd ..

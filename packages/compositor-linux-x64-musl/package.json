@@ -1,9 +1,9 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/compositor-linux-x64-musl"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/compositor-linux-x64-musl"
 	},
 	"version": "4.0.417",
-	"name": "@remotion/compositor-linux-x64-musl",
+	"name": "@arckhe-remotion/compositor-linux-x64-musl",
 	"os": [
 		"linux"
 	],

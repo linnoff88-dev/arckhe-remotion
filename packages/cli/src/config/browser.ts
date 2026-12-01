@@ -1,4 +1,4 @@
-import type {Browser} from '@remotion/renderer';
+import type {Browser} from '@arckhe-remotion/renderer';
 
 const currentBrowser: Browser | null = null;
 

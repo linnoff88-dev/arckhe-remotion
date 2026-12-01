@@ -1,5 +1,5 @@
-import type {MediaUtilsAudioData} from '@remotion/media-utils';
-import {getAudioData, getWaveformPortion} from '@remotion/media-utils';
+import type {MediaUtilsAudioData} from '@arckhe-remotion/media-utils';
+import {getAudioData, getWaveformPortion} from '@arckhe-remotion/media-utils';
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {Internals} from 'remotion';
 import {LIGHT_TRANSPARENT} from '../helpers/colors';

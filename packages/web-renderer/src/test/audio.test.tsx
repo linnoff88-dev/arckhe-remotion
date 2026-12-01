@@ -1,4 +1,4 @@
-import {Audio, Video} from '@remotion/media';
+import {Audio, Video} from '@arckhe-remotion/media';
 import {ALL_FORMATS, BlobSource, Input, type InputAudioTrack} from 'mediabunny';
 import {staticFile} from 'remotion';
 import {expect, test, vi} from 'vitest';

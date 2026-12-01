@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
-import { makeRect } from "@remotion/shapes";
-import { translatePath } from "@remotion/paths";
+import { makeRect } from "@arckhe-remotion/shapes";
+import { translatePath } from "@arckhe-remotion/paths";
 import styles from "./styles.module.css";
 
 const viewBox = 100;

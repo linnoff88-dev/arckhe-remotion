@@ -1,7 +1,7 @@
 import {
 	getAvailableContainers,
 	getDefaultVideoCodec,
-} from '@remotion/webcodecs';
+} from '@arckhe-remotion/webcodecs';
 import React from 'react';
 
 export const DefaultVideoCodecs: React.FC = () => {

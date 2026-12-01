@@ -1,5 +1,5 @@
 const latestRelease = await fetch(
-  "https://api.github.com/repos/remotion-dev/remotion/releases?per_page=1"
+  "https://api.github.com/repos/remotion-dev/arckhe-remotion/releases?per_page=1"
 );
 
 const json = await latestRelease.json();

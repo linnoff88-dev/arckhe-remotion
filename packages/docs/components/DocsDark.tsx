@@ -1,5 +1,5 @@
 import {useColorMode} from '@docusaurus/theme-common';
-import {PlayerInternals} from '@remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Spacer} from './layout/Spacer';

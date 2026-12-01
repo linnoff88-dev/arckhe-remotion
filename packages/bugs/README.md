@@ -1,4 +1,4 @@
-# @remotion/bugs
+# @arckhe-remotion/bugs
  
 ## Usage
  

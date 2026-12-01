@@ -10,7 +10,7 @@ import type {
 	StitchingState,
 	VideoImageFormat,
 	X264Preset,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 
 type BaseRenderProgress = {
 	message: string;
@@ -164,8 +164,8 @@ type RenderJobDynamicFields =
 			hardwareAcceleration: HardwareAccelerationOption;
 	  } & RenderJobDynamicStatus);
 
-import type {ChromiumOptions, OpenGlRenderer} from '@remotion/renderer';
-import type {HardwareAccelerationOption} from '@remotion/renderer/client';
+import type {ChromiumOptions, OpenGlRenderer} from '@arckhe-remotion/renderer';
+import type {HardwareAccelerationOption} from '@arckhe-remotion/renderer/client';
 import type {_InternalTypes} from 'remotion';
 
 export type RequiredChromiumOptions = Required<ChromiumOptions>;

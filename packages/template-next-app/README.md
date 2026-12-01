@@ -2,7 +2,7 @@
 <br/>
 <br/>
 
-This is a Next.js template for building programmatic video apps, with [`@remotion/player`](https://remotion.dev/player) and [`@remotion/lambda`](https://remotion.dev/lambda) built in.
+This is a Next.js template for building programmatic video apps, with [`@arckhe-remotion/player`](https://remotion.dev/player) and [`@arckhe-remotion/lambda`](https://remotion.dev/lambda) built in.
 
 This template uses the Next.js App directory. There is a [Tailwind CSS version](https://github.com/remotion-dev/template-next-app-dir-tailwind) and a [Pages directory version](https://github.com/remotion-dev/template-next-pages-dir) of this template available.
 
@@ -85,4 +85,4 @@ Found an issue with Remotion? [File an issue here](https://remotion.dev/issue).
 
 ## License
 
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/arckhe-remotion/blob/main/LICENSE.md).

@@ -3,13 +3,13 @@ import {
 	GetServiceQuotaCommand,
 	ListRequestedServiceQuotaChangeHistoryByQuotaCommand,
 } from '@aws-sdk/client-service-quotas';
-import {CliInternals} from '@remotion/cli';
-import {LambdaClientInternals} from '@remotion/lambda-client';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import {
 	BINARY_NAME,
 	LAMBDA_CONCURRENCY_LIMIT_QUOTA,
-} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
+} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {QUOTAS_COMMAND} from '.';
 import {getAwsRegion} from '../../get-aws-region';
 import {Log} from '../../log';

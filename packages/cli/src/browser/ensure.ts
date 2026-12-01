@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import {ensureBrowser} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {ensureBrowser} from '@arckhe-remotion/renderer';
 import {defaultBrowserDownloadProgress} from '../browser-download-bar';
 import {getCliOptions} from '../get-cli-options';
 import {Log} from '../log';

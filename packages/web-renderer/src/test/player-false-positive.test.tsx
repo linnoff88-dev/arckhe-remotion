@@ -1,4 +1,4 @@
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import {flushSync} from 'react-dom';
 import {createRoot} from 'react-dom/client';
 import {useRemotionEnvironment} from 'remotion';

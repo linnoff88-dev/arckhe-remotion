@@ -2,7 +2,7 @@ import {
   getStaticFiles,
   reevaluateComposition,
   watchPublicFolder,
-} from "@remotion/studio";
+} from "@arckhe-remotion/studio";
 import { useEffect, useState } from "react";
 import { StaticFile, useRemotionEnvironment } from "remotion";
 import {

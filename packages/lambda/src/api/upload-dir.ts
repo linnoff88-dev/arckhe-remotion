@@ -1,7 +1,7 @@
 import {Upload} from '@aws-sdk/lib-storage';
-import type {AwsRegion, RequestHandler} from '@remotion/lambda-client';
-import {LambdaClientInternals} from '@remotion/lambda-client';
-import type {Privacy, UploadDirProgress} from '@remotion/serverless';
+import type {AwsRegion, RequestHandler} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
+import type {Privacy, UploadDirProgress} from '@arckhe-remotion/serverless';
 import mimeTypes from 'mime-types';
 import type {Dirent} from 'node:fs';
 import {createReadStream, promises as fs} from 'node:fs';

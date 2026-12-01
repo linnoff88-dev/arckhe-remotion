@@ -1,4 +1,4 @@
-import {useAudioData} from '@remotion/media-utils';
+import {useAudioData} from '@arckhe-remotion/media-utils';
 import React from 'react';
 import {Html5Audio, staticFile} from 'remotion';
 import {VoiceVis} from './VoiceVisualization';

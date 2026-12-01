@@ -1,4 +1,4 @@
-import {Lottie, LottieAnimationData} from '@remotion/lottie';
+import {Lottie, LottieAnimationData} from '@arckhe-remotion/lottie';
 import React, {useEffect, useState} from 'react';
 import {
 	Sequence,

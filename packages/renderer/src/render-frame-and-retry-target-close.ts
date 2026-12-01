@@ -1,5 +1,5 @@
-import type {VideoConfig} from 'remotion/no-react';
-import {NoReactInternals} from 'remotion/no-react';
+import type {VideoConfig} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {RenderMediaOnDownload} from './assets/download-and-map-assets-to-file';
 import type {DownloadMap} from './assets/download-map';
 import type {HeadlessBrowser} from './browser/Browser';

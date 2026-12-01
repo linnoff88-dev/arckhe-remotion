@@ -1,3 +1,3 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 
 export const {chalk} = RenderInternals;

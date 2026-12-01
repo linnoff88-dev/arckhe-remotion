@@ -2,10 +2,10 @@ import type {
 	ChromiumOptions,
 	InternalRenderMediaOptions,
 	LogLevel,
-} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import {NoReactInternals} from 'remotion/no-react';
+} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {defaultBrowserDownloadProgress} from './browser-download-bar';
 import {chalk} from './chalk';
 import {registerCleanupJob} from './cleanup-before-quit';

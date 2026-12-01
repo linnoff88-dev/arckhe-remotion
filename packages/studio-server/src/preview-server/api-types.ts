@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import type {RenderJobWithCleanup} from '@remotion/studio-shared';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import type {RenderJobWithCleanup} from '@arckhe-remotion/studio-shared';
 import type {IncomingMessage, ServerResponse} from 'node:http';
 
 export type QueueMethods = {

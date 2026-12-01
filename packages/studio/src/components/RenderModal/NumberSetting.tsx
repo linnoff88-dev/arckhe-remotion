@@ -1,4 +1,4 @@
-import type {AvailableOptions} from '@remotion/renderer/client';
+import type {AvailableOptions} from '@arckhe-remotion/renderer/client';
 import React, {useCallback} from 'react';
 import {InputDragger} from '../NewComposition/InputDragger';
 import {RightAlignInput} from '../NewComposition/RemInput';

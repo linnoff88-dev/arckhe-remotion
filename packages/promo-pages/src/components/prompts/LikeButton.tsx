@@ -1,5 +1,5 @@
-import {Button} from '@remotion/design';
-import {Heart} from '@remotion/shapes';
+import {Button} from '@arckhe-remotion/design';
+import {Heart} from '@arckhe-remotion/shapes';
 import React, {useCallback, useEffect, useState} from 'react';
 import {REMOTION_PRO_ORIGIN} from './config';
 import {

@@ -8,7 +8,7 @@ Remotion is a framework for creating videos programmatically using React. It's a
 
 ## Package Naming Convention
 
-- Package name: `@remotion/[folder-name]`
+- Package name: `@arckhe-remotion/[folder-name]`
 - Exception: `packages/core` → package name is `remotion`
 - Exception: `packages/create-video` → package name is `create-video`
 
@@ -22,7 +22,7 @@ bun install
 bun run build
 
 # Build a specific package
-turbo run make --filter='@remotion/shapes'
+turbo run make --filter='@arckhe-remotion/shapes'
 turbo run make --filter='remotion'  # for core package
 
 # Watch mode (rebuild on changes)
@@ -66,36 +66,36 @@ cd packages/example && bunx remotion compositions
 
 ### Core Packages
 - `remotion` (packages/core) - Core React components and hooks for video composition
-- `@remotion/renderer` - Node.js/Bun rendering engine, uses platform-specific compositor binaries
-- `@remotion/cli` - CLI tool (`npx remotion`)
-- `@remotion/player` - React component for embedding Remotion previews
-- `@remotion/studio` + `@remotion/studio-server` - Development environment UI and backend
-- `@remotion/bundler` - Webpack bundler integration
+- `@arckhe-remotion/renderer` - Node.js/Bun rendering engine, uses platform-specific compositor binaries
+- `@arckhe-remotion/cli` - CLI tool (`npx remotion`)
+- `@arckhe-remotion/player` - React component for embedding Remotion previews
+- `@arckhe-remotion/studio` + `@arckhe-remotion/studio-server` - Development environment UI and backend
+- `@arckhe-remotion/bundler` - Webpack bundler integration
 
 ### Cloud Rendering
-- `@remotion/lambda` - AWS Lambda rendering
-- `@remotion/cloudrun` - Google Cloud Run rendering
-- `@remotion/serverless` - Shared serverless abstractions
+- `@arckhe-remotion/lambda` - AWS Lambda rendering
+- `@arckhe-remotion/cloudrun` - Google Cloud Run rendering
+- `@arckhe-remotion/serverless` - Shared serverless abstractions
 
 ### Media Processing
-- `@remotion/media-parser` - Media file parsing
-- `@remotion/webcodecs` - WebCodecs integration
-- `@remotion/compositor` - Rust-based compositor (FFmpeg bindings)
+- `@arckhe-remotion/media-parser` - Media file parsing
+- `@arckhe-remotion/webcodecs` - WebCodecs integration
+- `@arckhe-remotion/compositor` - Rust-based compositor (FFmpeg bindings)
 - Platform-specific binaries: `compositor-darwin-arm64`, `compositor-linux-x64-gnu`, etc.
 
 ### Utilities
-- `@remotion/animation-utils` - Animation helpers
-- `@remotion/shapes` - SVG shapes
-- `@remotion/paths` - SVG path utilities
-- `@remotion/media-utils` - Audio/video utilities
-- `@remotion/captions` - Caption/subtitle support
+- `@arckhe-remotion/animation-utils` - Animation helpers
+- `@arckhe-remotion/shapes` - SVG shapes
+- `@arckhe-remotion/paths` - SVG path utilities
+- `@arckhe-remotion/media-utils` - Audio/video utilities
+- `@arckhe-remotion/captions` - Caption/subtitle support
 
 ### Integrations
-- `@remotion/three` - React Three Fiber integration
-- `@remotion/lottie` - Lottie animation support
-- `@remotion/gif` - GIF support
-- `@remotion/skia` - Skia graphics
-- `@remotion/rive` - Rive animation
+- `@arckhe-remotion/three` - React Three Fiber integration
+- `@arckhe-remotion/lottie` - Lottie animation support
+- `@arckhe-remotion/gif` - GIF support
+- `@arckhe-remotion/skia` - Skia graphics
+- `@arckhe-remotion/rive` - Rive animation
 
 ## Versioning
 
@@ -103,7 +103,7 @@ Current version is in `packages/core/src/version.ts`. Increment patch version fo
 
 ## Commit and PR Conventions
 
-- Commit format: `` `[package-name]`: [message] `` (e.g., `` `@remotion/shapes`: Add heart shape ``)
+- Commit format: `` `[package-name]`: [message] `` (e.g., `` `@arckhe-remotion/shapes`: Add heart shape ``)
 - PR title format: Same as commit format
 
 ## Documentation

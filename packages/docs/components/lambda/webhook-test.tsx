@@ -1,11 +1,11 @@
-import type { WebhookPayload } from "@remotion/lambda/client";
+import type { WebhookPayload } from "@arckhe-remotion/lambda/client";
 import React, { useCallback, useState } from "react";
 import { BlueButton } from "../layout/Button";
 import { Spinner } from "../Spinner";
 import { CoolInput } from "../TextInput";
 
 // This is a re-implementation of the calculateSignature function
-// used in @remotion/lambda. This version uses the Crypto Web APIs
+// used in @arckhe-remotion/lambda. This version uses the Crypto Web APIs
 // instead of the NodeJS Crypto library and can therefore run in the browser.
 async function calculateSignature(payload: string, secret?: string) {
   if (!secret) {

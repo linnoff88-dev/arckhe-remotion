@@ -8,7 +8,7 @@ import {
 	useVideoConfig,
 } from 'remotion';
 
-import {getBoundingBox, resetPath, scalePath} from '@remotion/paths';
+import {getBoundingBox, resetPath, scalePath} from '@arckhe-remotion/paths';
 
 type FontInfo = {
 	path: string;

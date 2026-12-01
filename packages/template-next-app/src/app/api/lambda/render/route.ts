@@ -1,8 +1,8 @@
-import { AwsRegion, RenderMediaOnLambdaOutput } from "@remotion/lambda/client";
+import { AwsRegion, RenderMediaOnLambdaOutput } from "@arckhe-remotion/lambda/client";
 import {
   renderMediaOnLambda,
   speculateFunctionName,
-} from "@remotion/lambda/client";
+} from "@arckhe-remotion/lambda/client";
 import { executeApi } from "../../../../helpers/api-response";
 import {
   DISK,

@@ -1,5 +1,5 @@
-import type {EmojiName} from '@remotion/animated-emoji';
-import {Audio} from '@remotion/media';
+import type {EmojiName} from '@arckhe-remotion/animated-emoji';
+import {Audio} from '@arckhe-remotion/media';
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
 import {
 	AbsoluteFill,

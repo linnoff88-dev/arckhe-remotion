@@ -1,4 +1,4 @@
-import {makeStreamer} from '@remotion/streaming';
+import {makeStreamer} from '@arckhe-remotion/streaming';
 import {spawn} from 'node:child_process';
 import path from 'node:path';
 import type {LogLevel} from '../log-level';
@@ -104,7 +104,7 @@ export const startCompositor = <T extends keyof CompositorCommand>({
 			process.platform === 'darwin'
 				? {
 						// Should work out of the box, but sometimes it doesn't
-						// https://github.com/remotion-dev/remotion/issues/3862
+						// https://github.com/remotion-dev/arckhe-remotion/issues/3862
 						DYLD_LIBRARY_PATH: cwd,
 					}
 				: undefined,

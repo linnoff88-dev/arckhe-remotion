@@ -8,7 +8,7 @@ import type {
   Rect,
 } from "../../layout/layout-types";
 import { ScaleDownIfBRollRequiresIt } from "./ScaleDownWithBRoll";
-import { Video } from "@remotion/media";
+import { Video } from "@arckhe-remotion/media";
 
 export const ScaleDownBRoll: React.FC<{
   bRollEnterDirection: BRollEnterDirection;

@@ -1,3 +1,3 @@
-const {shiki} = require('@remotion/docusaurus-plugin');
+const {shiki} = require('@arckhe-remotion/docusaurus-plugin');
 
 module.exports = shiki;

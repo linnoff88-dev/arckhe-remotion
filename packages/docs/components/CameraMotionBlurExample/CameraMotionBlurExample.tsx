@@ -1,4 +1,4 @@
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React, {useState} from 'react';
 import {
 	AbsoluteFill,
@@ -9,7 +9,7 @@ import {
 	useVideoConfig,
 } from 'remotion';
 
-import {CameraMotionBlur} from '@remotion/motion-blur';
+import {CameraMotionBlur} from '@arckhe-remotion/motion-blur';
 
 const square: React.CSSProperties = {
 	height: 150,

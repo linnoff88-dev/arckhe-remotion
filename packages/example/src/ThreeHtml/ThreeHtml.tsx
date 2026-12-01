@@ -1,5 +1,5 @@
 import {Html} from '@react-three/drei';
-import {ThreeCanvas} from '@remotion/three';
+import {ThreeCanvas} from '@arckhe-remotion/three';
 import React, {useRef} from 'react';
 import {
 	Internals,

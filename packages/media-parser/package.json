@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/media-parser"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/media-parser"
 	},
-	"name": "@remotion/media-parser",
+	"name": "@arckhe-remotion/media-parser",
 	"version": "4.0.417",
 	"main": "dist/index.js",
 	"sideEffects": false,
@@ -14,9 +14,9 @@
 		"prepublishOnly": "bun ensure-correct-version.ts"
 	},
 	"devDependencies": {
-		"@remotion/example-videos": "workspace:*",
+		"@arckhe-remotion/example-videos": "workspace:*",
 		"@types/wicg-file-system-access": "2023.10.5",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:",
 		"mediabunny": "catalog:",
 		"@types/bun": "catalog:"
@@ -25,7 +25,7 @@
 		"access": "public"
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"exports": {
 		"./package.json": "./package.json",

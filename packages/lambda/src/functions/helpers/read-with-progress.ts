@@ -4,11 +4,11 @@ import type {
 	AwsProvider,
 	AwsRegion,
 	RequestHandler,
-} from '@remotion/lambda-client';
-import {LambdaClientInternals} from '@remotion/lambda-client';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {CustomCredentials} from '@remotion/serverless';
+} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {CustomCredentials} from '@arckhe-remotion/serverless';
 
 export type LambdaReadFileProgress = (progress: {
 	totalSize: number;

@@ -1,5 +1,5 @@
 {
-  "name": "remotion/lambda-php-example",
+  "name": "arckhe-remotion/lambda-php-example",
   "type": "project",
   "description": "Example project for using Remotion Lambda PHP",
   "scripts": {
@@ -19,6 +19,6 @@
   ],
   "require": {
     "vlucas/phpdotenv": "^5.5",
-    "remotion/lambda": "4.0.417"
+    "arckhe-remotion/lambda": "4.0.417"
   }
 }

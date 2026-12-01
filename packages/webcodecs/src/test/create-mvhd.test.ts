@@ -1,4 +1,4 @@
-import {MediaParserInternals} from '@remotion/media-parser';
+import {MediaParserInternals} from '@arckhe-remotion/media-parser';
 import {expect, test} from 'bun:test';
 import {createMvhd} from '../create/iso-base-media/create-mvhd';
 import {IDENTITY_MATRIX} from '../create/iso-base-media/primitives';

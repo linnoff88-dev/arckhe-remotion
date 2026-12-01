@@ -6,12 +6,12 @@ import {
 	type PixelFormat,
 	type ToOptions,
 	type VideoImageFormat,
-} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import {wrapWithErrorHandling} from '@remotion/renderer/error-handling';
+} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
 import type {_InternalTypes} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
-import {VERSION} from 'remotion/version';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {VERSION} from 'arckhe-remotion/version';
 import type {z} from 'zod';
 import type {Privacy} from '../defaults';
 import type {

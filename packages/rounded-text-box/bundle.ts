@@ -5,7 +5,7 @@ await buildPackage({
 		cjs: 'build',
 		esm: 'build',
 	},
-	external: ['@remotion/layout-utils', '@remotion/paths'],
+	external: ['@arckhe-remotion/layout-utils', '@arckhe-remotion/paths'],
 	entrypoints: [
 		{
 			path: 'src/index.ts',

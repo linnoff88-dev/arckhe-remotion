@@ -1,4 +1,4 @@
-# @remotion/eslint-config-internal
+# @arckhe-remotion/eslint-config-internal
  
 ESLint condig for Remotion's internal packages
  

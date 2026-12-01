@@ -1,6 +1,6 @@
 import fs, {writeSync} from 'node:fs';
 import path from 'node:path';
-import type {InlineAudioAsset} from 'remotion/no-react';
+import type {InlineAudioAsset} from 'arckhe-remotion/no-react';
 import {deleteDirectory} from '../delete-directory';
 import type {LogLevel} from '../log-level';
 import type {CancelSignal} from '../make-cancel-signal';
@@ -208,7 +208,7 @@ export const makeInlineAudioMixing = (dir: string) => {
 		const samplesToShaveFromEnd = trimRightOffset * DEFAULT_SAMPLE_RATE;
 
 		// Higher tolerance is needed for floating point videos
-		// Rendering https://github.com/remotion-dev/remotion/pull/5920 in native frame rate
+		// Rendering https://github.com/remotion-dev/arckhe-remotion/pull/5920 in native frame rate
 		// could hit this case
 
 		if (isFirst) {
@@ -226,9 +226,9 @@ export const makeInlineAudioMixing = (dir: string) => {
 			(asset.frame - firstFrame) / fps - (isFirst ? 0 : trimLeftOffset);
 
 		// Always rounding down to ensure there are no gaps when the samples don't align
-		// In @remotion/media, we also round down the sample start timestamp and round up the end timestamp
+		// In @arckhe-remotion/media, we also round down the sample start timestamp and round up the end timestamp
 		// This might lead to overlapping, hopefully aligning perfectly!
-		// Test case: https://github.com/remotion-dev/remotion/issues/5758
+		// Test case: https://github.com/remotion-dev/arckhe-remotion/issues/5758
 		const position =
 			Math.floor(positionInSeconds * DEFAULT_SAMPLE_RATE) *
 			NUMBER_OF_CHANNELS *

@@ -8,7 +8,7 @@ import type {
 import { getDisplayPosition } from "../../animations/display-transitions";
 import { BRollStack } from "../BRoll/BRollStack";
 import { ScaleDownIfBRollRequiresIt } from "../BRoll/ScaleDownWithBRoll";
-import { Video } from "@remotion/media";
+import { Video } from "@arckhe-remotion/media";
 
 const outer: React.CSSProperties = {
   position: "absolute",

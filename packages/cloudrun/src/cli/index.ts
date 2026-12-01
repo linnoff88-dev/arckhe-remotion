@@ -1,6 +1,6 @@
-import {CliInternals} from '@remotion/cli';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {parsedCloudrunCli} from './args';
 import {PERMISSIONS_COMMAND, permissionsCommand} from './commands/permissions';
 import {REGIONS_COMMAND, regionsCommand} from './commands/regions';

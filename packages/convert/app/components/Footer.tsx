@@ -66,7 +66,7 @@ export const Footer: React.FC<{
 					href="https://remotion.dev/docs/whisper-web"
 					className="text-sm text-muted-foreground font-medium hover:text-foreground"
 				>
-					Powered by @remotion/whisper-web
+					Powered by @arckhe-remotion/whisper-web
 				</a>
 			) : (
 				<div className="row flex items-center">
@@ -91,7 +91,7 @@ export const Footer: React.FC<{
 			<div className="w-6" />
 			<a
 				target="_blank"
-				href="https://github.com/remotion-dev/remotion/tree/main/packages/convert"
+				href="https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/convert"
 				className="text-sm text-muted-foreground font-medium hover:text-foreground"
 			>
 				Source Code

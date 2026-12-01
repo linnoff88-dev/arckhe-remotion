@@ -1,4 +1,4 @@
-import {Card, Triangle} from '@remotion/design';
+import {Card, Triangle} from '@arckhe-remotion/design';
 import type {Template} from 'create-video';
 import React, {useCallback, useState} from 'react';
 import {cn} from '../cn';

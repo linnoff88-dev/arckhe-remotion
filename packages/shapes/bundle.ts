@@ -12,8 +12,8 @@ const output = await build({
 		'react',
 		'react-dom',
 		'remotion',
-		'remotion/no-react',
-		'@remotion/paths',
+		'arckhe-remotion/no-react',
+		'@arckhe-remotion/paths',
 	],
 });
 

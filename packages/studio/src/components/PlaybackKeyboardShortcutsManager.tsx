@@ -1,4 +1,4 @@
-import {PlayerInternals} from '@remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import type React from 'react';
 import {useCallback, useEffect} from 'react';
 import {useKeybinding} from '../helpers/use-keybinding';

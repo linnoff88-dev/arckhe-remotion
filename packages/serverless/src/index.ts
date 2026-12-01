@@ -1,4 +1,4 @@
-export * from '@remotion/serverless-client';
+export * from '@arckhe-remotion/serverless-client';
 export {
 	forgetBrowserEventLoopImplementation,
 	getBrowserInstanceImplementation,

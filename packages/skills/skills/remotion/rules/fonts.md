@@ -7,24 +7,24 @@ metadata:
 
 # Using fonts in Remotion
 
-## Google Fonts with @remotion/google-fonts
+## Google Fonts with @arckhe-remotion/google-fonts
 
 The recommended way to use Google Fonts. It's type-safe and automatically blocks rendering until the font is ready.
 
 ### Prerequisites
 
-First, the @remotion/google-fonts package needs to be installed.
+First, the @arckhe-remotion/google-fonts package needs to be installed.
 If it is not installed, use the following command:
 
 ```bash
-npx remotion add @remotion/google-fonts # If project uses npm
-bunx remotion add @remotion/google-fonts # If project uses bun
-yarn remotion add @remotion/google-fonts # If project uses yarn
-pnpm exec remotion add @remotion/google-fonts # If project uses pnpm
+npx remotion add @arckhe-remotion/google-fonts # If project uses npm
+bunx remotion add @arckhe-remotion/google-fonts # If project uses bun
+yarn remotion add @arckhe-remotion/google-fonts # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/google-fonts # If project uses pnpm
 ```
 
 ```tsx
-import { loadFont } from "@remotion/google-fonts/Lobster";
+import { loadFont } from "@arckhe-remotion/google-fonts/Lobster";
 
 const { fontFamily } = loadFont();
 
@@ -36,7 +36,7 @@ export const MyComposition = () => {
 Preferrably, specify only needed weights and subsets to reduce file size:
 
 ```tsx
-import { loadFont } from "@remotion/google-fonts/Roboto";
+import { loadFont } from "@arckhe-remotion/google-fonts/Roboto";
 
 const { fontFamily } = loadFont("normal", {
   weights: ["400", "700"],
@@ -49,26 +49,26 @@ const { fontFamily } = loadFont("normal", {
 Use `waitUntilDone()` if you need to know when the font is ready:
 
 ```tsx
-import { loadFont } from "@remotion/google-fonts/Lobster";
+import { loadFont } from "@arckhe-remotion/google-fonts/Lobster";
 
 const { fontFamily, waitUntilDone } = loadFont();
 
 await waitUntilDone();
 ```
 
-## Local fonts with @remotion/fonts
+## Local fonts with @arckhe-remotion/fonts
 
-For local font files, use the `@remotion/fonts` package.
+For local font files, use the `@arckhe-remotion/fonts` package.
 
 ### Prerequisites
 
-First, install @remotion/fonts:
+First, install @arckhe-remotion/fonts:
 
 ```bash
-npx remotion add @remotion/fonts # If project uses npm
-bunx remotion add @remotion/fonts # If project uses bun
-yarn remotion add @remotion/fonts # If project uses yarn
-pnpm exec remotion add @remotion/fonts # If project uses pnpm
+npx remotion add @arckhe-remotion/fonts # If project uses npm
+bunx remotion add @arckhe-remotion/fonts # If project uses bun
+yarn remotion add @arckhe-remotion/fonts # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/fonts # If project uses pnpm
 ```
 
 ### Loading a local font
@@ -76,7 +76,7 @@ pnpm exec remotion add @remotion/fonts # If project uses pnpm
 Place your font file in the `public/` folder and use `loadFont()`:
 
 ```tsx
-import { loadFont } from "@remotion/fonts";
+import { loadFont } from "@arckhe-remotion/fonts";
 import { staticFile } from "remotion";
 
 await loadFont({
@@ -94,7 +94,7 @@ export const MyComposition = () => {
 Load each weight separately with the same family name:
 
 ```tsx
-import { loadFont } from "@remotion/fonts";
+import { loadFont } from "@arckhe-remotion/fonts";
 import { staticFile } from "remotion";
 
 await Promise.all([
@@ -129,7 +129,7 @@ loadFont({
 Call `loadFont()` at the top level of your component or in a separate file that's imported early:
 
 ```tsx
-import { loadFont } from "@remotion/google-fonts/Montserrat";
+import { loadFont } from "@arckhe-remotion/google-fonts/Montserrat";
 
 const { fontFamily } = loadFont("normal", {
   weights: ["400", "700"],

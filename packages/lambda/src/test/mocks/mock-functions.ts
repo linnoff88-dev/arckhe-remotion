@@ -1,10 +1,10 @@
-import type {AwsProvider, AwsRegion} from '@remotion/lambda-client';
+import type {AwsProvider, AwsRegion} from '@arckhe-remotion/lambda-client';
 import type {
 	DeleteFunction,
 	FunctionInfo,
 	GetFunctions,
-} from '@remotion/serverless';
-import {VERSION} from 'remotion/version';
+} from '@arckhe-remotion/serverless';
+import {VERSION} from 'arckhe-remotion/version';
 
 export let mockFunctionsStore: (FunctionInfo & {
 	region: AwsRegion;

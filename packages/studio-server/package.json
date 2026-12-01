@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/studio-server"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/studio-server"
 	},
-	"name": "@remotion/studio-server",
+	"name": "@arckhe-remotion/studio-server",
 	"version": "4.0.417",
 	"description": "Run a Remotion Studio with a server backend",
 	"main": "dist",
@@ -17,7 +17,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"publishConfig": {
 		"access": "public"
@@ -27,9 +27,9 @@
 		"semver": "7.5.3",
 		"remotion": "workspace:*",
 		"recast": "0.23.11",
-		"@remotion/bundler": "workspace:*",
-		"@remotion/renderer": "workspace:*",
-		"@remotion/studio-shared": "workspace:*",
+		"@arckhe-remotion/bundler": "workspace:*",
+		"@arckhe-remotion/renderer": "workspace:*",
+		"@arckhe-remotion/studio-shared": "workspace:*",
 		"memfs": "3.4.3",
 		"source-map": "0.7.3",
 		"open": "^8.4.2"
@@ -39,7 +39,7 @@
 		"react": "catalog:",
 		"@babel/types": "7.24.0",
 		"@types/semver": "^7.3.4",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:",
 		"@types/node": "catalog:"
 	},

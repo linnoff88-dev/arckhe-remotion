@@ -30,7 +30,7 @@ test('<Html5Video> throws in web-renderer', async () => {
 			delayRenderTimeoutInMilliseconds: 5000,
 		}),
 	).rejects.toThrow(
-		'<Html5Video> is not supported in @remotion/web-renderer. Use <Video> from @remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
+		'<Html5Video> is not supported in @arckhe-remotion/web-renderer. Use <Video> from @arckhe-remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
 	);
 });
 
@@ -61,7 +61,7 @@ test('<Html5Audio> throws in web-renderer', async () => {
 			delayRenderTimeoutInMilliseconds: 5000,
 		}),
 	).rejects.toThrow(
-		'<Html5Audio> is not supported in @remotion/web-renderer. Use <Audio> from @remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
+		'<Html5Audio> is not supported in @arckhe-remotion/web-renderer. Use <Audio> from @arckhe-remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
 	);
 });
 
@@ -92,6 +92,6 @@ test('<OffthreadVideo> throws in web-renderer', async () => {
 			delayRenderTimeoutInMilliseconds: 5000,
 		}),
 	).rejects.toThrow(
-		'<OffthreadVideo> is not supported in @remotion/web-renderer. Use <Video> from @remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
+		'<OffthreadVideo> is not supported in @arckhe-remotion/web-renderer. Use <Video> from @arckhe-remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
 	);
 });

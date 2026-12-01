@@ -1,4 +1,4 @@
-import {evolvePath} from '@remotion/paths';
+import {evolvePath} from '@arckhe-remotion/paths';
 import React from 'react';
 import {AbsoluteFill, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 

@@ -1,4 +1,4 @@
-import {interpolate, NoReactInternals, random} from 'remotion/no-react';
+import {interpolate, NoReactInternals, random} from 'arckhe-remotion/no-react';
 export * from './constants';
 export {
 	artifactName,
@@ -47,13 +47,13 @@ export type {
 	ToOptions,
 	VideoImageFormat,
 	X264Preset,
-} from '@remotion/renderer';
-export type {BrowserSafeApis} from '@remotion/renderer/client';
-export {wrapWithErrorHandling} from '@remotion/renderer/error-handling';
-export {makeStreamer, makeStreamPayloadMessage} from '@remotion/streaming';
+} from '@arckhe-remotion/renderer';
+export type {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+export {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
+export {makeStreamer, makeStreamPayloadMessage} from '@arckhe-remotion/streaming';
 export type {_InternalTypes} from 'remotion';
-export type {DownloadBehavior, VideoConfig} from 'remotion/no-react';
-export {VERSION} from 'remotion/version';
+export type {DownloadBehavior, VideoConfig} from 'arckhe-remotion/no-react';
+export {VERSION} from 'arckhe-remotion/version';
 export {Await} from './await';
 export {calculateChunkTimes} from './calculate-chunk-times';
 export {

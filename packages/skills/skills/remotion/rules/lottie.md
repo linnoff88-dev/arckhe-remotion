@@ -9,14 +9,14 @@ metadata:
 
 ## Prerequisites
 
-First, the @remotion/lottie package needs to be installed.  
+First, the @arckhe-remotion/lottie package needs to be installed.  
 If it is not, use the following command:
 
 ```bash
-npx remotion add @remotion/lottie # If project uses npm
-bunx remotion add @remotion/lottie # If project uses bun
-yarn remotion add @remotion/lottie # If project uses yarn
-pnpm exec remotion add @remotion/lottie # If project uses pnpm
+npx remotion add @arckhe-remotion/lottie # If project uses npm
+bunx remotion add @arckhe-remotion/lottie # If project uses bun
+yarn remotion add @arckhe-remotion/lottie # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/lottie # If project uses pnpm
 ```
 
 ## Displaying a Lottie file
@@ -26,10 +26,10 @@ To import a Lottie animation:
 - Fetch the Lottie asset
 - Wrap the loading process in `delayRender()` and `continueRender()`
 - Save the animation data in a state
-- Render the Lottie animation using the `Lottie` component from the `@remotion/lottie` package
+- Render the Lottie animation using the `Lottie` component from the `@arckhe-remotion/lottie` package
 
 ```tsx
-import {Lottie, LottieAnimationData} from '@remotion/lottie';
+import {Lottie, LottieAnimationData} from '@arckhe-remotion/lottie';
 import {useEffect, useState} from 'react';
 import {cancelRender, continueRender, delayRender} from 'remotion';
 

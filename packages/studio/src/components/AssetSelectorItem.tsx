@@ -1,6 +1,6 @@
 import React, {useCallback, useContext, useMemo, useRef, useState} from 'react';
 import {Internals, type StaticFile} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {
 	BACKGROUND,
 	CLEAR_HOVER,

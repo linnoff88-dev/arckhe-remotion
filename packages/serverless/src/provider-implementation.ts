@@ -1,9 +1,9 @@
-import type {BundlerInternals} from '@remotion/bundler';
+import type {BundlerInternals} from '@arckhe-remotion/bundler';
 import type {
 	ChromiumOptions,
 	EmittedArtifact,
 	LogLevel,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import type {
 	CloudProvider,
 	DeleteAfter,
@@ -12,7 +12,7 @@ import type {
 	ProviderSpecifics,
 	ReceivedArtifact,
 	WebhookPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import type {LaunchedBrowser} from './get-browser-instance';
 
 export type MakeArtifactWithDetails<Provider extends CloudProvider> = (params: {

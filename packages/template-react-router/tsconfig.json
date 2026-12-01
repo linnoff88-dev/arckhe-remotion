@@ -3,7 +3,7 @@
     "**/*.ts",
     "**/*.tsx",
     ".react-router/types/**/*",
-    "app/remotion/constants.mjs",
+    "app/arckhe-remotion/constants.mjs",
     "deploy.mjs"
   ],
   "compilerOptions": {

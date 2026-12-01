@@ -2,8 +2,8 @@
 import type {
 	_InternalEbmlValue,
 	MediaParserInternalTypes,
-} from '@remotion/media-parser';
-import {MediaParserInternals} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
+import {MediaParserInternals} from '@arckhe-remotion/media-parser';
 
 type Prettify<T> = {
 	[K in keyof T]: T[K];

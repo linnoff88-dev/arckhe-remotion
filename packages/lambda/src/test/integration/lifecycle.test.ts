@@ -1,4 +1,4 @@
-import {LambdaClientInternals} from '@remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import {expect, test} from 'bun:test';
 
 test('Lifecycle', () => {

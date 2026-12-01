@@ -1,6 +1,6 @@
 # Remotion License
 
-In Remotion 5.0, the license will slightly change. [View the changes here](https://github.com/remotion-dev/remotion/pull/3750).
+In Remotion 5.0, the license will slightly change. [View the changes here](https://github.com/remotion-dev/arckhe-remotion/pull/3750).
 
 ---
 

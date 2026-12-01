@@ -12,10 +12,10 @@
   "license": "UNLICENSED",
   "dependencies": {
     "@react-three/fiber": "9.2.0",
-    "@remotion/cli": "workspace:*",
-    "@remotion/media": "workspace:*",
-    "@remotion/three": "workspace:*",
-    "@remotion/zod-types": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
+    "@arckhe-remotion/media": "workspace:*",
+    "@arckhe-remotion/three": "workspace:*",
+    "@arckhe-remotion/zod-types": "workspace:*",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "workspace:*",
@@ -24,7 +24,7 @@
     "mediabunny": "1.29.0"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
     "@types/react": "19.2.7",
     "@types/three": "0.170.0",
     "@types/web": "0.0.166",

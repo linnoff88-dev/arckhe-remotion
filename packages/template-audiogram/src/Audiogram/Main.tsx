@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, Sequence, useVideoConfig } from "remotion";
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 import { PaginatedCaptions } from "./Captions";
 import { Spectrum } from "./Spectrum";
 import {

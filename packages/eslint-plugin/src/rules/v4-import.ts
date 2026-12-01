@@ -9,7 +9,7 @@ type Options = [];
 type MessageIds = 'ImportConfig';
 
 const ImportConfig =
-	"Update the import to the new V4 location: import {Config} from '@remotion/cli/config'";
+	"Update the import to the new V4 location: import {Config} from '@arckhe-remotion/cli/config'";
 
 const rule = createRule<Options, MessageIds>({
 	name: 'v4-config-import',

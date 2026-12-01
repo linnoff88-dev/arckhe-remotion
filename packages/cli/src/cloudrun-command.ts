@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import {StudioServerInternals} from '@remotion/studio-server';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {Log} from './log';
 
 export const cloudrunCommand = async (
@@ -8,7 +8,7 @@ export const cloudrunCommand = async (
 	logLevel: LogLevel,
 ) => {
 	try {
-		const path = require.resolve('@remotion/cloudrun', {
+		const path = require.resolve('@arckhe-remotion/cloudrun', {
 			paths: [remotionRoot],
 		});
 		const {CloudrunInternals} = require(path);
@@ -32,7 +32,7 @@ export const cloudrunCommand = async (
 		Log.info({indent: false, logLevel}, 'You can install it using:');
 		Log.info(
 			{indent: false, logLevel},
-			`${installCommand} @remotion/cloudrun@${StudioServerInternals.getRemotionVersion()}`,
+			`${installCommand} @arckhe-remotion/cloudrun@${StudioServerInternals.getRemotionVersion()}`,
 		);
 		process.exit(1);
 	}

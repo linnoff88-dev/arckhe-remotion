@@ -1,5 +1,5 @@
-import {makeCancelSignal} from '@remotion/renderer';
-import type {AddRenderRequest} from '@remotion/studio-shared';
+import {makeCancelSignal} from '@arckhe-remotion/renderer';
+import type {AddRenderRequest} from '@arckhe-remotion/studio-shared';
 import type {ApiHandler} from '../api-types';
 
 export const handleAddRender: ApiHandler<AddRenderRequest, undefined> = ({

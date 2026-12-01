@@ -1,7 +1,7 @@
 import {
 	getAvailableContainers,
 	getDefaultAudioCodec,
-} from '@remotion/webcodecs';
+} from '@arckhe-remotion/webcodecs';
 import React from 'react';
 
 export const DefaultAudioCodecs: React.FC = () => {

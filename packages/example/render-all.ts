@@ -1,5 +1,5 @@
-import {bundle} from '@remotion/bundler';
-import {getCompositions, renderMedia} from '@remotion/renderer';
+import {bundle} from '@arckhe-remotion/bundler';
+import {getCompositions, renderMedia} from '@arckhe-remotion/renderer';
 import {webpackOverride} from './src/webpack-override.mjs';
 
 const start = async () => {

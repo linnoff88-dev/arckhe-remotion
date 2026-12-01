@@ -12,13 +12,13 @@
     "deploy": "node deploy.mjs"
   },
   "dependencies": {
-    "@remotion/bundler": "workspace:*",
-    "@remotion/cli": "workspace:*",
-    "@remotion/google-fonts": "workspace:*",
-    "@remotion/lambda": "workspace:*",
-    "@remotion/paths": "workspace:*",
-    "@remotion/player": "workspace:*",
-    "@remotion/shapes": "workspace:*",
+    "@arckhe-remotion/bundler": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
+    "@arckhe-remotion/google-fonts": "workspace:*",
+    "@arckhe-remotion/lambda": "workspace:*",
+    "@arckhe-remotion/paths": "workspace:*",
+    "@arckhe-remotion/player": "workspace:*",
+    "@arckhe-remotion/shapes": "workspace:*",
     "next": "16.1.5",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -26,8 +26,8 @@
     "zod": "3.22.3"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "workspace:*",
-    "@remotion/eslint-plugin": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-plugin": "workspace:*",
     "@types/node": "20.12.14",
     "@eslint/js": "9.38.0",
     "@types/react": "19.2.7",

@@ -1,4 +1,4 @@
-import {Pkgs, packages} from '@remotion/studio-shared';
+import {Pkgs, packages} from '@arckhe-remotion/studio-shared';
 import {CreateVideoInternals} from 'create-video';
 import {existsSync, lstatSync, readdirSync, writeFileSync} from 'fs';
 import {readFileSync} from 'node:fs';

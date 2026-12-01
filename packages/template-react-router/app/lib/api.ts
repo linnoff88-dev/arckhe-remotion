@@ -4,7 +4,7 @@ import {
   ProgressRequest,
   ProgressResponse,
   RenderRequest,
-} from "~/remotion/schemata";
+} from "~/arckhe-remotion/schemata";
 import { RenderResponse } from "./types";
 
 export type ApiResponse<Res> =

@@ -126,7 +126,7 @@ const extractFrameInternal = async ({
 		};
 	} catch (err) {
 		Internals.Log.info(
-			{logLevel, tag: '@remotion/media'},
+			{logLevel, tag: '@arckhe-remotion/media'},
 			`Error decoding ${src} at time ${timeInSeconds}: ${err}`,
 			err,
 		);

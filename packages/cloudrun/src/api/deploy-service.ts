@@ -1,6 +1,6 @@
 import type {google} from '@google-cloud/run/build/protos/protos';
-import type {LogLevel} from '@remotion/renderer';
-import {wrapWithErrorHandling} from '@remotion/renderer/error-handling';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
 import {
 	DEFAULT_MAX_INSTANCES,
 	DEFAULT_MIN_INSTANCES,

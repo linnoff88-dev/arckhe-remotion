@@ -603,7 +603,7 @@ que aceita texto e cores como props"
 ### Erro: "Cannot find module 'remotion'"
 
 ```bash
-npm install remotion @remotion/cli
+npm install remotion @arckhe-remotion/cli
 ```
 
 ### Erro: "Composition not found"
@@ -628,7 +628,7 @@ Verifique se registrou no Root.tsx:
 ### Fonte nêo carrega
 
 ```
-"Use @remotion/google-fonts para carregar a fonte [nome]"
+"Use @arckhe-remotion/google-fonts para carregar a fonte [nome]"
 ```
 
 ---

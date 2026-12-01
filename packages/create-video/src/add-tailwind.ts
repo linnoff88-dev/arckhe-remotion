@@ -63,7 +63,7 @@ export const addTailwindToConfig = (projectRoot: string) => {
 
 	const newLines = [
 		...headerLines,
-		`import { enableTailwind } from '@remotion/tailwind-v4';`,
+		`import { enableTailwind } from '@arckhe-remotion/tailwind-v4';`,
 		...tailLines,
 		'Config.overrideWebpackConfig(enableTailwind);',
 	];

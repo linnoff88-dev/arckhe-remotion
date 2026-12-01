@@ -1,4 +1,4 @@
-import {CliInternals} from '@remotion/cli';
+import {CliInternals} from '@arckhe-remotion/cli';
 import {Internals} from 'remotion';
 
 export type BundleProgress = {

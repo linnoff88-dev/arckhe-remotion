@@ -1,4 +1,4 @@
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React from 'react';
 import {Html5Video, interpolate, Sequence, useCurrentFrame} from 'remotion';
 

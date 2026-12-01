@@ -1,6 +1,6 @@
-import { zColor } from "@remotion/zod-types";
+import { zColor } from "@arckhe-remotion/zod-types";
 import { z } from "zod";
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 
 const baseVisualizerSchema = z.object({
   color: zColor(),

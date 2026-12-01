@@ -1,6 +1,6 @@
-import type {AnyRemotionOption} from '@remotion/renderer';
-import type {AvailableOptions} from '@remotion/renderer/client';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import type {AnyRemotionOption} from '@arckhe-remotion/renderer';
+import type {AvailableOptions} from '@arckhe-remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import {InfoBubble} from './InfoBubble';
 import {OptionExplainer} from './OptionExplainer';
 

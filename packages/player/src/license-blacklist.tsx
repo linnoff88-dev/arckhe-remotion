@@ -82,7 +82,7 @@ export const RenderWarningIfBlacklist: React.FC = () => {
 					cssText: `${style.cssText} !important;`,
 				});
 				div.innerHTML = `
-	        <a href="https://github.com/remotion-dev/remotion/pull/4589" style="color: white;">
+	        <a href="https://github.com/remotion-dev/arckhe-remotion/pull/4589" style="color: white;">
 	          Remotion Unlicensed – Contact hi@remotion.dev
 	        </a>
 	      `;
@@ -107,7 +107,7 @@ export const RenderWarningIfBlacklist: React.FC = () => {
 		<div style={style} className="warning-banner">
 			<a
 				style={{color: 'white'}}
-				href="https://github.com/remotion-dev/remotion/pull/4589"
+				href="https://github.com/remotion-dev/arckhe-remotion/pull/4589"
 			>
 				Remotion Unlicensed – Contact hi@remotion.dev
 			</a>

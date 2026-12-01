@@ -11,7 +11,7 @@ const output = await build({
 		'react/jsx-runtime',
 		'react',
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 		'lottie-web',
 	],
 });

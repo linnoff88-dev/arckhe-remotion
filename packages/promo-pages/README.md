@@ -1,4 +1,4 @@
-# @remotion/promo-pages
+# @arckhe-remotion/promo-pages
  
 ## Usage
  

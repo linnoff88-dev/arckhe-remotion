@@ -7,7 +7,7 @@ import React, {
 } from 'react';
 import type {_InternalTypes, SerializedJSONWithCustomFields} from 'remotion';
 import {getInputProps, Internals} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {type z} from 'zod';
 import {FastRefreshContext} from '../../fast-refresh-context';
 import {StudioServerConnectionCtx} from '../../helpers/client-id';

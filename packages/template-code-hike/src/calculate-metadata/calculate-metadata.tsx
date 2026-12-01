@@ -5,7 +5,7 @@ import { Props } from "../Main";
 import { schema } from "./schema";
 import { processSnippet } from "./process-snippet";
 import { getFiles } from "./get-files";
-import { measureText } from "@remotion/layout-utils";
+import { measureText } from "@arckhe-remotion/layout-utils";
 import {
   fontFamily,
   fontSize,

@@ -2,7 +2,7 @@ import {
 	Caption,
 	createTikTokStyleCaptions,
 	TikTokToken,
-} from '@remotion/captions';
+} from '@arckhe-remotion/captions';
 import React, {useMemo} from 'react';
 import {
 	Sequence,

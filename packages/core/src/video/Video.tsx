@@ -47,7 +47,7 @@ const VideoForwardingFunction: React.ForwardRefRenderFunction<
 
 	if (environment.isClientSideRendering) {
 		throw new Error(
-			'<Html5Video> is not supported in @remotion/web-renderer. Use <Video> from @remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
+			'<Html5Video> is not supported in @arckhe-remotion/web-renderer. Use <Video> from @arckhe-remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
 		);
 	}
 

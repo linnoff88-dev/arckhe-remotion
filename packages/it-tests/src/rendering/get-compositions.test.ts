@@ -1,4 +1,4 @@
-import {getCompositions} from '@remotion/renderer';
+import {getCompositions} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 
 test('getCompositions() should give a good error message if there is no compositions file', async () => {

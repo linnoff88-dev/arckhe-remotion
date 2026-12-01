@@ -4,7 +4,7 @@ import type {
 	MediaParserMatrixCoefficients,
 	MediaParserPrimaries,
 	MediaParserTransferCharacteristics,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {truthy} from '../../truthy';
 import {makeMatroskaBytes} from './matroska-utils';
 

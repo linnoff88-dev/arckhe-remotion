@@ -1,7 +1,7 @@
 import type {
 	SubscribeToFileExistenceRequest,
 	SubscribeToFileExistenceResponse,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import type {ApiHandler} from '../api-types';
 import {subscribeToFileExistenceWatchers} from '../file-existence-watchers';
 

@@ -1,4 +1,4 @@
-import {Button, InlineCode, Link} from '@remotion/design';
+import {Button, InlineCode, Link} from '@arckhe-remotion/design';
 import React, {useEffect, useState} from 'react';
 import {codeToHtml} from 'shikiji';
 import {

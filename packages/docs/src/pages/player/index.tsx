@@ -20,7 +20,7 @@ export default () => {
 	return (
 		<Layout>
 			<Head>
-				<title>@remotion/player</title>
+				<title>@arckhe-remotion/player</title>
 				<meta
 					name="description"
 					content="Embed videos that are written in React, and change them at runtime. Connect it to server-side rendering to turn them into real MP4 videos."

@@ -4,10 +4,10 @@ import type {
 	ColorSpace,
 	PixelFormat,
 	X264Preset,
-} from '@remotion/renderer';
-import type {RenderJob} from '@remotion/studio-shared';
-import type {WebRendererHardwareAcceleration} from '@remotion/web-renderer';
-import {NoReactInternals} from 'remotion/no-react';
+} from '@arckhe-remotion/renderer';
+import type {RenderJob} from '@arckhe-remotion/studio-shared';
+import type {WebRendererHardwareAcceleration} from '@arckhe-remotion/web-renderer';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {ClientRenderJob} from '../components/RenderQueue/client-side-render-types';
 import type {RenderModalState, WebRenderModalState} from '../state/modals';
 

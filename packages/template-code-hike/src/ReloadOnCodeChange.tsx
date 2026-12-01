@@ -1,7 +1,7 @@
-import { getStaticFiles, reevaluateComposition } from "@remotion/studio";
+import { getStaticFiles, reevaluateComposition } from "@arckhe-remotion/studio";
 import { useState } from "react";
 import React, { useEffect } from "react";
-import { watchPublicFolder } from "@remotion/studio";
+import { watchPublicFolder } from "@arckhe-remotion/studio";
 import { useRemotionEnvironment } from "remotion";
 
 const getCurrentHash = () => {

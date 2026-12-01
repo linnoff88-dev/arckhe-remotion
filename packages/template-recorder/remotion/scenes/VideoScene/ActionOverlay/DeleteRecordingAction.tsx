@@ -1,4 +1,4 @@
-import { deleteStaticFile, saveDefaultProps } from "@remotion/studio";
+import { deleteStaticFile, saveDefaultProps } from "@arckhe-remotion/studio";
 import React, { useCallback } from "react";
 import { useVideoConfig } from "remotion";
 import { z } from "zod";

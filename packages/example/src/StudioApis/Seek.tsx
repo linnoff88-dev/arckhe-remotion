@@ -1,4 +1,4 @@
-import {goToComposition, pause, play, seek, toggle} from '@remotion/studio';
+import {goToComposition, pause, play, seek, toggle} from '@arckhe-remotion/studio';
 import React, {useCallback} from 'react';
 import {AbsoluteFill} from 'remotion';
 

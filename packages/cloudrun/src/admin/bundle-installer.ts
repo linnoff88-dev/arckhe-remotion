@@ -1,4 +1,4 @@
-import {BundlerInternals} from '@remotion/bundler';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
 import {execSync} from 'child_process';
 import {copyFileSync, mkdirSync, rmSync} from 'fs';
 import path from 'path';

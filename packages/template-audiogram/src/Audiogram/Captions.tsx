@@ -1,7 +1,7 @@
 import React, { useMemo, useRef } from "react";
 import { useCurrentFrame } from "remotion";
 import { Word } from "./Word";
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 import { msToFrame } from "../helpers/ms-to-frame";
 import { getSentenceToDisplay } from "./sentence-to-display";
 import {

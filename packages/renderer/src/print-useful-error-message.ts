@@ -163,7 +163,7 @@ export const printUsefulErrorMessage = (
 		Log.info({indent, logLevel}, '💡 Remotion requires at least Libc 2.35.');
 		Log.info(
 			{indent, logLevel},
-			'💡 Get help for this issue: https://github.com/remotion-dev/remotion/issues/2439',
+			'💡 Get help for this issue: https://github.com/remotion-dev/arckhe-remotion/issues/2439',
 		);
 	}
 
@@ -174,7 +174,7 @@ export const printUsefulErrorMessage = (
 		);
 		Log.info(
 			{indent, logLevel},
-			'   https://github.com/remotion-dev/remotion/issues/2452',
+			'   https://github.com/remotion-dev/arckhe-remotion/issues/2452',
 		);
 	}
 
@@ -185,7 +185,7 @@ export const printUsefulErrorMessage = (
 		);
 		Log.info(
 			{indent, logLevel},
-			'   https://github.com/remotion-dev/remotion/issues/3864',
+			'   https://github.com/remotion-dev/arckhe-remotion/issues/3864',
 		);
 	}
 

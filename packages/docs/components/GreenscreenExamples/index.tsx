@@ -1,4 +1,4 @@
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React, {useCallback, useRef, useState} from 'react';
 import {AbsoluteFill, OffthreadVideo, useVideoConfig} from 'remotion';
 

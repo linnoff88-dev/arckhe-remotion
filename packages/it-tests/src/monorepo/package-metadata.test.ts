@@ -1,4 +1,4 @@
-import {Pkgs, apiDocs, descriptions} from '@remotion/studio-shared';
+import {Pkgs, apiDocs, descriptions} from '@arckhe-remotion/studio-shared';
 import {expect, test} from 'bun:test';
 import {writeFileSync} from 'fs';
 import {join} from 'path';
@@ -14,7 +14,7 @@ test('All packages should have a repository field', () => {
 			return {
 				...data,
 				repository: {
-					url: `https://github.com/remotion-dev/remotion/tree/main/packages/${pkg}`,
+					url: `https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/${pkg}`,
 				},
 			};
 		});
@@ -70,7 +70,7 @@ test('All packages should have a README.md file', () => {
 
 		const readmePath = join(path, '..', 'README.md');
 
-		const name = pkg === 'create-video' ? 'create-video' : `@remotion/${pkg}`;
+		const name = pkg === 'create-video' ? 'create-video' : `@arckhe-remotion/${pkg}`;
 
 		const webcodecsLicenseDisclaimer = [
 			'',
@@ -79,7 +79,7 @@ test('All packages should have a README.md file', () => {
 			'We consider a team of 4 or more people a "company".',
 			'',
 			'**For "companies"**: A Remotion Company license needs to be obtained to use this package.',
-			'In a future version of `@remotion/webcodecs`, this package will also require the purchase of a newly created "WebCodecs Conversion Seat". [Get in touch](https://remotion.dev/contact) with us if you are planning to use this package.',
+			'In a future version of `@arckhe-remotion/webcodecs`, this package will also require the purchase of a newly created "WebCodecs Conversion Seat". [Get in touch](https://remotion.dev/contact) with us if you are planning to use this package.',
 			'',
 			'**For individuals and teams up to 3**: You can use this package for free.',
 			'',
@@ -88,7 +88,7 @@ test('All packages should have a README.md file', () => {
 
 		const readme =
 			[
-				`# @remotion/${pkg}`,
+				`# @arckhe-remotion/${pkg}`,
 				description ? ' ' : null,
 				description ?? null,
 				' ',
@@ -103,7 +103,7 @@ test('All packages should have a README.md file', () => {
 				docs ? '```' : null,
 				docs ? ' ' : null,
 				docs
-					? 'When installing a Remotion package, make sure to align the version of all `remotion` and `@remotion/*` packages to the same version.'
+					? 'When installing a Remotion package, make sure to align the version of all `remotion` and `@arckhe-remotion/*` packages to the same version.'
 					: null,
 				docs
 					? 'Remove the `^` character from the version number to use the exact version.'

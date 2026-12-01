@@ -1,4 +1,4 @@
-import {Pkgs, descriptions} from '@remotion/studio-shared';
+import {Pkgs, descriptions} from '@arckhe-remotion/studio-shared';
 import {expect, test} from 'bun:test';
 import {writeFileSync} from 'fs';
 import {join} from 'path';
@@ -22,7 +22,7 @@ test('Should make a STATS.md file', () => {
 							? 'remotion'
 							: pkg === 'create-video'
 								? 'create-video'
-								: `@remotion/${pkg}`;
+								: `@arckhe-remotion/${pkg}`;
 					const description = descriptions[pkg as Pkgs];
 					if (!description) {
 						return null;

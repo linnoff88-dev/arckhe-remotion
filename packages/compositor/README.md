@@ -1,4 +1,4 @@
-# @remotion/compositor
+# @arckhe-remotion/compositor
  
 Rust binary for Remotion
  

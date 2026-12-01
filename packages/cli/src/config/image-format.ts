@@ -1,5 +1,5 @@
-import type {StillImageFormat, VideoImageFormat} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {StillImageFormat, VideoImageFormat} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {truthy} from '../truthy';
 
 let currentStillImageFormat: StillImageFormat | undefined;

@@ -183,7 +183,7 @@ const sidebars: SidebarsConfig = {
 
 		{
 			type: 'category',
-			label: '@remotion/animated-emoji',
+			label: '@arckhe-remotion/animated-emoji',
 			link: {
 				type: 'doc',
 				id: 'animated-emoji/index',
@@ -195,7 +195,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/animation-utils',
+			label: '@arckhe-remotion/animation-utils',
 			link: {
 				type: 'doc',
 				id: 'animation-utils/index',
@@ -207,7 +207,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/bundler',
+			label: '@arckhe-remotion/bundler',
 			link: {
 				type: 'doc',
 				id: 'bundler',
@@ -216,7 +216,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/captions',
+			label: '@arckhe-remotion/captions',
 			link: {
 				type: 'doc',
 				id: 'captions/api',
@@ -230,7 +230,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/cloudrun',
+			label: '@arckhe-remotion/cloudrun',
 			link: {
 				type: 'doc',
 				id: 'cloudrun/api',
@@ -258,7 +258,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/enable-scss',
+			label: '@arckhe-remotion/enable-scss',
 			link: {
 				type: 'doc',
 				id: 'enable-scss/overview',
@@ -267,7 +267,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/fonts',
+			label: '@arckhe-remotion/fonts',
 			link: {
 				type: 'doc',
 				id: 'fonts-api/fonts-api',
@@ -276,7 +276,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/gif',
+			label: '@arckhe-remotion/gif',
 			link: {
 				type: 'doc',
 				id: 'gif/index',
@@ -285,7 +285,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/google-fonts',
+			label: '@arckhe-remotion/google-fonts',
 			link: {
 				type: 'doc',
 				id: 'google-fonts/google-fonts',
@@ -299,7 +299,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/install-whisper-cpp',
+			label: '@arckhe-remotion/install-whisper-cpp',
 			link: {
 				type: 'doc',
 				id: 'install-whisper-cpp/index',
@@ -314,7 +314,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/layout-utils',
+			label: '@arckhe-remotion/layout-utils',
 			link: {
 				type: 'doc',
 				id: 'layout-utils/index',
@@ -330,7 +330,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/lambda',
+			label: '@arckhe-remotion/lambda',
 			link: {
 				type: 'doc',
 				id: 'lambda/api',
@@ -371,7 +371,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/licensing',
+			label: '@arckhe-remotion/licensing',
 			link: {
 				type: 'doc',
 				id: 'licensing/index',
@@ -380,7 +380,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/lottie',
+			label: '@arckhe-remotion/lottie',
 			link: {
 				type: 'doc',
 				id: 'lottie/lottie-index',
@@ -395,7 +395,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/media',
+			label: '@arckhe-remotion/media',
 			link: {
 				type: 'doc',
 				id: 'media/index',
@@ -410,7 +410,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/media-utils',
+			label: '@arckhe-remotion/media-utils',
 			link: {
 				type: 'doc',
 				id: 'media-utils/index',
@@ -431,7 +431,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/motion-blur',
+			label: '@arckhe-remotion/motion-blur',
 			link: {
 				type: 'doc',
 				id: 'motion-blur/index',
@@ -444,7 +444,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/noise',
+			label: '@arckhe-remotion/noise',
 			link: {
 				type: 'doc',
 				id: 'noise/index',
@@ -453,7 +453,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/light-leaks',
+			label: '@arckhe-remotion/light-leaks',
 			link: {
 				type: 'doc',
 				id: 'light-leaks/light-leaks-api',
@@ -462,7 +462,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/openai-whisper',
+			label: '@arckhe-remotion/openai-whisper',
 			link: {
 				type: 'doc',
 				id: 'openai-whisper/index',
@@ -471,7 +471,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/paths',
+			label: '@arckhe-remotion/paths',
 			link: {
 				type: 'doc',
 				id: 'paths/index',
@@ -500,7 +500,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/player',
+			label: '@arckhe-remotion/player',
 			link: {
 				type: 'doc',
 				id: 'player/installation',
@@ -518,7 +518,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/preload',
+			label: '@arckhe-remotion/preload',
 			link: {
 				type: 'doc',
 				id: 'preload/preload',
@@ -533,7 +533,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/renderer',
+			label: '@arckhe-remotion/renderer',
 			link: {
 				type: 'doc',
 				id: 'renderer',
@@ -559,7 +559,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/rive',
+			label: '@arckhe-remotion/rive',
 			link: {
 				type: 'doc',
 				id: 'rive/index',
@@ -568,7 +568,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/rounded-text-box',
+			label: '@arckhe-remotion/rounded-text-box',
 			link: {
 				type: 'doc',
 				id: 'rounded-text-box/index',
@@ -577,7 +577,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/shapes',
+			label: '@arckhe-remotion/shapes',
 			link: {
 				type: 'doc',
 				id: 'shapes/index',
@@ -603,7 +603,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/skia',
+			label: '@arckhe-remotion/skia',
 			link: {
 				type: 'doc',
 				id: 'skia/skia',
@@ -612,7 +612,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/studio',
+			label: '@arckhe-remotion/studio',
 			link: {
 				type: 'doc',
 				id: 'studio/api',
@@ -638,7 +638,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/tailwind',
+			label: '@arckhe-remotion/tailwind',
 			link: {
 				type: 'doc',
 				id: 'tailwind/tailwind',
@@ -647,7 +647,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/tailwind-v4',
+			label: '@arckhe-remotion/tailwind-v4',
 			link: {
 				type: 'doc',
 				id: 'tailwind-v4/overview',
@@ -656,7 +656,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/three',
+			label: '@arckhe-remotion/three',
 			link: {
 				type: 'doc',
 				id: 'three',
@@ -669,7 +669,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/transitions',
+			label: '@arckhe-remotion/transitions',
 			link: {
 				type: 'doc',
 				id: 'transitions/index',
@@ -719,7 +719,7 @@ const sidebars: SidebarsConfig = {
 
 		{
 			type: 'category',
-			label: '@remotion/web-renderer',
+			label: '@arckhe-remotion/web-renderer',
 			link: {
 				type: 'doc',
 				id: 'web-renderer/index',
@@ -740,7 +740,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/whisper-web',
+			label: '@arckhe-remotion/whisper-web',
 			link: {
 				type: 'doc',
 				id: 'whisper-web/index',
@@ -757,7 +757,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/zod-types',
+			label: '@arckhe-remotion/zod-types',
 			link: {
 				type: 'doc',
 				id: 'zod-types/index',
@@ -776,7 +776,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/media-parser (deprecated)',
+			label: '@arckhe-remotion/media-parser (deprecated)',
 			link: {
 				type: 'doc',
 				id: 'media-parser/index',
@@ -803,7 +803,7 @@ const sidebars: SidebarsConfig = {
 		},
 		{
 			type: 'category',
-			label: '@remotion/webcodecs (deprecated)',
+			label: '@arckhe-remotion/webcodecs (deprecated)',
 			link: {
 				type: 'doc',
 				id: 'webcodecs/index',

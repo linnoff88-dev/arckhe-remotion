@@ -4,14 +4,14 @@ import type {
 	OnBrowserDownload,
 	openBrowser,
 	RemotionServer,
-} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	Await,
 	CloudProvider,
 	ProviderSpecifics,
 	VideoConfig,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	validateDimension,
 	validateDurationInFrames,

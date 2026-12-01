@@ -1,5 +1,5 @@
-import {CliInternals} from '@remotion/cli';
-import type {LogLevel} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {getRegions} from '../../api/get-regions';
 import {parsedLambdaCli} from '../args';
 

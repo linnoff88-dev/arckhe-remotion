@@ -3,7 +3,7 @@ import type {
 	MediaParserInternalTypes,
 	MediaParserLogLevel,
 	MediaParserVideoSample,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import type {ConvertMediaContainer} from '../get-available-containers';
 import type {MakeTrackAudio, MakeTrackVideo} from './make-track-info';
 import type {ProgressTracker} from './progress-tracker';

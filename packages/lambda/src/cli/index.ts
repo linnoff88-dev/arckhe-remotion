@@ -1,13 +1,13 @@
-import {CliInternals} from '@remotion/cli';
-import {AwsProvider, LambdaClientInternals} from '@remotion/lambda-client';
-import {BINARY_NAME} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {AwsProvider, LambdaClientInternals} from '@arckhe-remotion/lambda-client';
+import {BINARY_NAME} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {
 	DOCS_URL,
 	FullClientSpecifics,
 	type ProviderSpecifics,
-} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
 import {ROLE_NAME} from '../api/iam-validation/suggested-policy';
 import {awsFullClientSpecifics} from '../functions/full-client-implementation';
 import {parsedLambdaCli} from './args';

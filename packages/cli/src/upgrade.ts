@@ -1,5 +1,5 @@
-import {RenderInternals, type LogLevel} from '@remotion/renderer';
-import {StudioServerInternals} from '@remotion/studio-server';
+import {RenderInternals, type LogLevel} from '@arckhe-remotion/renderer';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {execSync, spawn} from 'node:child_process';
 import {chalk} from './chalk';
 import {EXTRA_PACKAGES} from './extra-packages';
@@ -11,7 +11,7 @@ const getExtraPackageVersionsForRemotionVersion = (
 ): Record<string, string> => {
 	try {
 		const output = execSync(
-			`npm view @remotion/studio@${remotionVersion} dependencies --json`,
+			`npm view @arckhe-remotion/studio@${remotionVersion} dependencies --json`,
 			{encoding: 'utf-8', stdio: ['pipe', 'pipe', 'pipe']},
 		);
 		const dependencies = JSON.parse(output) as Record<string, string>;

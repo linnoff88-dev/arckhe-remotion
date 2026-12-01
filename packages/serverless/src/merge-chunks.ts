@@ -3,9 +3,9 @@ import type {
 	CombineChunksOnProgress,
 	FrameRange,
 	LogLevel,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 
-import type {DownloadBehavior} from '@remotion/serverless-client';
+import type {DownloadBehavior} from '@arckhe-remotion/serverless-client';
 import {
 	inspectErrors,
 	type CloudProvider,
@@ -16,7 +16,7 @@ import {
 	type RenderMetadata,
 	type SerializedInputProps,
 	type ServerlessCodec,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import fs from 'fs';
 import {cleanupProps} from './cleanup-props';
 import {concatVideos} from './concat-videos';

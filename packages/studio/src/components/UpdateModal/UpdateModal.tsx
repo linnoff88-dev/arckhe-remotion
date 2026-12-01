@@ -104,7 +104,7 @@ export const UpdateModal: React.FC<{
 					<a
 						style={link}
 						target="_blank"
-						href="https://github.com/remotion-dev/remotion/releases"
+						href="https://github.com/remotion-dev/arckhe-remotion/releases"
 					>
 						Release notes
 					</a>{' '}

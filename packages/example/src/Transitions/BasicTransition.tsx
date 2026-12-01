@@ -2,8 +2,8 @@ import {
 	springTiming,
 	TransitionSeries,
 	useTransitionProgress,
-} from '@remotion/transitions';
-import {slide} from '@remotion/transitions/slide';
+} from '@arckhe-remotion/transitions';
+import {slide} from '@arckhe-remotion/transitions/slide';
 import React from 'react';
 import {AbsoluteFill, Sequence} from 'remotion';
 

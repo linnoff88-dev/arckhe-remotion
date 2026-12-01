@@ -210,7 +210,7 @@ export const VideoForRendering: React.FC<InnerVideoProps> = ({
 					// action === 'fallback'
 					if (window.remotion_isMainTab) {
 						Internals.Log.warn(
-							{logLevel, tag: '@remotion/media'},
+							{logLevel, tag: '@arckhe-remotion/media'},
 							fallbackMessage,
 						);
 					}
@@ -434,7 +434,7 @@ export const VideoForRendering: React.FC<InnerVideoProps> = ({
 		if (loop) {
 			if (!replaceWithOffthreadVideo.durationInSeconds) {
 				const err = new Error(
-					`Cannot render video ${src}: @remotion/media was unable to render, and fell back to <OffthreadVideo>. Also, "loop" was set, but <OffthreadVideo> does not support looping and @remotion/media could also not determine the duration of the video.`,
+					`Cannot render video ${src}: @arckhe-remotion/media was unable to render, and fell back to <OffthreadVideo>. Also, "loop" was set, but <OffthreadVideo> does not support looping and @arckhe-remotion/media could also not determine the duration of the video.`,
 				);
 
 				cancelRender(err);

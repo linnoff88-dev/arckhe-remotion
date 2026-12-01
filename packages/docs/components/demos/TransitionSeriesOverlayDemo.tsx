@@ -1,5 +1,5 @@
-import {LightLeak} from '@remotion/light-leaks';
-import {TransitionSeries} from '@remotion/transitions';
+import {LightLeak} from '@arckhe-remotion/light-leaks';
+import {TransitionSeries} from '@arckhe-remotion/transitions';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 

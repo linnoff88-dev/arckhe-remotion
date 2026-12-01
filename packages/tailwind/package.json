@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/tailwind"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/tailwind"
 	},
-	"name": "@remotion/tailwind",
+	"name": "@arckhe-remotion/tailwind",
 	"version": "4.0.417",
 	"description": "Enable TailwindCSS support in Remotion (TailwindCSS v3)",
 	"main": "dist/cjs/index.js",
@@ -17,7 +17,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"dependencies": {
 		"autoprefixer": "10.4.20",
@@ -29,12 +29,12 @@
 		"tailwindcss": "3.4.13"
 	},
 	"peerDependencies": {
-		"@remotion/bundler": "workspace:*"
+		"@arckhe-remotion/bundler": "workspace:*"
 	},
 	"devDependencies": {
-		"@remotion/bundler": "workspace:*",
+		"@arckhe-remotion/bundler": "workspace:*",
 		"autoprefixer": "10.4.20",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

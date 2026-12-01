@@ -1,5 +1,5 @@
-import {parseMedia} from '@remotion/media-parser';
-import {getVideoMetadata} from '@remotion/media-utils';
+import {parseMedia} from '@arckhe-remotion/media-parser';
+import {getVideoMetadata} from '@arckhe-remotion/media-utils';
 import {useEffect} from 'react';
 import {staticFile} from 'remotion';
 
@@ -16,7 +16,7 @@ export const VideoParser: React.FC = () => {
 			},
 		}).then(({durationInSeconds, dimensions}) => {
 			console.log(
-				'@remotion/media-parser',
+				'@arckhe-remotion/media-parser',
 				durationInSeconds,
 				dimensions,
 				'in ',

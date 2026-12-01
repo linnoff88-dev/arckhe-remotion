@@ -1,13 +1,13 @@
-import {BundlerInternals} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import type {
 	ApiRoutes,
 	GitSource,
 	RenderDefaults,
 	RenderJob,
 	SymbolicatedStackFrame,
-} from '@remotion/studio-shared';
-import {SOURCE_MAP_ENDPOINT, getProjectName} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
+import {SOURCE_MAP_ENDPOINT, getProjectName} from '@arckhe-remotion/studio-shared';
 import fs, {createWriteStream} from 'fs';
 import {createReadStream, existsSync, statSync} from 'node:fs';
 import type {IncomingMessage, ServerResponse} from 'node:http';

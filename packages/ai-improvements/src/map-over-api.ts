@@ -23,7 +23,7 @@ const getSourceCodeLink = async (filePath: string) => {
 	}
 	const url = match[1];
 	const p = url.replace(
-		'https://github.com/remotion-dev/remotion/blob/main/',
+		'https://github.com/remotion-dev/arckhe-remotion/blob/main/',
 		'',
 	);
 

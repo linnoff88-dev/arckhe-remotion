@@ -9,16 +9,16 @@ import type {
 	LogLevel,
 	RenderMediaOnDownload,
 	StillImageFormat,
-} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	AggregateRenderProgress,
 	JobProgressCallback,
-} from '@remotion/studio-server';
-import type {BrowserDownloadState} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-server';
+import type {BrowserDownloadState} from '@arckhe-remotion/studio-shared';
 import {existsSync, mkdirSync} from 'node:fs';
 import path from 'node:path';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {defaultBrowserDownloadProgress} from '../browser-download-bar';
 import {chalk} from '../chalk';
 import {registerCleanupJob} from '../cleanup-before-quit';

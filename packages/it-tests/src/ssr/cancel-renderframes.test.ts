@@ -2,7 +2,7 @@ import {
 	ensureBrowser,
 	makeCancelSignal,
 	renderFrames,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import {beforeAll, expect, test} from 'bun:test';
 
 beforeAll(async () => {

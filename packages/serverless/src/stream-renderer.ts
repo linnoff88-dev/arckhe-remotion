@@ -1,15 +1,15 @@
-import type {EmittedArtifact, LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {EmittedArtifact, LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	CloudProvider,
 	OnMessage,
 	ProviderSpecifics,
 	ServerlessPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	deserializeArtifact,
 	ServerlessRoutines,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {writeFileSync} from 'fs';
 import {join} from 'path';
 import type {OverallProgressHelper} from './overall-render-progress';

@@ -29,7 +29,7 @@ import {getProResProfile} from './prores-profile';
 import {getStillFrame, setStillFrame} from './still-frame';
 import {getWebpackCaching} from './webpack-caching';
 
-import type {WebpackConfiguration} from '@remotion/bundler';
+import type {WebpackConfiguration} from '@arckhe-remotion/bundler';
 import type {
 	BrowserExecutable,
 	ChromeMode,
@@ -41,10 +41,10 @@ import type {
 	NumberOfGifLoops,
 	StillImageFormat,
 	VideoImageFormat,
-} from '@remotion/renderer';
-import type {HardwareAccelerationOption} from '@remotion/renderer/client';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import {StudioServerInternals} from '@remotion/studio-server';
+} from '@arckhe-remotion/renderer';
+import type {HardwareAccelerationOption} from '@arckhe-remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {setBrowserExecutable} from './browser-executable';
 import {
 	getBufferStateDelayInMilliseconds,

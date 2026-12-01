@@ -79,7 +79,7 @@ export const UseThisTake: React.FC<{
           setStatus(null);
         })
         .catch((err) => {
-          // ⚠️ might come from @remotion/webcodecs or from transcribe-video.ts
+          // ⚠️ might come from @arckhe-remotion/webcodecs or from transcribe-video.ts
           if ((err as Error).message.includes("aborted by user")) {
             aborted = true;
             return;
@@ -124,7 +124,7 @@ export const UseThisTake: React.FC<{
         });
       })
       .catch((err) => {
-        // ⚠️ might come from @remotion/webcodecs or from transcribe-video.ts
+        // ⚠️ might come from @arckhe-remotion/webcodecs or from transcribe-video.ts
         if ((err as Error).message.includes("aborted by user")) {
           return;
         }

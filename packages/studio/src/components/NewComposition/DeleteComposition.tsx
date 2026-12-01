@@ -1,4 +1,4 @@
-import type {RecastCodemod} from '@remotion/studio-shared';
+import type {RecastCodemod} from '@arckhe-remotion/studio-shared';
 import React, {useCallback, useContext, useMemo} from 'react';
 import {inlineCodeSnippet} from '../Menu/styles';
 import {ModalFooterContainer} from '../ModalFooter';

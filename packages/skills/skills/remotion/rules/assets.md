@@ -38,7 +38,7 @@ import {Img, staticFile} from 'remotion';
 **Videos:**
 
 ```tsx
-import {Video} from '@remotion/media';
+import {Video} from '@arckhe-remotion/media';
 import {staticFile} from 'remotion';
 
 <Video src={staticFile('clip.mp4')} />;
@@ -47,7 +47,7 @@ import {staticFile} from 'remotion';
 **Audio:**
 
 ```tsx
-import {Audio} from '@remotion/media';
+import {Audio} from '@arckhe-remotion/media';
 import {staticFile} from 'remotion';
 
 <Audio src={staticFile('music.mp3')} />;

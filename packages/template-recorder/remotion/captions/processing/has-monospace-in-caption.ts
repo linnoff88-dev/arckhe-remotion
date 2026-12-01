@@ -1,4 +1,4 @@
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 
 export const hasMonoSpaceInCaption = (caption: Caption) => {
   if (caption.text.split("").filter((char) => char === "`").length >= 2) {

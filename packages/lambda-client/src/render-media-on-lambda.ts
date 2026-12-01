@@ -13,11 +13,11 @@ import type {
 	ToOptions,
 	VideoImageFormat,
 	WebhookOption,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	ServerlessRoutines,
 	wrapWithErrorHandling,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {awsImplementation, type AwsProvider} from './aws-provider';
 import {
 	getCloudwatchMethodUrl,

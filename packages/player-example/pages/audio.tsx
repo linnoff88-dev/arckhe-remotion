@@ -1,4 +1,4 @@
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React, {useCallback, useState} from 'react';
 import {Html5Audio} from 'remotion';
 

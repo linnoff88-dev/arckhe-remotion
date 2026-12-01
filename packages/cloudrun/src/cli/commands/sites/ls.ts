@@ -1,5 +1,5 @@
-import {CliInternals} from '@remotion/cli';
-import type {LogLevel} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {displaySiteInfo} from '.';
 import {getSites} from '../../../api/get-sites';
 import {parsedCloudrunCli} from '../../args';

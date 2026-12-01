@@ -1,4 +1,4 @@
-import {StudioServerInternals} from '@remotion/studio-server';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {expect, test} from 'bun:test';
 import {readFileSync} from 'fs';
 import {resolve} from 'path';

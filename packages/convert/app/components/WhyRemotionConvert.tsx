@@ -1,4 +1,4 @@
-import {Card} from '@remotion/design';
+import {Card} from '@arckhe-remotion/design';
 import React from 'react';
 import {AwesomeIcon} from './AwesomeIcon';
 import {BoltIcon} from './BoltIcon';

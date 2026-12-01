@@ -1,4 +1,4 @@
-import {getCompositions, openBrowser, renderMedia} from '@remotion/renderer';
+import {getCompositions, openBrowser, renderMedia} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import {existsSync} from 'fs';
 import os from 'os';

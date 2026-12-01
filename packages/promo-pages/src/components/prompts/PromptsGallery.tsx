@@ -1,4 +1,4 @@
-import {Button, Card} from '@remotion/design';
+import {Button, Card} from '@arckhe-remotion/design';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {CardLikeButton} from './CardLikeButton';
 import {REMOTION_PRO_ORIGIN} from './config';

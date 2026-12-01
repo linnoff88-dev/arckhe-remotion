@@ -1,4 +1,4 @@
-import { noise3D } from "@remotion/noise";
+import { noise3D } from "@arckhe-remotion/noise";
 import React from "react";
 import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 

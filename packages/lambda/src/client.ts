@@ -1,1 +1,1 @@
-export * from '@remotion/lambda-client';
+export * from '@arckhe-remotion/lambda-client';

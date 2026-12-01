@@ -62,7 +62,7 @@ export function createScaffold<Props extends Record<string, unknown>>({
 	[Symbol.dispose]: () => void;
 } {
 	if (!ReactDOM.createRoot) {
-		throw new Error('@remotion/web-renderer requires React 18 or higher');
+		throw new Error('@arckhe-remotion/web-renderer requires React 18 or higher');
 	}
 
 	const div = document.createElement('div');

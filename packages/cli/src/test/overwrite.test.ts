@@ -1,4 +1,4 @@
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import {afterEach, beforeAll, expect, test} from 'bun:test';
 import {expectToThrow} from './expect-to-throw';
 

@@ -1,9 +1,9 @@
-import type {EmojiName} from '@remotion/animated-emoji';
+import type {EmojiName} from '@arckhe-remotion/animated-emoji';
 import {
 	getLottieMetadata,
 	Lottie,
 	type LottieAnimationData,
-} from '@remotion/lottie';
+} from '@arckhe-remotion/lottie';
 
 import React, {useEffect, useMemo, useState} from 'react';
 import {useDelayRender, useVideoConfig} from 'remotion';

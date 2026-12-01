@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/cli"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/cli"
 	},
-	"name": "@remotion/cli",
+	"name": "@arckhe-remotion/cli",
 	"version": "4.0.417",
 	"description": "Control Remotion features using the `npx remotion` command",
 	"main": "dist/index.js",
@@ -19,7 +19,7 @@
 		"make": "tsc -d"
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"exports": {
 		".": "./dist/index.js",
@@ -36,13 +36,13 @@
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "SEE LICENSE IN LICENSE.md",
 	"dependencies": {
-		"@remotion/bundler": "workspace:*",
-		"@remotion/media-utils": "workspace:*",
-		"@remotion/player": "workspace:*",
-		"@remotion/renderer": "workspace:*",
-		"@remotion/studio-shared": "workspace:*",
-		"@remotion/studio-server": "workspace:*",
-		"@remotion/studio": "workspace:*",
+		"@arckhe-remotion/bundler": "workspace:*",
+		"@arckhe-remotion/media-utils": "workspace:*",
+		"@arckhe-remotion/player": "workspace:*",
+		"@arckhe-remotion/renderer": "workspace:*",
+		"@arckhe-remotion/studio-shared": "workspace:*",
+		"@arckhe-remotion/studio-server": "workspace:*",
+		"@arckhe-remotion/studio": "workspace:*",
 		"dotenv": "9.0.2",
 		"minimist": "1.2.6",
 		"prompts": "2.4.2",
@@ -57,14 +57,14 @@
 		"@types/prompts": "^2.4.1",
 		"@types/prettier": "^2.7.2",
 		"@types/node": "catalog:",
-		"@remotion/zod-types": "workspace:*",
-		"@remotion/tailwind-v4": "workspace:*",
-		"@remotion/enable-scss": "workspace:*",
-		"@remotion/skia": "workspace:*",
+		"@arckhe-remotion/zod-types": "workspace:*",
+		"@arckhe-remotion/tailwind-v4": "workspace:*",
+		"@arckhe-remotion/enable-scss": "workspace:*",
+		"@arckhe-remotion/skia": "workspace:*",
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"zod": "catalog:",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

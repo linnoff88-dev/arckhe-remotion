@@ -1,7 +1,7 @@
 import { useThree } from "@react-three/fiber";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { Video } from "@remotion/media";
+import { Video } from "@arckhe-remotion/media";
 import { CanvasTexture, Texture } from "three";
 import {
   CAMERA_DISTANCE,

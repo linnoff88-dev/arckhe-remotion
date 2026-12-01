@@ -1,4 +1,4 @@
-// https://github.com/remotion-dev/remotion/issues/3412#issuecomment-1910120552
+// https://github.com/remotion-dev/arckhe-remotion/issues/3412#issuecomment-1910120552
 
 function getEnvVar() {
 	const parts = ['proc', 'ess', '.', 'en', 'v', '.', 'NOD', 'E_EN', 'V'];

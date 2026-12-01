@@ -1,5 +1,5 @@
-import {parseMedia} from '@remotion/media-parser';
-import {nodeReader} from '@remotion/media-parser/node';
+import {parseMedia} from '@arckhe-remotion/media-parser';
+import {nodeReader} from '@arckhe-remotion/media-parser/node';
 import {$} from 'bun';
 import fs from 'fs';
 import os from 'os';

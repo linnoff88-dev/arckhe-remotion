@@ -116,8 +116,8 @@ if (alias !== 'alias') {
 
 const INCLUDE_COMP_BREAKING_GET_COMPOSITIONS = false;
 
-import {parseMedia} from '@remotion/media-parser';
-import {zMatrix} from '@remotion/zod-types';
+import {parseMedia} from '@arckhe-remotion/media-parser';
+import {zMatrix} from '@arckhe-remotion/zod-types';
 import {ThreeDCheck} from './3DCheck';
 import {ThreeDContext} from './3DContext';
 import {ThreeDSvgContent} from './3DSvgContent';

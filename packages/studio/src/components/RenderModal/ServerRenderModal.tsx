@@ -9,15 +9,15 @@ import type {
 	StillImageFormat,
 	VideoImageFormat,
 	X264Preset,
-} from '@remotion/renderer';
-import type {HardwareAccelerationOption} from '@remotion/renderer/client';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+} from '@arckhe-remotion/renderer';
+import type {HardwareAccelerationOption} from '@arckhe-remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type {
 	RenderDefaults,
 	RequiredChromiumOptions,
 	UiOpenGlOptions,
-} from '@remotion/studio-shared';
-import {getDefaultOutLocation} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
+import {getDefaultOutLocation} from '@arckhe-remotion/studio-shared';
 import React, {
 	useCallback,
 	useContext,

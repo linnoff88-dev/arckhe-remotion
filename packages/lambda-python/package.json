@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/lambda-python"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/lambda-python"
 	},
-	"name": "@remotion/lambda-python",
+	"name": "@arckhe-remotion/lambda-python",
 	"private": true,
 	"version": "4.0.417",
 	"scripts": {

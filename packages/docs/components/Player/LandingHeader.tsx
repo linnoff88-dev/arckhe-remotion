@@ -15,7 +15,7 @@ export const LandingHeader: React.FC = () => {
 
   return (
     <div className={styles.container}>
-      <div style={logo}>@remotion/player</div>
+      <div style={logo}>@arckhe-remotion/player</div>
       <h1 className={styles.title}>
         Dynamic embedded
         <br />

@@ -1,15 +1,15 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/mcp"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/mcp"
 	},
-	"name": "@remotion/mcp",
+	"name": "@arckhe-remotion/mcp",
 	"version": "4.0.417",
 	"description": "Remotion's Model Context Protocol",
 	"main": "dist/esm/index.mjs",
 	"sideEffects": false,
 	"type": "module",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"bin": {
 		"remotion-mcp": "./dist/esm/index.mjs"
@@ -29,7 +29,7 @@
 	},
 	"peerDependencies": {},
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:",
 		"@types/command-line-args": "^5.2.3"
 	},

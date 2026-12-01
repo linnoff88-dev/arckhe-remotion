@@ -1,4 +1,4 @@
-import type {Size} from '@remotion/player';
+import type {Size} from '@arckhe-remotion/player';
 import React, {
 	useCallback,
 	useContext,

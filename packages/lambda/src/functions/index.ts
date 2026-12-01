@@ -1,11 +1,11 @@
-import type {AwsProvider} from '@remotion/lambda-client';
-import {LambdaClientInternals} from '@remotion/lambda-client';
+import type {AwsProvider} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import type {
 	RequestContext,
 	ResponseStream,
 	ServerlessPayload,
-} from '@remotion/serverless';
-import {innerHandler, streamWriter} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
+import {innerHandler, streamWriter} from '@arckhe-remotion/serverless';
 import {serverAwsImplementation} from './aws-server-implementation';
 import {streamifyResponse} from './helpers/streamify-response';
 

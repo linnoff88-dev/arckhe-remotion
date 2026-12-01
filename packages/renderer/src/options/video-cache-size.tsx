@@ -9,12 +9,12 @@ export const getMediaCacheSizeInBytes = () => {
 const cliFlag = 'media-cache-size-in-bytes' as const;
 
 export const mediaCacheSizeInBytesOption = {
-	name: '@remotion/media cache size',
+	name: '@arckhe-remotion/media cache size',
 	cliFlag,
 	description: () => (
 		<>
 			Specify the maximum size of the cache that <code>&lt;Video&gt;</code> and{' '}
-			<code>&lt;Audio&gt;</code> from <code>@remotion/media</code> may use
+			<code>&lt;Audio&gt;</code> from <code>@arckhe-remotion/media</code> may use
 			combined, in bytes. <br />
 			The default is half of the available system memory when the render starts.
 		</>

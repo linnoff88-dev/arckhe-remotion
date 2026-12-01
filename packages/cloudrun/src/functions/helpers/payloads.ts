@@ -1,4 +1,4 @@
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import {z} from 'zod';
 
 const codec = z.enum(BrowserSafeApis.validCodecs);

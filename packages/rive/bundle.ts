@@ -12,7 +12,7 @@ const output = await build({
 		'@rive-app/canvas-advanced',
 		'react',
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 	],
 });
 

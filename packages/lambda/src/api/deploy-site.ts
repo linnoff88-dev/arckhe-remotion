@@ -1,19 +1,19 @@
-import {type GitSource, type WebpackOverrideFn} from '@remotion/bundler';
-import type {AwsRegion, RequestHandler} from '@remotion/lambda-client';
-import {LambdaClientInternals, type AwsProvider} from '@remotion/lambda-client';
+import {type GitSource, type WebpackOverrideFn} from '@arckhe-remotion/bundler';
+import type {AwsRegion, RequestHandler} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals, type AwsProvider} from '@arckhe-remotion/lambda-client';
 import {
 	getSitesKey,
 	REMOTION_BUCKET_PREFIX,
-} from '@remotion/lambda-client/constants';
-import type {ToOptions} from '@remotion/renderer';
-import type {BrowserSafeApis} from '@remotion/renderer/client';
-import {wrapWithErrorHandling} from '@remotion/renderer/error-handling';
+} from '@arckhe-remotion/lambda-client/constants';
+import type {ToOptions} from '@arckhe-remotion/renderer';
+import type {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
 import type {
 	FullClientSpecifics,
 	ProviderSpecifics,
 	UploadDirProgress,
-} from '@remotion/serverless';
-import {validateBucketName, validatePrivacy} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
+import {validateBucketName, validatePrivacy} from '@arckhe-remotion/serverless';
 import fs from 'node:fs';
 import {awsFullClientSpecifics} from '../functions/full-client-implementation';
 import {getS3DiffOperations} from '../shared/get-s3-operations';

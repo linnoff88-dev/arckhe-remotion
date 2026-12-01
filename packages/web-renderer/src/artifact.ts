@@ -1,5 +1,5 @@
 import type {DownloadBehavior, TRenderAsset} from 'remotion';
-import {NoReactInternals, type ArtifactAsset} from 'remotion/no-react';
+import {NoReactInternals, type ArtifactAsset} from 'arckhe-remotion/no-react';
 
 export type EmittedArtifact = {
 	filename: string;

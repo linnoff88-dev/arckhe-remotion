@@ -1,4 +1,4 @@
-import { updateDefaultProps, writeStaticFile } from "@remotion/studio";
+import { updateDefaultProps, writeStaticFile } from "@arckhe-remotion/studio";
 import React from "react";
 import { staticFile } from "remotion";
 import {

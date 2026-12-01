@@ -11,12 +11,12 @@ import type {
 	OnMessage,
 	ServerlessRoutines,
 	StreamingMessage,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	formatMap,
 	makeStreamer,
 	messageTypeIdToMessageType,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {getLambdaClient} from './aws-clients';
 import type {AwsRegion} from './regions';
 

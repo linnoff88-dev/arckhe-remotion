@@ -1,4 +1,4 @@
-# @remotion/docusaurus-plugin
+# @arckhe-remotion/docusaurus-plugin
  
 ## Usage
  

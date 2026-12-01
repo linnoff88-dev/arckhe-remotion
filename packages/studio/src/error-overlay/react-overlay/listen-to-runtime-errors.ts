@@ -15,7 +15,7 @@ import {
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
  */
-import type {SymbolicatedStackFrame} from '@remotion/studio-shared';
+import type {SymbolicatedStackFrame} from '@arckhe-remotion/studio-shared';
 import {reloadUrl} from '../../helpers/url-state';
 import {
 	register as registerError,

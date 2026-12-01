@@ -1,4 +1,4 @@
-import { Rect } from "@remotion/shapes";
+import { Rect } from "@arckhe-remotion/shapes";
 import React from "react";
 import { AbsoluteFill } from "remotion";
 

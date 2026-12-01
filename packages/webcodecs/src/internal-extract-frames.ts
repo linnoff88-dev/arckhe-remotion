@@ -4,14 +4,14 @@ import type {
 	MediaParserVideoSample,
 	MediaParserVideoTrack,
 	ParseMedia,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {
 	MediaParserAbortError,
 	WEBCODECS_TIMESCALE,
 	hasBeenAborted,
 	mediaParserController,
-} from '@remotion/media-parser';
-import type {ParseMediaOnWorker} from '@remotion/media-parser/worker';
+} from '@arckhe-remotion/media-parser';
+import type {ParseMediaOnWorker} from '@arckhe-remotion/media-parser/worker';
 import {createVideoDecoder} from './create-video-decoder';
 import {withResolvers} from './create/with-resolvers';
 import {Log} from './log';

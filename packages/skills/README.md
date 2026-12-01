@@ -1,4 +1,4 @@
-# @remotion/skills
+# @arckhe-remotion/skills
  
 ## Usage
  

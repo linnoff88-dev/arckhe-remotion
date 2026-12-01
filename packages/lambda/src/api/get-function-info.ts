@@ -1,12 +1,12 @@
 import {GetFunctionCommand} from '@aws-sdk/client-lambda';
-import type {AwsRegion, RequestHandler} from '@remotion/lambda-client';
+import type {AwsRegion, RequestHandler} from '@arckhe-remotion/lambda-client';
 import {
 	getFunctionVersion,
 	LambdaClientInternals,
-} from '@remotion/lambda-client';
-import {DEFAULT_EPHEMERAL_STORAGE_IN_MB} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
-import type {FunctionInfo} from '@remotion/serverless';
+} from '@arckhe-remotion/lambda-client';
+import {DEFAULT_EPHEMERAL_STORAGE_IN_MB} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import type {FunctionInfo} from '@arckhe-remotion/serverless';
 
 export type GetFunctionInfoInput = {
 	region: AwsRegion;

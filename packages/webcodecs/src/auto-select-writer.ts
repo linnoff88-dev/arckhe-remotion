@@ -3,7 +3,7 @@ import {canUseWebFsWriter, webFsWriter} from './writers/web-fs';
 import type {
 	MediaParserInternalTypes,
 	MediaParserLogLevel,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {withResolvers} from './create/with-resolvers';
 import {Log} from './log';
 import {bufferWriter} from './writers/buffer';

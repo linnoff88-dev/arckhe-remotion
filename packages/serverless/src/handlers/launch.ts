@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-use-before-define */
-import type {EmittedArtifact, LogOptions} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {EmittedArtifact, LogOptions} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 
-import {validateCodec, VERSION} from '@remotion/serverless-client';
+import {validateCodec, VERSION} from '@arckhe-remotion/serverless-client';
 import {existsSync, mkdirSync, rmSync} from 'fs';
 import {type EventEmitter} from 'node:events';
 import {join} from 'path';
@@ -14,7 +14,7 @@ import type {
 	ProviderSpecifics,
 	RenderMetadata,
 	ServerlessPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	artifactName,
 	compressInputProps,
@@ -29,7 +29,7 @@ import {
 	validateFramesPerFunction,
 	validateOutname,
 	validatePrivacy,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {cleanupProps} from '../cleanup-props';
 import {findOutputFileInBucket} from '../find-output-file-in-bucket';
 import type {LaunchedBrowser} from '../get-browser-instance';

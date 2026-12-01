@@ -1,4 +1,4 @@
-import {zColor, zMatrix, zTextarea} from '@remotion/zod-types';
+import {zColor, zMatrix, zTextarea} from '@arckhe-remotion/zod-types';
 import React from 'react';
 import {AbsoluteFill, Sequence} from 'remotion';
 import {z} from 'zod';

@@ -72,21 +72,21 @@ Remotion requires that the top-level type is a z.object(), because the collectio
 
 ## Color picker
 
-For adding a color picker, use `zColor()` from `@remotion/zod-types`.
+For adding a color picker, use `zColor()` from `@arckhe-remotion/zod-types`.
 
 If it is not installed, use the following command:
 
 ```bash
-npx remotion add @remotion/zod-types # If project uses npm
-bunx remotion add @remotion/zod-types # If project uses bun
-yarn remotion add @remotion/zod-types # If project uses yarn
-pnpm exec remotion add @remotion/zod-types # If project uses pnpm
+npx remotion add @arckhe-remotion/zod-types # If project uses npm
+bunx remotion add @arckhe-remotion/zod-types # If project uses bun
+yarn remotion add @arckhe-remotion/zod-types # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/zod-types # If project uses pnpm
 ```
 
-Then import `zColor` from `@remotion/zod-types`:
+Then import `zColor` from `@arckhe-remotion/zod-types`:
 
 ```tsx
-import {zColor} from '@remotion/zod-types';
+import {zColor} from '@arckhe-remotion/zod-types';
 ```
 
 Then use it in the schema:

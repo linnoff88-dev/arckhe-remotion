@@ -1,4 +1,4 @@
-import {exampleVideos} from '@remotion/example-videos';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
 import {expect, test} from 'bun:test';
 import path from 'path';
 import {getSilentParts} from '../get-silent-parts';

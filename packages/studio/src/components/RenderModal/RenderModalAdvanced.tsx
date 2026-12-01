@@ -1,7 +1,7 @@
-import type {ChromeMode, Codec, X264Preset} from '@remotion/renderer';
-import type {HardwareAccelerationOption} from '@remotion/renderer/client';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import type {UiOpenGlOptions} from '@remotion/studio-shared';
+import type {ChromeMode, Codec, X264Preset} from '@arckhe-remotion/renderer';
+import type {HardwareAccelerationOption} from '@arckhe-remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import type {UiOpenGlOptions} from '@arckhe-remotion/studio-shared';
 import type {ChangeEvent} from 'react';
 import React, {useCallback, useMemo} from 'react';
 import {labelx264Preset} from '../../helpers/presets-labels';
@@ -444,7 +444,7 @@ export const RenderModalAdvanced: React.FC<{
 			{renderMode === 'audio' ? null : (
 				<div style={optionRow}>
 					<div style={label}>
-						Custom @remotion/media cache size
+						Custom @arckhe-remotion/media cache size
 						<Spacing x={0.5} />
 						<OptionExplainerBubble id="mediaCacheSizeInBytesOption" />
 					</div>
@@ -462,7 +462,7 @@ export const RenderModalAdvanced: React.FC<{
 					min={0}
 					max={2000 * 1024 * 1024}
 					step={1024}
-					name="@remotion/media cache size"
+					name="@arckhe-remotion/media cache size"
 					formatter={(w) => `${w} bytes`}
 					onValueChanged={changeMediaCacheSizeInBytes}
 					value={mediaCacheSizeInBytes}

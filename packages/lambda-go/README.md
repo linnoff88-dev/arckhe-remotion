@@ -1,4 +1,4 @@
-# @remotion/lambda-go
+# @arckhe-remotion/lambda-go
  
 ## Usage
  

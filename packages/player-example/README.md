@@ -1,4 +1,4 @@
-# @remotion/player-example
+# @arckhe-remotion/player-example
  
 ## Usage
  

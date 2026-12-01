@@ -201,7 +201,7 @@ export class MediaPlayer {
 				}
 
 				Internals.Log.error(
-					{logLevel: this.logLevel, tag: '@remotion/media'},
+					{logLevel: this.logLevel, tag: '@arckhe-remotion/media'},
 					`[MediaPlayer] Failed to recognize format for ${this.src}`,
 					error,
 				);
@@ -314,7 +314,7 @@ export class MediaPlayer {
 				}
 
 				Internals.Log.error(
-					{logLevel: this.logLevel, tag: '@remotion/media'},
+					{logLevel: this.logLevel, tag: '@arckhe-remotion/media'},
 					'[MediaPlayer] Failed to start audio and video iterators',
 					error,
 				);
@@ -326,7 +326,7 @@ export class MediaPlayer {
 
 			if (isNetworkError(err)) {
 				Internals.Log.error(
-					{logLevel: this.logLevel, tag: '@remotion/media'},
+					{logLevel: this.logLevel, tag: '@arckhe-remotion/media'},
 					`[MediaPlayer] Network/CORS error for ${this.src}`,
 					err,
 				);
@@ -334,7 +334,7 @@ export class MediaPlayer {
 			}
 
 			Internals.Log.error(
-				{logLevel: this.logLevel, tag: '@remotion/media'},
+				{logLevel: this.logLevel, tag: '@arckhe-remotion/media'},
 				'[MediaPlayer] Failed to initialize',
 				error,
 			);

@@ -4,11 +4,11 @@
  * and rewritten in TypeScript. This file is MIT licensed
  */
 
-import type {webpack} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {HotMiddlewareMessage, ModuleMap} from '@remotion/studio-shared';
-import {hotMiddlewareOptions} from '@remotion/studio-shared';
+import type {webpack} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {HotMiddlewareMessage, ModuleMap} from '@arckhe-remotion/studio-shared';
+import {hotMiddlewareOptions} from '@arckhe-remotion/studio-shared';
 import type {IncomingMessage, ServerResponse} from 'node:http';
 import {parse} from 'node:url';
 import type {WebpackStats} from './types';

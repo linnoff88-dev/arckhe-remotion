@@ -1,18 +1,18 @@
-import type {RequestHandler, RuntimePreference} from '@remotion/lambda-client';
+import type {RequestHandler, RuntimePreference} from '@arckhe-remotion/lambda-client';
 import {
 	LambdaClientInternals,
 	speculateFunctionName,
 	type AwsRegion,
-} from '@remotion/lambda-client';
-import {DEFAULT_EPHEMERAL_STORAGE_IN_MB} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
-import {wrapWithErrorHandling} from '@remotion/renderer/error-handling';
+} from '@arckhe-remotion/lambda-client';
+import {DEFAULT_EPHEMERAL_STORAGE_IN_MB} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
 import type {
 	CloudProvider,
 	FullClientSpecifics,
 	ProviderSpecifics,
-} from '@remotion/serverless';
-import {VERSION} from 'remotion/version';
+} from '@arckhe-remotion/serverless';
+import {VERSION} from 'arckhe-remotion/version';
 import {awsFullClientSpecifics} from '../functions/full-client-implementation';
 import {FUNCTION_ZIP_ARM64} from '../shared/function-zip-path';
 import {validateRuntimePreference} from '../shared/get-layers';

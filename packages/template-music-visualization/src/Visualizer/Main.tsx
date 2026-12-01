@@ -7,7 +7,7 @@ import { Waveform } from "./Waveform";
 import { BassOverlay } from "./BassOverlay";
 import { SongInfo } from "./SongInfo";
 import { FONT_FAMILY } from "../helpers/font";
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 
 const containerStyle: React.CSSProperties = {
   flexDirection: "column",

@@ -1,6 +1,6 @@
 import {allowESLintShareableConfig} from './patch-eslint';
 
-const baseExtends = ['eslint:recommended', 'plugin:@remotion/recommended'];
+const baseExtends = ['eslint:recommended', 'plugin:@arckhe-remotion/recommended'];
 
 const getRules = (typescript: boolean) => {
 	return {

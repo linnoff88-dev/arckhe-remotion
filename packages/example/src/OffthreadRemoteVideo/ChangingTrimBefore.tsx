@@ -1,4 +1,4 @@
-import {Audio} from '@remotion/media';
+import {Audio} from '@arckhe-remotion/media';
 import {
 	CalculateMetadataFunction,
 	Composition,

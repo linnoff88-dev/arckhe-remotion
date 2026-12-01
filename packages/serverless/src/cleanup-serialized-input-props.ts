@@ -2,8 +2,8 @@ import type {
 	CloudProvider,
 	ProviderSpecifics,
 	SerializedInputProps,
-} from '@remotion/serverless-client';
-import {inputPropsKey, resolvedPropsKey} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
+import {inputPropsKey, resolvedPropsKey} from '@arckhe-remotion/serverless-client';
 
 export const cleanupSerializedInputProps = async <
 	Provider extends CloudProvider,

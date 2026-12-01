@@ -1,4 +1,4 @@
-import { useWindowedAudioData, visualizeAudio } from "@remotion/media-utils";
+import { useWindowedAudioData, visualizeAudio } from "@arckhe-remotion/media-utils";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 
 interface BassOverlayProps {

@@ -19,7 +19,7 @@ turbo run make --filter='<package-name>'
 
 The current Remotion version can be found in `packages/core/src/version.ts`. The next version should increment the patch version by 1.
 
-Pull request titles should be in the format `\`[package-name]\``: [commit-message]`. For example, "`@remotion/player`: Add new feature.
+Pull request titles should be in the format `\`[package-name]\``: [commit-message]`. For example, "`@arckhe-remotion/player`: Add new feature.
 
 ## Before committing
 

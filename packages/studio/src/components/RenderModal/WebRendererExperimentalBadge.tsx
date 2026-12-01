@@ -35,7 +35,7 @@ export const WebRendererExperimentalBadge: React.FC = () => {
 			<div style={text}>
 				The Remotion Web Renderer is experimental.{' '}
 				<a
-					href="https://github.com/remotion-dev/remotion/issues/5913"
+					href="https://github.com/remotion-dev/arckhe-remotion/issues/5913"
 					target="_blank"
 					rel="noopener noreferrer"
 					style={link}

@@ -9,7 +9,7 @@ import { Text } from "./HelloWorld/Title";
 import { voices } from "./server/TextToSpeech/constants";
 import { RequestMetadata, VoiceType } from "./lib/interfaces";
 import { z } from "zod";
-import { zColor } from "@remotion/zod-types";
+import { zColor } from "@arckhe-remotion/zod-types";
 
 export const mySchema = z.object({
   titleText: z.string(),

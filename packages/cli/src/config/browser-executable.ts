@@ -1,4 +1,4 @@
-import type {BrowserExecutable} from '@remotion/renderer';
+import type {BrowserExecutable} from '@arckhe-remotion/renderer';
 
 let currentBrowserExecutablePath: BrowserExecutable = null;
 

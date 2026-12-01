@@ -1,4 +1,4 @@
-import {makeCancelSignal, renderMedia} from '@remotion/renderer';
+import {makeCancelSignal, renderMedia} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 
 test('Should be able to cancel render', async () => {

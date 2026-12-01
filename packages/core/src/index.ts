@@ -238,7 +238,7 @@ export const Config = new Proxy(proxyObj, {
 			console.warn('- Delete:');
 			console.warn('import {Config} from "remotion";');
 			console.warn('+ Replace:');
-			console.warn('import {Config} from "@remotion/cli/config";');
+			console.warn('import {Config} from "@arckhe-remotion/cli/config";');
 			console.warn();
 			console.warn(
 				'For more information, see https://www.remotion.dev/docs/4-0-migration.',

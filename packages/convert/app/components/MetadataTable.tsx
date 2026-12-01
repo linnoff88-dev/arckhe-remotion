@@ -42,7 +42,7 @@ export const MetadataDisplay: React.FC<{
 								{version ? (
 									<a
 										className="inline-flex flex-row items-center text-brand"
-										href={`https://github.com/remotion-dev/remotion/releases/v${version}`}
+										href={`https://github.com/remotion-dev/arckhe-remotion/releases/v${version}`}
 										target="_blank"
 									>
 										<svg

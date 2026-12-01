@@ -1,5 +1,5 @@
-import {fitTextOnNLines, measureText} from '@remotion/layout-utils';
-import {createRoundedTextBox} from '@remotion/rounded-text-box';
+import {fitTextOnNLines, measureText} from '@arckhe-remotion/layout-utils';
+import {createRoundedTextBox} from '@arckhe-remotion/rounded-text-box';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {z} from 'zod';

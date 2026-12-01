@@ -59,7 +59,7 @@ Remote URLs can be used directly without `staticFile()`:
 
 Ensure remote images have CORS enabled.
 
-For animated GIFs, use the `<Gif>` component from `@remotion/gif` instead.
+For animated GIFs, use the `<Gif>` component from `@arckhe-remotion/gif` instead.
 
 ## Sizing and positioning
 

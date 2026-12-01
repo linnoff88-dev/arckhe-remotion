@@ -1,4 +1,4 @@
-import { Config } from "@remotion/cli/config";
+import { Config } from "@arckhe-remotion/cli/config";
 
 /**
  * Note: When using the Node.JS APIs, the config file

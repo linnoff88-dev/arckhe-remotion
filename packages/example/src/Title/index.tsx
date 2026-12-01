@@ -1,4 +1,4 @@
-import {fillTextBox, measureText} from '@remotion/layout-utils';
+import {fillTextBox, measureText} from '@arckhe-remotion/layout-utils';
 import React from 'react';
 import {SpringConfig, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 

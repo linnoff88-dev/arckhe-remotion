@@ -1,4 +1,4 @@
-import {getVideoMetadata} from '@remotion/media-utils';
+import {getVideoMetadata} from '@arckhe-remotion/media-utils';
 import {ALL_FORMATS, Input, InputDisposedError, UrlSource} from 'mediabunny';
 import {useEffect, useState} from 'react';
 import {type TSequence} from 'remotion';

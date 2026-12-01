@@ -8,7 +8,7 @@ import {
   toCaptions,
   type WhisperModel,
   type Language,
-} from "@remotion/install-whisper-cpp";
+} from "@arckhe-remotion/install-whisper-cpp";
 import { execSync } from "child_process";
 import * as readline from "readline";
 

@@ -3,7 +3,7 @@ import type {
 	DeleteAfter,
 	StillImageFormat,
 	VideoImageFormat,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import type {DownloadBehavior} from 'remotion';
 import type {
 	OutNameInputWithoutCredentials,

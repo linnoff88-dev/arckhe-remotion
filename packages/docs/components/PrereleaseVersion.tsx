@@ -4,7 +4,7 @@ const FALLBACK_VERSION = '4.0.1';
 
 export const Prerelease: React.FC<{
 	readonly packageName: string;
-}> = ({packageName = '@remotion/lambda'}) => {
+}> = ({packageName = '@arckhe-remotion/lambda'}) => {
 	const version =
 		typeof URLSearchParams === 'undefined'
 			? FALLBACK_VERSION
@@ -16,8 +16,8 @@ export const Prerelease: React.FC<{
 		<div>
 			<pre className="code-container">
 				{[
-					'@remotion/bundler',
-					'@remotion/renderer',
+					'@arckhe-remotion/bundler',
+					'@arckhe-remotion/renderer',
 					packageName,
 					'remotion',
 				].map((r) => {

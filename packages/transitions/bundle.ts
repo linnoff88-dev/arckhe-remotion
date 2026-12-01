@@ -14,13 +14,13 @@ const output = await build({
 	],
 	external: [
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 		'react',
 		'react/jsx-runtime',
 		'react/jsx-runtime',
 		'react/jsx-dev-runtime',
-		'@remotion/paths',
-		'@remotion/shapes',
+		'@arckhe-remotion/paths',
+		'@arckhe-remotion/shapes',
 	],
 	naming: '[name].mjs',
 });

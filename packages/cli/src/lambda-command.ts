@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import {StudioServerInternals} from '@remotion/studio-server';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {Log} from './log';
 
 export const lambdaCommand = async (
@@ -8,7 +8,7 @@ export const lambdaCommand = async (
 	logLevel: LogLevel,
 ) => {
 	try {
-		const path = require.resolve('@remotion/lambda', {
+		const path = require.resolve('@arckhe-remotion/lambda', {
 			paths: [remotionRoot],
 		});
 		const {LambdaInternals} = require(path);
@@ -35,7 +35,7 @@ export const lambdaCommand = async (
 		Log.info({indent: false, logLevel}, 'You can install it using:');
 		Log.info(
 			{indent: false, logLevel},
-			`${installCommand} @remotion/lambda@${StudioServerInternals.getRemotionVersion()}`,
+			`${installCommand} @arckhe-remotion/lambda@${StudioServerInternals.getRemotionVersion()}`,
 		);
 		process.exit(1);
 	}

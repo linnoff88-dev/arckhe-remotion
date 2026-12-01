@@ -1,7 +1,7 @@
 // bun deploy-homepage-video.ts
 // Needs a .env
-import type {AwsRegion} from '@remotion/lambda';
-import {deploySite, getOrCreateBucket} from '@remotion/lambda';
+import type {AwsRegion} from '@arckhe-remotion/lambda';
+import {deploySite, getOrCreateBucket} from '@arckhe-remotion/lambda';
 
 const region: AwsRegion = 'us-west-2';
 
@@ -18,7 +18,7 @@ if (!process.env.REMOTION_AWS_ACCESS_KEY_ID?.endsWith('KQHJ')) {
 const {serveUrl} = await deploySite({
 	siteName: 'remotion-homepage',
 	bucketName,
-	entryPoint: './src/remotion/entry.ts',
+	entryPoint: './src/arckhe-remotion/entry.ts',
 	region,
 });
 

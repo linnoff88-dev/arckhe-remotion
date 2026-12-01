@@ -1,10 +1,10 @@
 {
-	"name": "@remotion/svg-3d-engine",
+	"name": "@arckhe-remotion/svg-3d-engine",
 	"dependencies": {
-		"@remotion/paths": "workspace:*"
+		"@arckhe-remotion/paths": "workspace:*"
 	},
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"main": "dist/cjs/index.js",
@@ -25,7 +25,7 @@
 	},
 	"version": "4.0.417",
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/svg-3d-engine"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/svg-3d-engine"
 	},
 	"description": "3D SVG extrusion effects",
 	"publishConfig": {

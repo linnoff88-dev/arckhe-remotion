@@ -1,4 +1,4 @@
-import {experts} from '@remotion/promo-pages/dist/experts/experts-data.js';
+import {experts} from '@arckhe-remotion/promo-pages/dist/experts/experts-data.js';
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import './font.css';

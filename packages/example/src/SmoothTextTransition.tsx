@@ -1,4 +1,4 @@
-import {StudioInternals, visualControl} from '@remotion/studio';
+import {StudioInternals, visualControl} from '@arckhe-remotion/studio';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 
 const Comp: React.FC = () => {

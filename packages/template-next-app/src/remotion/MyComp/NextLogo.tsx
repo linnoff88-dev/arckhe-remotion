@@ -1,4 +1,4 @@
-import { evolvePath } from "@remotion/paths";
+import { evolvePath } from "@arckhe-remotion/paths";
 import React, { useMemo } from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 

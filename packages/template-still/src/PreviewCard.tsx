@@ -3,7 +3,7 @@ import { AbsoluteFill } from "remotion";
 import "./fonts.css";
 import { Swirl } from "./Swirl";
 import { z } from "zod";
-import { zColor } from "@remotion/zod-types";
+import { zColor } from "@arckhe-remotion/zod-types";
 
 const fontFamily = "Inter";
 

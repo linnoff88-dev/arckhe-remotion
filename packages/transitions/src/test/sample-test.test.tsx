@@ -1,4 +1,4 @@
-import {Thumbnail} from '@remotion/player';
+import {Thumbnail} from '@arckhe-remotion/player';
 import {expect, test} from 'bun:test';
 import type React from 'react';
 import {renderToString} from 'react-dom/server';

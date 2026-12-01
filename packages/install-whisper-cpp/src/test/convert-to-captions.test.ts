@@ -1,4 +1,4 @@
-import {createTikTokStyleCaptions} from '@remotion/captions';
+import {createTikTokStyleCaptions} from '@arckhe-remotion/captions';
 import {expect, test} from 'bun:test';
 import {convertToCaptions} from '../convert-to-captions';
 import {toCaptions} from '../to-captions';

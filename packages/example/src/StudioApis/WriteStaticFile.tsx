@@ -1,4 +1,4 @@
-import {writeStaticFile} from '@remotion/studio';
+import {writeStaticFile} from '@arckhe-remotion/studio';
 import React, {useCallback} from 'react';
 import {AbsoluteFill} from 'remotion';
 

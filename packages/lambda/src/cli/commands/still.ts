@@ -1,18 +1,18 @@
-import {CliInternals} from '@remotion/cli';
-import {ConfigInternals} from '@remotion/cli/config';
-import {AwsProvider, LambdaClientInternals} from '@remotion/lambda-client';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {ConfigInternals} from '@arckhe-remotion/cli/config';
+import {AwsProvider, LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import {
 	BINARY_NAME,
 	DEFAULT_MAX_RETRIES,
 	DEFAULT_OUTPUT_PRIVACY,
-} from '@remotion/lambda-client/constants';
-import type {ChromiumOptions, LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import type {ProviderSpecifics} from '@remotion/serverless';
-import {validatePrivacy} from '@remotion/serverless';
+} from '@arckhe-remotion/lambda-client/constants';
+import type {ChromiumOptions, LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import type {ProviderSpecifics} from '@arckhe-remotion/serverless';
+import {validatePrivacy} from '@arckhe-remotion/serverless';
 import path from 'path';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {internalDownloadMedia} from '../../api/download-media';
 import {validateMaxRetries} from '../../shared/validate-retries';
 import {parsedLambdaCli} from '../args';

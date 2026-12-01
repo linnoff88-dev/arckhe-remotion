@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import {getDefaultOutLocation} from '@remotion/studio-shared';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {getDefaultOutLocation} from '@arckhe-remotion/studio-shared';
 import type {
 	RenderStillOnWebImageFormat,
 	WebRendererAudioCodec,
@@ -7,8 +7,8 @@ import type {
 	WebRendererHardwareAcceleration,
 	WebRendererQuality,
 	WebRendererVideoCodec,
-} from '@remotion/web-renderer';
-import {getDefaultAudioCodecForContainer} from '@remotion/web-renderer';
+} from '@arckhe-remotion/web-renderer';
+import {getDefaultAudioCodecForContainer} from '@arckhe-remotion/web-renderer';
 import {useCallback, useContext, useMemo, useState} from 'react';
 import {ShortcutHint} from '../../error-overlay/remotion-overlay/ShortcutHint';
 import {AudioIcon} from '../../icons/audio';

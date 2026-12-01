@@ -1,8 +1,8 @@
 import type { StaticFile } from "remotion";
 import { staticFile } from "remotion";
 import { z } from "zod";
-import { UnserializedSrt } from "../remotion/captions/srt/helpers/serialize-srt";
-import type { VideoSceneLayout } from "../remotion/layout/get-layout";
+import { UnserializedSrt } from "../arckhe-remotion/captions/srt/helpers/serialize-srt";
+import type { VideoSceneLayout } from "../arckhe-remotion/layout/get-layout";
 import { brand, linkType, platform } from "./endcard";
 import type { Dimensions } from "./layout";
 import { canvasLayout } from "./layout";

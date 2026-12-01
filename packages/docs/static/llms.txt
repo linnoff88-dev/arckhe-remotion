@@ -64,7 +64,7 @@ Those special tags accept regular CSS styles.
 If a video is included in the component it should use the "<Video>" tag.
 
 ```tsx
-import {Video} from '@remotion/media';
+import {Video} from '@arckhe-remotion/media';
 
 export const MyComp: React.FC = () => {
 	return (
@@ -92,10 +92,10 @@ export const MyComp: React.FC = () => {
 };
 ```
 
-If an animated GIF is included, the "@remotion/gif" package should be installed and the "<Gif>" tag should be used.
+If an animated GIF is included, the "@arckhe-remotion/gif" package should be installed and the "<Gif>" tag should be used.
 
 ```tsx
-import {Gif} from '@remotion/gif';
+import {Gif} from '@arckhe-remotion/gif';
 
 export const MyComp: React.FC = () => {
 	return (
@@ -110,7 +110,7 @@ export const MyComp: React.FC = () => {
 If audio is included, the "<Audio>" tag should be used.
 
 ```tsx
-import {Audio} from '@remotion/media';
+import {Audio} from '@arckhe-remotion/media';
 
 export const MyComp: React.FC = () => {
 	return <Audio src="https://remotion.dev/audio.mp3" />;
@@ -122,7 +122,7 @@ If an asset is referenced from the "public/" folder, it should be specified usin
 
 ```tsx
 import {staticFile} from 'remotion';
-import {Audio} from '@remotion/media';
+import {Audio} from '@arckhe-remotion/media';
 
 export const MyComp: React.FC = () => {
 	return <Audio src={staticFile('audio.mp3')} />;
@@ -216,17 +216,17 @@ export const MyComp: React.FC = () => {
 The "Series.Sequence" component works like "Sequence", but has no "from" prop.
 Instead, it has a "offset" prop shifts the start by a number of frames.
 
-For displaying multiple elements after another another and having a transition inbetween, the "TransitionSeries" component from "@remotion/transitions" can be used.
+For displaying multiple elements after another another and having a transition inbetween, the "TransitionSeries" component from "@arckhe-remotion/transitions" can be used.
 
 ```tsx
 import {
 	linearTiming,
 	springTiming,
 	TransitionSeries,
-} from '@remotion/transitions';
+} from '@arckhe-remotion/transitions';
 
-import {fade} from '@remotion/transitions/fade';
-import {wipe} from '@remotion/transitions/wipe';
+import {fade} from '@arckhe-remotion/transitions/fade';
+import {wipe} from '@arckhe-remotion/transitions/wipe';
 
 export const MyComp: React.FC = () => {
 	return (

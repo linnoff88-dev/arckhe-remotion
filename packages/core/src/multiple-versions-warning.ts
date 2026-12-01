@@ -24,7 +24,7 @@ export const checkMultipleRemotionVersions = () => {
 			return;
 		}
 
-		// @remotion/webcodecs will also set this variable for the purpose of
+		// @arckhe-remotion/webcodecs will also set this variable for the purpose of
 		// being picked up by Wappalyzer.
 		// If so, we can just override it because it is not the same as Remotion
 		if (

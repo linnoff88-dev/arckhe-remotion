@@ -55,7 +55,7 @@ O assistente vai perguntar:
 ### Instalar em projeto existente
 
 ```bash
-npm install remotion @remotion/cli @remotion/player
+npm install remotion @arckhe-remotion/cli @arckhe-remotion/player
 ```
 
 ---
@@ -797,11 +797,11 @@ const volume = interpolate(frame, [0, 30], [0, 1]);
 ### GIFs
 
 ```bash
-npm install @remotion/gif
+npm install @arckhe-remotion/gif
 ```
 
 ```tsx
-import { Gif } from "@remotion/gif";
+import { Gif } from "@arckhe-remotion/gif";
 import { staticFile } from "remotion";
 
 <Gif src={staticFile("animacao.gif")} width={500} height={500} />
@@ -814,11 +814,11 @@ import { staticFile } from "remotion";
 ### Three.js (3D)
 
 ```bash
-npm install @remotion/three three @react-three/fiber
+npm install @arckhe-remotion/three three @react-three/fiber
 ```
 
 ```tsx
-import { ThreeCanvas } from "@remotion/three";
+import { ThreeCanvas } from "@arckhe-remotion/three";
 import { useCurrentFrame } from "remotion";
 
 export const Cena3D = () => {
@@ -840,11 +840,11 @@ export const Cena3D = () => {
 ### Lottie (Animações After Effects)
 
 ```bash
-npm install @remotion/lottie lottie-web
+npm install @arckhe-remotion/lottie lottie-web
 ```
 
 ```tsx
-import { Lottie } from "@remotion/lottie";
+import { Lottie } from "@arckhe-remotion/lottie";
 import animacao from "./animacao.json";
 
 export const AnimacaoLottie = () => {
@@ -855,11 +855,11 @@ export const AnimacaoLottie = () => {
 ### Google Fonts
 
 ```bash
-npm install @remotion/google-fonts
+npm install @arckhe-remotion/google-fonts
 ```
 
 ```tsx
-import { loadFont } from "@remotion/google-fonts/Roboto";
+import { loadFont } from "@arckhe-remotion/google-fonts/Roboto";
 
 const { fontFamily } = loadFont();
 
@@ -898,8 +898,8 @@ npx remotion still MeuVideo thumbnail.png --frame=45
 ### Via código (Node.js)
 
 ```tsx
-import { renderMedia, selectComposition } from "@remotion/renderer";
-import { bundle } from "@remotion/bundler";
+import { renderMedia, selectComposition } from "@arckhe-remotion/renderer";
+import { bundle } from "@arckhe-remotion/bundler";
 
 const bundleLocation = await bundle({
   entryPoint: "./src/index.ts",
@@ -921,7 +921,7 @@ await renderMedia({
 ### AWS Lambda
 
 ```bash
-npm install @remotion/lambda
+npm install @arckhe-remotion/lambda
 ```
 
 Renderize vídeos na nuvem sem servidor. Veja a [documentaçêo do Lambda](https://remotion.dev/docs/lambda).
@@ -931,11 +931,11 @@ Renderize vídeos na nuvem sem servidor. Veja a [documentaçêo do Lambda](https
 ## Player (Embed em sites)
 
 ```bash
-npm install @remotion/player
+npm install @arckhe-remotion/player
 ```
 
 ```tsx
-import { Player } from "@remotion/player";
+import { Player } from "@arckhe-remotion/player";
 import { MeuVideo } from "./MeuVideo";
 
 export const MeuSite = () => {

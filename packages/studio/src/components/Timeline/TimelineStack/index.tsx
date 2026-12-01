@@ -1,5 +1,5 @@
-import type {GitSource} from '@remotion/studio-shared';
-import {SOURCE_MAP_ENDPOINT} from '@remotion/studio-shared';
+import type {GitSource} from '@arckhe-remotion/studio-shared';
+import {SOURCE_MAP_ENDPOINT} from '@arckhe-remotion/studio-shared';
 import React, {
 	useCallback,
 	useContext,

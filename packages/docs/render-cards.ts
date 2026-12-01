@@ -1,5 +1,5 @@
-import {bundle} from '@remotion/bundler';
-import {getCompositions, renderStill} from '@remotion/renderer';
+import {bundle} from '@arckhe-remotion/bundler';
+import {getCompositions, renderStill} from '@arckhe-remotion/renderer';
 import {execSync} from 'child_process';
 import fs from 'fs';
 import os from 'os';
@@ -152,7 +152,7 @@ execSync('bun x prettier src/data/articles.ts --write');
 
 // render cards
 const serveUrl = await bundle({
-	entryPoint: path.join(process.cwd(), './src/remotion/entry.ts'),
+	entryPoint: path.join(process.cwd(), './src/arckhe-remotion/entry.ts'),
 	publicDir: path.join(process.cwd(), 'static'),
 });
 const compositions = await getCompositions(serveUrl);

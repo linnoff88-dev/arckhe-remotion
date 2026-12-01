@@ -17,10 +17,10 @@ import type {
 	RenderMediaOnDownload,
 	VideoImageFormat,
 	X264Preset,
-} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {HardwareAccelerationOption} from '@remotion/renderer/client';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {HardwareAccelerationOption} from '@arckhe-remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type {
 	AggregateRenderProgress,
 	BundlingState,
@@ -29,17 +29,17 @@ import type {
 	JobProgressCallback,
 	RenderingProgressInput,
 	StitchingProgressInput,
-} from '@remotion/studio-server';
+} from '@arckhe-remotion/studio-server';
 import {
 	formatBytes,
 	type ArtifactProgress,
 	type BrowserDownloadState,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import fs, {existsSync} from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import type {_InternalTypes} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {defaultBrowserDownloadProgress} from '../browser-download-bar';
 import {chalk} from '../chalk';
 import {ConfigInternals} from '../config';

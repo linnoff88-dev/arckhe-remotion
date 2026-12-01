@@ -1,4 +1,4 @@
-# @remotion/ai-improvements
+# @arckhe-remotion/ai-improvements
  
 ## Usage
  

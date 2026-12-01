@@ -3,14 +3,14 @@ import type {
 	ChromiumOptions,
 	ToOptions,
 	VideoConfig,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	ServerlessRoutines,
 	VERSION,
 	compressInputProps,
 	getNeedsToUpload,
 	serializeOrThrow,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {awsImplementation} from './aws-provider';
 import type {AwsRegion} from './regions';
 import type {RequestHandler} from './types';

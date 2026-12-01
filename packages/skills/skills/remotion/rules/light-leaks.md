@@ -1,6 +1,6 @@
 ---
 name: light-leaks
-description: Light leak overlay effects for Remotion using @remotion/light-leaks.
+description: Light leak overlay effects for Remotion using @arckhe-remotion/light-leaks.
 metadata:
   tags: light-leaks, overlays, effects, transitions
 ---
@@ -9,21 +9,21 @@ metadata:
 
 This only works from Remotion 4.0.415 and up. Use `npx remotion versions` to check your Remotion version and `npx remotion upgrade` to upgrade your Remotion version.
 
-`<LightLeak>` from `@remotion/light-leaks` renders a WebGL-based light leak effect. It reveals during the first half of its duration and retracts during the second half.
+`<LightLeak>` from `@arckhe-remotion/light-leaks` renders a WebGL-based light leak effect. It reveals during the first half of its duration and retracts during the second half.
 
 Typically used inside a `<TransitionSeries.Overlay>` to play over the cut point between two scenes. See the **transitions** rule for `<TransitionSeries>` and overlay usage.
 
 ## Prerequisites
 
 ```bash
-npx remotion add @remotion/light-leaks
+npx remotion add @arckhe-remotion/light-leaks
 ```
 
 ## Basic usage with TransitionSeries
 
 ```tsx
-import { TransitionSeries } from "@remotion/transitions";
-import { LightLeak } from "@remotion/light-leaks";
+import { TransitionSeries } from "@arckhe-remotion/transitions";
+import { LightLeak } from "@arckhe-remotion/light-leaks";
 
 <TransitionSeries>
   <TransitionSeries.Sequence durationInFrames={60}>
@@ -47,7 +47,7 @@ import { LightLeak } from "@remotion/light-leaks";
 ## Customizing the look
 
 ```tsx
-import { LightLeak } from "@remotion/light-leaks";
+import { LightLeak } from "@arckhe-remotion/light-leaks";
 
 // Blue-tinted light leak with a different pattern
 <LightLeak seed={5} hueShift={240} />;
@@ -62,7 +62,7 @@ import { LightLeak } from "@remotion/light-leaks";
 
 ```tsx
 import { AbsoluteFill } from "remotion";
-import { LightLeak } from "@remotion/light-leaks";
+import { LightLeak } from "@arckhe-remotion/light-leaks";
 
 const MyComp: React.FC = () => (
   <AbsoluteFill>

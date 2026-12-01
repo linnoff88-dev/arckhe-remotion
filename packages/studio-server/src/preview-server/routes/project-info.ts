@@ -1,7 +1,7 @@
 import type {
 	ProjectInfoRequest,
 	ProjectInfoResponse,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import type {ApiHandler} from '../api-types';
 import {getProjectInfo} from '../project-info';
 

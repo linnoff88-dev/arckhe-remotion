@@ -1,4 +1,4 @@
-import type {Codec} from '@remotion/renderer';
+import type {Codec} from '@arckhe-remotion/renderer';
 
 export const humanReadableCodec = (codec: Codec) => {
 	if (codec === 'aac') {

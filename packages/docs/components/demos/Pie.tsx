@@ -1,4 +1,4 @@
-import {Pie} from '@remotion/shapes';
+import {Pie} from '@arckhe-remotion/shapes';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 

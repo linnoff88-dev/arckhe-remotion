@@ -1,4 +1,4 @@
-# @remotion/compositor-darwin-x64
+# @arckhe-remotion/compositor-darwin-x64
  
 MacOS x64 binary for the Remotion Rust code
  

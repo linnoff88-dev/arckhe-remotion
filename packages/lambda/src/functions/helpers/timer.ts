@@ -1,6 +1,6 @@
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {DebuggingTimer} from '@remotion/serverless';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {DebuggingTimer} from '@arckhe-remotion/serverless';
 
 const formatTime = (time: number) => {
 	return time + 'ms';

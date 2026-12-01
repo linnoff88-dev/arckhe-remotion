@@ -4,7 +4,7 @@ import type {
 	WebRendererContainer,
 	WebRendererQuality,
 	WebRendererVideoCodec,
-} from '@remotion/web-renderer';
+} from '@arckhe-remotion/web-renderer';
 import type {LogLevel} from 'remotion';
 
 export type ClientRenderJobProgress = {

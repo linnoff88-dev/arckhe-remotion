@@ -1,4 +1,4 @@
-import {getAvailableFonts} from '@remotion/google-fonts';
+import {getAvailableFonts} from '@arckhe-remotion/google-fonts';
 import React, {useCallback} from 'react';
 
 export const FontPicker: React.FC = () => {

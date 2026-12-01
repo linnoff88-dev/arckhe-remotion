@@ -1,17 +1,17 @@
 import {
   loadFont as loadRegular,
   fontFamily as regularFont,
-} from "@remotion/google-fonts/Inter";
+} from "@arckhe-remotion/google-fonts/Inter";
 
 import {
   loadFont as loadMonospace,
   fontFamily as monospaceFont,
-} from "@remotion/google-fonts/RobotoMono";
+} from "@arckhe-remotion/google-fonts/RobotoMono";
 
 import {
   fontFamily as endcardFont,
   loadFont as loadEndcard,
-} from "@remotion/google-fonts/Inter";
+} from "@arckhe-remotion/google-fonts/Inter";
 import { cancelRender, continueRender, delayRender } from "remotion";
 
 const regular = loadRegular("normal", {

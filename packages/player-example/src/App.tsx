@@ -6,7 +6,7 @@ import {
 	PlayerRef,
 	RenderLoading,
 	RenderPoster,
-} from '@remotion/player';
+} from '@arckhe-remotion/player';
 import React, {
 	ComponentType,
 	ReactNode,

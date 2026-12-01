@@ -1,15 +1,15 @@
 {
-	"name": "@remotion/webcodecs",
+	"name": "@arckhe-remotion/webcodecs",
 	"version": "4.0.417",
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",
 	"module": "dist/esm/index.mjs",
 	"sideEffects": false,
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/webcodecs"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/webcodecs"
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"scripts": {
 		"formatting": "prettier --experimental-cli src --check",
@@ -27,13 +27,13 @@
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "Remotion License (See https://remotion.dev/docs/webcodecs#license)",
 	"dependencies": {
-		"@remotion/media-parser": "workspace:*"
+		"@arckhe-remotion/media-parser": "workspace:*"
 	},
 	"peerDependencies": {},
 	"devDependencies": {
 		"@types/dom-webcodecs": "catalog:",
-		"@remotion/example-videos": "workspace:*",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/example-videos": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"playwright": "catalog:",
 		"vite": "5.4.21",
 		"@playwright/test": "1.55.1",

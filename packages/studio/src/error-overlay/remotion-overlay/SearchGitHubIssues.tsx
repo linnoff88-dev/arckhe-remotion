@@ -9,7 +9,7 @@ export const SearchGithubIssues: React.FC<{
 }> = ({message, canHaveKeyboardShortcuts}) => {
 	const openInBrowser = useCallback(() => {
 		window.open(
-			`https://github.com/remotion-dev/remotion/issues?q=${encodeURIComponent(
+			`https://github.com/remotion-dev/arckhe-remotion/issues?q=${encodeURIComponent(
 				message,
 			)}`,
 			'_blank',

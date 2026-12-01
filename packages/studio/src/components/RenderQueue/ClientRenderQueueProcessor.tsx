@@ -3,8 +3,8 @@ import type {
 	WebRendererContainer,
 	WebRendererQuality,
 	WebRendererVideoCodec,
-} from '@remotion/web-renderer';
-import {renderMediaOnWeb, renderStillOnWeb} from '@remotion/web-renderer';
+} from '@arckhe-remotion/web-renderer';
+import {renderMediaOnWeb, renderStillOnWeb} from '@arckhe-remotion/web-renderer';
 import {useCallback, useContext, useEffect} from 'react';
 import type {
 	ClientRenderJob,

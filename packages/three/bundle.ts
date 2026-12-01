@@ -10,8 +10,8 @@ const output = await build({
 	external: [
 		'react',
 		'remotion',
-		'@remotion/media-utils',
-		'remotion/no-react',
+		'@arckhe-remotion/media-utils',
+		'arckhe-remotion/no-react',
 		'react/jsx-runtime',
 		'@react-three/fiber',
 		'three/src/textures/VideoTexture.js',

@@ -1,5 +1,5 @@
-import type {Codec} from '@remotion/renderer';
-import {NoReactAPIs} from '@remotion/renderer/pure';
+import type {Codec} from '@arckhe-remotion/renderer';
+import {NoReactAPIs} from '@arckhe-remotion/renderer/pure';
 import {
 	customOutName,
 	outName,

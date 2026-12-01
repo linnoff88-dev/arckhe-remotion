@@ -9,7 +9,7 @@ import {
 } from "remotion";
 import type { Theme } from "../../../config/themes";
 
-import { Rect, Triangle } from "@remotion/shapes";
+import { Rect, Triangle } from "@arckhe-remotion/shapes";
 import { AbsoluteFill, interpolateColors } from "remotion";
 import { REGULAR_FONT } from "../../../config/fonts";
 

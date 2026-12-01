@@ -13,7 +13,7 @@ const output = await build({
 		'src/writers/web-fs.ts',
 	],
 	naming: '[name].mjs',
-	external: ['@remotion/media-parser'],
+	external: ['@arckhe-remotion/media-parser'],
 });
 
 if (!output.success) {

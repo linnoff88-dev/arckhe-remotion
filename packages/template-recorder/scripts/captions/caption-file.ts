@@ -1,4 +1,4 @@
-import { toCaptions, transcribe } from "@remotion/install-whisper-cpp";
+import { toCaptions, transcribe } from "@arckhe-remotion/install-whisper-cpp";
 import { spawn } from "child_process";
 import { existsSync, mkdirSync, rmSync, writeFileSync } from "fs";
 import { EOL, tmpdir } from "os";

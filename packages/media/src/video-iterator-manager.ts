@@ -67,7 +67,7 @@ export const videoIteratorManager = ({
 		}
 
 		Internals.Log.trace(
-			{logLevel, tag: '@remotion/media'},
+			{logLevel, tag: '@arckhe-remotion/media'},
 			`[MediaPlayer] Drew frame ${frame.timestamp.toFixed(3)}s`,
 		);
 	};

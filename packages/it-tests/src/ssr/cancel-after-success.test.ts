@@ -1,4 +1,4 @@
-import {makeCancelSignal, renderMedia} from '@remotion/renderer';
+import {makeCancelSignal, renderMedia} from '@arckhe-remotion/renderer';
 import {test} from 'bun:test';
 import fs from 'fs';
 import path from 'path';

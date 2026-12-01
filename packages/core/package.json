@@ -1,6 +1,6 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/core"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/core"
 	},
 	"name": "remotion",
 	"version": "4.0.417",
@@ -16,7 +16,7 @@
 		"make": "tsc -d && bun --env-file=../.env.bundle bundle.ts"
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "SEE LICENSE IN LICENSE.md",
@@ -34,7 +34,7 @@
 		"react-dom": "catalog:",
 		"webpack": "5.96.1",
 		"zod": "catalog:",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

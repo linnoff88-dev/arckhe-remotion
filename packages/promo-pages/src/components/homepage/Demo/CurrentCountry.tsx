@@ -1,4 +1,4 @@
-import {getBoundingBox, resetPath} from '@remotion/paths';
+import {getBoundingBox, resetPath} from '@arckhe-remotion/paths';
 import React from 'react';
 import {
 	AbsoluteFill,

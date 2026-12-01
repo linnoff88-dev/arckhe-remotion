@@ -1,6 +1,6 @@
-import {CliInternals} from '@remotion/cli';
-import type {LogLevel} from '@remotion/renderer';
-import {VERSION} from 'remotion/version';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {VERSION} from 'arckhe-remotion/version';
 import {displayServiceInfo, LEFT_COL} from '.';
 import {internalDeployService} from '../../../api/deploy-service';
 import {

@@ -1,4 +1,4 @@
-import {deleteStaticFile} from '@remotion/studio';
+import {deleteStaticFile} from '@arckhe-remotion/studio';
 import React, {useCallback} from 'react';
 import {AbsoluteFill, staticFile} from 'remotion';
 

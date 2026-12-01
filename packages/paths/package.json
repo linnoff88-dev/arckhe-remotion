@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/paths"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/paths"
 	},
-	"name": "@remotion/paths",
+	"name": "@arckhe-remotion/paths",
 	"version": "4.0.417",
 	"description": "Utilities for working with SVG paths",
 	"main": "dist/index.js",
@@ -18,7 +18,7 @@
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"keywords": [
 		"svg",
@@ -26,7 +26,7 @@
 		"utilities"
 	],
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"exports": {

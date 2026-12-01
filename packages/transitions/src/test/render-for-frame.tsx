@@ -1,7 +1,7 @@
 import {
 	makeMockCompositionManagerContext,
 	makeTimelineContext,
-} from '@remotion/test-utils';
+} from '@arckhe-remotion/test-utils';
 import {renderToString} from 'react-dom/server';
 import {Internals} from 'remotion';
 

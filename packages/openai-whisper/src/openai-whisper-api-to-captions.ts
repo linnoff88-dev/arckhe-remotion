@@ -1,4 +1,4 @@
-import type {Caption} from '@remotion/captions';
+import type {Caption} from '@arckhe-remotion/captions';
 import type {OpenAiVerboseTranscription} from './openai-format';
 
 export type OpenAiToCaptionsInput = {
@@ -31,7 +31,7 @@ export const openAiWhisperApiToCaptions = ({
 	for (let i = 0; i < transcription.words.length; i++) {
 		const word = transcription.words[i];
 		const firstWord = i === 0;
-		// https://github.com/remotion-dev/remotion/issues/5031
+		// https://github.com/remotion-dev/arckhe-remotion/issues/5031
 		if (firstWord) {
 			word.word = word.word.trimStart();
 		}

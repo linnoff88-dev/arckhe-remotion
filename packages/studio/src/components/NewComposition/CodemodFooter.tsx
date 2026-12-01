@@ -1,4 +1,4 @@
-import type {ProjectInfo, RecastCodemod} from '@remotion/studio-shared';
+import type {ProjectInfo, RecastCodemod} from '@arckhe-remotion/studio-shared';
 import React, {useCallback, useContext, useEffect, useState} from 'react';
 import {ShortcutHint} from '../../error-overlay/remotion-overlay/ShortcutHint';
 import {useKeybinding} from '../../helpers/use-keybinding';

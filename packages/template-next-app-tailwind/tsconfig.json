@@ -30,7 +30,7 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    "remotion/webpack-override.mjs",
+    "arckhe-remotion/webpack-override.mjs",
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [

@@ -1,4 +1,4 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import * as Crypto from 'node:crypto';
 import type {
 	InvokeWebhook,

@@ -1,4 +1,4 @@
-import {exampleVideos} from '@remotion/example-videos';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
 import path from 'path';
 import {getQualityControlModesForEncoder} from './get-quality-control-modes';
 import {getBenchmarks, hasBenchmark, saveBenchmark} from './persistance';

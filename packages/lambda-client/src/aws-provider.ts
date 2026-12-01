@@ -23,8 +23,8 @@ export type AwsProvider = {
 };
 
 import type {StorageClass} from '@aws-sdk/client-s3';
-import type {ProviderSpecifics} from '@remotion/serverless-client';
-import {expiryDays} from '@remotion/serverless-client';
+import type {ProviderSpecifics} from '@arckhe-remotion/serverless-client';
+import {expiryDays} from '@arckhe-remotion/serverless-client';
 import {EventEmitter} from 'node:events';
 import {bucketExistsInRegionImplementation} from './bucket-exists';
 import {callFunctionAsyncImplementation} from './call-lambda-async';

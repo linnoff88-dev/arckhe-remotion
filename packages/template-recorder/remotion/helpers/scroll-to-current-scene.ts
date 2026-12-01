@@ -1,6 +1,6 @@
 // In the props editor, scroll to the current scene
 
-import { focusDefaultPropsPath } from "@remotion/studio";
+import { focusDefaultPropsPath } from "@arckhe-remotion/studio";
 import { useEffect } from "react";
 import { useCurrentFrame } from "remotion";
 

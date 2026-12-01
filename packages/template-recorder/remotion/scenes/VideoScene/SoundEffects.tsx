@@ -4,7 +4,7 @@ import {
   isGrowingFromMiniature,
   isShrinkingToMiniature,
 } from "../../animations/webcam-transitions/helpers";
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 
 export const SoundEffects: React.FC<{
   previousScene: SceneAndMetadata | null;

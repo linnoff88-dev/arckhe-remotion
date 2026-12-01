@@ -1,4 +1,4 @@
-import type {SymbolicatedStackFrame} from '@remotion/studio-shared';
+import type {SymbolicatedStackFrame} from '@arckhe-remotion/studio-shared';
 import React, {useCallback, useState} from 'react';
 import {Button} from '../../components/Button';
 import {CodeFrame} from './CodeFrame';

@@ -1,4 +1,4 @@
-import type {RenderJob} from '@remotion/studio-shared';
+import type {RenderJob} from '@arckhe-remotion/studio-shared';
 import React, {useMemo} from 'react';
 import type {AnyRenderJob} from './context';
 import {isClientRenderJob} from './context';

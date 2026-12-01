@@ -1,9 +1,9 @@
-import {MediaParserVideoTrack} from '@remotion/media-parser';
+import {MediaParserVideoTrack} from '@arckhe-remotion/media-parser';
 import {
 	ConvertMediaProgress,
 	convertMedia,
 	webcodecsController,
-} from '@remotion/webcodecs';
+} from '@arckhe-remotion/webcodecs';
 import React, {useCallback, useRef, useState} from 'react';
 import {flushSync} from 'react-dom';
 import {AbsoluteFill} from 'remotion';

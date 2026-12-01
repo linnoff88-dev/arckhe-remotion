@@ -68,7 +68,7 @@ export const showcaseVideos: ShowcaseVideo[] = [
 			},
 			{
 				type: 'tutorial',
-				url: 'https://mux.com/blog/visualize-mux-data-with-remotion/',
+				url: 'https://mux.com/blog/visualize-mux-data-with-arckhe-remotion/',
 			},
 		],
 		author: {
@@ -1199,7 +1199,7 @@ export const showcaseVideos: ShowcaseVideo[] = [
     links: [
       {
         type: "source_code",
-        url: "https://github.com/pomber/record-talk-with-remotion/",
+        url: "https://github.com/pomber/record-talk-with-arckhe-remotion/",
       },
       {
         type: "video",
@@ -1503,7 +1503,7 @@ export const showcaseVideos: ShowcaseVideo[] = [
       },
       {
         type: "video",
-        url: "https://portfolio-varunpbardwaj.vercel.app/remotion/neenaadena/",
+        url: "https://portfolio-varunpbardwaj.vercel.app/arckhe-remotion/neenaadena/",
       },
     ],
     author: {

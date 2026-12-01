@@ -1,5 +1,5 @@
 {
-	"name": "@remotion/convert",
+	"name": "@arckhe-remotion/convert",
 	"version": "4.0.417",
 	"private": true,
 	"sideEffects": false,
@@ -30,13 +30,13 @@
 		"@remix-run/node": "^2.15.2",
 		"@remix-run/react": "^2.15.2",
 		"@remix-run/serve": "^2.15.2",
-		"@remotion/captions": "workspace:*",
-		"@remotion/design": "workspace:*",
-		"@remotion/layout-utils": "workspace:*",
-		"@remotion/paths": "workspace:*",
-		"@remotion/player": "workspace:*",
-		"@remotion/shapes": "workspace:*",
-		"@remotion/whisper-web": "workspace:*",
+		"@arckhe-remotion/captions": "workspace:*",
+		"@arckhe-remotion/design": "workspace:*",
+		"@arckhe-remotion/layout-utils": "workspace:*",
+		"@arckhe-remotion/paths": "workspace:*",
+		"@arckhe-remotion/player": "workspace:*",
+		"@arckhe-remotion/shapes": "workspace:*",
+		"@arckhe-remotion/whisper-web": "workspace:*",
 		"@vercel/remix": "^2.15.2",
 		"@vidstack/react": "1.12.13",
 		"class-variance-authority": "^0.7.0",
@@ -56,7 +56,7 @@
 	},
 	"devDependencies": {
 		"@remix-run/dev": "^2.15.2",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"@tailwindcss/postcss": "4.1.1",
 		"@types/dom-webcodecs": "catalog:",
 		"eslint": "catalog:",
@@ -69,7 +69,7 @@
 		"node": ">=20.0.0"
 	},
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/convert"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/convert"
 	},
 	"homepage": "https://convert.remotion.dev",
 	"description": "Video conversion tool - convert.remotion.dev"

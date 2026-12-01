@@ -1,4 +1,4 @@
-import type {MediaParserInternalTypes} from '@remotion/media-parser';
+import type {MediaParserInternalTypes} from '@arckhe-remotion/media-parser';
 
 const createContent: MediaParserInternalTypes['CreateContent'] = async ({
 	filename,

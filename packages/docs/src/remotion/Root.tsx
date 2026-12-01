@@ -1,4 +1,4 @@
-import {experts} from '@remotion/promo-pages/dist/experts/experts-data.js';
+import {experts} from '@arckhe-remotion/promo-pages/dist/experts/experts-data.js';
 import {CreateVideoInternals} from 'create-video';
 import React from 'react';
 import {Folder, Still} from 'remotion';

@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/lambda-go"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/lambda-go"
 	},
-	"name": "@remotion/lambda-go",
+	"name": "@arckhe-remotion/lambda-go",
 	"private": true,
 	"version": "4.0.417",
 	"scripts": {

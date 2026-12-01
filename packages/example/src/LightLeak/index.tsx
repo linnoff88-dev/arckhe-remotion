@@ -1,4 +1,4 @@
-import {LightLeak} from '@remotion/light-leaks';
+import {LightLeak} from '@arckhe-remotion/light-leaks';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 

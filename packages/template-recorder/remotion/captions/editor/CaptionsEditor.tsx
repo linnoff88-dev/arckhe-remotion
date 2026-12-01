@@ -1,5 +1,5 @@
-import { Caption } from "@remotion/captions";
-import { writeStaticFile } from "@remotion/studio";
+import { Caption } from "@arckhe-remotion/captions";
+import { writeStaticFile } from "@arckhe-remotion/studio";
 import React, { useCallback, useEffect } from "react";
 import ReactDOM from "react-dom";
 import { AbsoluteFill } from "remotion";

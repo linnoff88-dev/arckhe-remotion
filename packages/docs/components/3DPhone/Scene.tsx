@@ -1,7 +1,7 @@
 /* eslint-disable react/no-unknown-property */
-import type {VideoMetadata} from '@remotion/media-utils';
-import {getVideoMetadata} from '@remotion/media-utils';
-import {ThreeCanvas, useVideoTexture} from '@remotion/three';
+import type {VideoMetadata} from '@arckhe-remotion/media-utils';
+import {getVideoMetadata} from '@arckhe-remotion/media-utils';
+import {ThreeCanvas, useVideoTexture} from '@arckhe-remotion/three';
 import React, {useEffect, useRef, useState} from 'react';
 import {AbsoluteFill, Html5Video, useVideoConfig} from 'remotion';
 import {Phone} from './Phone';

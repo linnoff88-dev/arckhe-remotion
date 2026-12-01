@@ -1,4 +1,4 @@
-import type {ArtifactAsset, TRenderAsset} from 'remotion/no-react';
+import type {ArtifactAsset, TRenderAsset} from 'arckhe-remotion/no-react';
 import type {Page} from './browser/BrowserPage';
 import {puppeteerEvaluateWithCatch} from './puppeteer-evaluate';
 

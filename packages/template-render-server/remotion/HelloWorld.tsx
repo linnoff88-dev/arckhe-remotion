@@ -10,7 +10,7 @@ import { Logo } from "./HelloWorld/Logo";
 import { Subtitle } from "./HelloWorld/Subtitle";
 import { Title } from "./HelloWorld/Title";
 import { z } from "zod";
-import { zColor } from "@remotion/zod-types";
+import { zColor } from "@arckhe-remotion/zod-types";
 
 export const helloWorldCompSchema = z.object({
   titleText: z.string(),

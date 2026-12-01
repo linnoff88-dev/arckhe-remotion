@@ -1,7 +1,7 @@
 import { RemotionExample } from "./index";
 
 export const animatedShapesCode = `import { AbsoluteFill, useCurrentFrame, useVideoConfig, spring, interpolate } from "remotion";
-import { Circle, Triangle, Rect, Star } from "@remotion/shapes";
+import { Circle, Triangle, Rect, Star } from "@arckhe-remotion/shapes";
 
 export const MyAnimation = () => {
   const frame = useCurrentFrame();

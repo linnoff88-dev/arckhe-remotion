@@ -1,4 +1,4 @@
-import {fitText} from '@remotion/layout-utils';
+import {fitText} from '@arckhe-remotion/layout-utils';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {z} from 'zod';

@@ -1,6 +1,6 @@
-import {CliInternals} from '@remotion/cli';
-import {getSites} from '@remotion/lambda-client';
-import type {LogLevel} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {getSites} from '@arckhe-remotion/lambda-client';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {getAwsRegion} from '../../get-aws-region';
 import {dateString} from '../../helpers/date-string';
 

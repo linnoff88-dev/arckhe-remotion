@@ -2,7 +2,7 @@ import {execSync} from 'node:child_process';
 import fs, {rmSync} from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import {chalk} from './chalk';
 import {findRemotionRoot} from './find-closest-package-json';
 import {isServeUrl} from './is-serve-url';

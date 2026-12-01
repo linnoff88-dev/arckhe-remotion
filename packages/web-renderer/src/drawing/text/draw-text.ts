@@ -32,9 +32,9 @@ export const drawText = ({
 			Internals.Log.warn(
 				{
 					logLevel,
-					tag: '@remotion/web-renderer',
+					tag: '@arckhe-remotion/web-renderer',
 				},
-				'Detected "writing-mode" CSS property. Vertical text is not yet supported in @remotion/web-renderer',
+				'Detected "writing-mode" CSS property. Vertical text is not yet supported in @arckhe-remotion/web-renderer',
 			);
 			return;
 		}

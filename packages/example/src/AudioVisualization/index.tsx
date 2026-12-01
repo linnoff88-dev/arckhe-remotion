@@ -2,7 +2,7 @@ import {
 	useAudioData,
 	visualizeAudio,
 	visualizeAudioWaveform,
-} from '@remotion/media-utils';
+} from '@arckhe-remotion/media-utils';
 import {transparentize} from 'polished';
 import React from 'react';
 import {

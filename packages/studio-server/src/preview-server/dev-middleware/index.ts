@@ -1,5 +1,5 @@
-import type {webpack} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
+import type {webpack} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import type {MiddleWare} from './middleware';
 import {middleware} from './middleware';
 import {setupHooks} from './setup-hooks';

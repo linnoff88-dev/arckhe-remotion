@@ -1,4 +1,4 @@
-import {Star} from '@remotion/shapes';
+import {Star} from '@arckhe-remotion/shapes';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 const StarTest: React.FC = () => {

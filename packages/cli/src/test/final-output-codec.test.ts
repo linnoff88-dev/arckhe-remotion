@@ -1,5 +1,5 @@
-import type {Codec, CodecOrUndefined} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import type {Codec, CodecOrUndefined} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import {describe, expect, test} from 'bun:test';
 
 const {videoCodecOption} = BrowserSafeApis.options;

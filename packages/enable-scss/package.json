@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/enable-scss"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/enable-scss"
 	},
-	"name": "@remotion/enable-scss",
+	"name": "@arckhe-remotion/enable-scss",
 	"version": "4.0.417",
 	"description": "Enable SCSS support in Remotion",
 	"main": "dist/cjs/index.js",
@@ -18,7 +18,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"dependencies": {
 		"style-loader": "4.0.0",
@@ -26,11 +26,11 @@
 		"sass-loader": "14.2.1"
 	},
 	"peerDependencies": {
-		"@remotion/bundler": "workspace:*"
+		"@arckhe-remotion/bundler": "workspace:*"
 	},
 	"devDependencies": {
-		"@remotion/bundler": "workspace:*",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/bundler": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

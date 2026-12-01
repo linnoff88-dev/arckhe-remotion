@@ -7,7 +7,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { ReactRouterLogo } from "./ReactRouterLogo";
-import { loadFont, fontFamily } from "@remotion/google-fonts/Inter";
+import { loadFont, fontFamily } from "@arckhe-remotion/google-fonts/Inter";
 import React, { useMemo } from "react";
 import { Rings } from "./Rings";
 import { TextFade } from "./TextFade";

@@ -1,5 +1,5 @@
-import { Caption } from "@remotion/captions";
-import { fillTextBox } from "@remotion/layout-utils";
+import { Caption } from "@arckhe-remotion/captions";
+import { fillTextBox } from "@arckhe-remotion/layout-utils";
 import { MONOSPACE_FONT, REGULAR_FONT } from "../../../config/fonts";
 import { getSafeSpace } from "../../../config/layout";
 import { getBorderWidthForSubtitles } from "../boxed/components/CaptionSentence";

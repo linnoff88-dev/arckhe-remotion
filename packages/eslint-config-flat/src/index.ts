@@ -1,5 +1,5 @@
 import eslint from '@eslint/js';
-import remotionPlugin from '@remotion/eslint-plugin';
+import remotionPlugin from '@arckhe-remotion/eslint-plugin';
 import reactPlugin from 'eslint-plugin-react';
 import hooksPlugin from 'eslint-plugin-react-hooks';
 import tseslint from 'typescript-eslint';

@@ -1,4 +1,4 @@
-import type {FfmpegOverrideFn} from '@remotion/renderer';
+import type {FfmpegOverrideFn} from '@arckhe-remotion/renderer';
 
 let ffmpegOverrideFn: FfmpegOverrideFn = ({args}) => args;
 

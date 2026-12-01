@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {AnyRemotionOption} from './option';
 
 const validV4ColorSpaces = ['default', 'bt709', 'bt2020-ncl'] as const;

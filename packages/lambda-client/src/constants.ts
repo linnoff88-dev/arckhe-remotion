@@ -1,4 +1,4 @@
-import type {GenericRenderProgress, Privacy} from '@remotion/serverless-client';
+import type {GenericRenderProgress, Privacy} from '@arckhe-remotion/serverless-client';
 import type {AwsProvider} from './aws-provider';
 import type {AwsRegion} from './regions';
 

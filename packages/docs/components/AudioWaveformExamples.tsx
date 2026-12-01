@@ -2,8 +2,8 @@ import {
 	createSmoothSvgPath,
 	useAudioData,
 	visualizeAudioWaveform,
-} from '@remotion/media-utils';
-import {Player} from '@remotion/player';
+} from '@arckhe-remotion/media-utils';
+import {Player} from '@arckhe-remotion/player';
 import React from 'react';
 import {
 	AbsoluteFill,

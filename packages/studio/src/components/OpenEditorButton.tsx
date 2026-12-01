@@ -1,4 +1,4 @@
-import type {GitSource} from '@remotion/studio-shared';
+import type {GitSource} from '@arckhe-remotion/studio-shared';
 import {useCallback, useMemo, useState} from 'react';
 import {LIGHT_TEXT} from '../helpers/colors';
 import {

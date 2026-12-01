@@ -1,10 +1,10 @@
-import {TransitionSeries} from '@remotion/transitions';
+import {TransitionSeries} from '@arckhe-remotion/transitions';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 
 const durations: number[] = [3.000002, 4];
 
 // this should never show 2 sequences at once
-// https://github.com/remotion-dev/remotion/issues/4922
+// https://github.com/remotion-dev/arckhe-remotion/issues/4922
 export const TransitionRounding: React.FC = () => {
 	const currentFrame = useCurrentFrame();
 	return (

@@ -1,4 +1,4 @@
-import {Button, Button as RemotionButton} from '@remotion/design';
+import {Button, Button as RemotionButton} from '@arckhe-remotion/design';
 import React, {useCallback} from 'react';
 import type {ConvertState, Source} from '~/lib/convert-state';
 import {CloneIcon} from './icons/clone';

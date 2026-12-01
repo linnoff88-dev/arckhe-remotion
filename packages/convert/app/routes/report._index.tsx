@@ -152,7 +152,7 @@ const Report: React.FC = () => {
 								id="remotion-audio"
 							/>
 							<Label htmlFor="remotion-audio">
-								Remotion - &lt;Audio&gt; from @remotion/media
+								Remotion - &lt;Audio&gt; from @arckhe-remotion/media
 							</Label>
 						</div>
 						<div className="flex items-center space-x-2">
@@ -162,7 +162,7 @@ const Report: React.FC = () => {
 								id="remotion-video"
 							/>
 							<Label htmlFor="remotion-video">
-								Remotion - &lt;Video&gt; from @remotion/media
+								Remotion - &lt;Video&gt; from @arckhe-remotion/media
 							</Label>
 						</div>
 						<div className="flex items-center space-x-2">

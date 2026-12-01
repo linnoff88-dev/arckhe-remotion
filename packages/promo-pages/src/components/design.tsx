@@ -16,7 +16,7 @@ import {
 	TabsList,
 	TabsTrigger,
 	Textarea,
-} from '@remotion/design';
+} from '@arckhe-remotion/design';
 import {useCallback, useState} from 'react';
 import {ManageTeamMembers} from './ManageTeamMembers';
 
@@ -63,9 +63,9 @@ export const DesignPage: React.FC = () => {
 	return (
 		<div className="bg-[var(--background)] relative">
 			<div className="max-w-[800px] mx-auto pt-10 pb-10 px-4">
-				<h1>@remotion/design</h1>
+				<h1>@arckhe-remotion/design</h1>
 				<a
-					href="https://github.com/remotion-dev/remotion/blob/main/packages/promo-pages/src/components/design.tsx"
+					href="https://github.com/remotion-dev/arckhe-remotion/blob/main/packages/promo-pages/src/components/design.tsx"
 					className="font-brand text-brand"
 					target="_blank"
 				>

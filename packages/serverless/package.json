@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/serverless"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/serverless"
 	},
-	"name": "@remotion/serverless",
+	"name": "@arckhe-remotion/serverless",
 	"version": "4.0.417",
 	"description": "A runtime for distributed rendering",
 	"main": "dist",
@@ -17,19 +17,19 @@
 	"contributors": [],
 	"license": "UNLICENSED",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"publishConfig": {
 		"access": "public"
 	},
 	"dependencies": {
-		"@remotion/renderer": "workspace:*",
-		"@remotion/bundler": "workspace:*",
-		"@remotion/licensing": "workspace:*",
-		"@remotion/serverless-client": "workspace:*"
+		"@arckhe-remotion/renderer": "workspace:*",
+		"@arckhe-remotion/bundler": "workspace:*",
+		"@arckhe-remotion/licensing": "workspace:*",
+		"@arckhe-remotion/serverless-client": "workspace:*"
 	},
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"exports": {

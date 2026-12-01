@@ -1,5 +1,5 @@
-import {BundlerInternals} from '@remotion/bundler';
-import {dir} from '@remotion/compositor-linux-x64-gnu';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
+import {dir} from '@arckhe-remotion/compositor-linux-x64-gnu';
 import fs from 'fs';
 import path from 'path';
 

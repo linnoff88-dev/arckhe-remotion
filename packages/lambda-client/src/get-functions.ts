@@ -1,7 +1,7 @@
 import type {FunctionConfiguration} from '@aws-sdk/client-lambda';
 import {ListFunctionsCommand} from '@aws-sdk/client-lambda';
-import type {FunctionInfo, LogLevel} from '@remotion/serverless-client';
-import {VERSION} from '@remotion/serverless-client';
+import type {FunctionInfo, LogLevel} from '@arckhe-remotion/serverless-client';
+import {VERSION} from '@arckhe-remotion/serverless-client';
 import {getLambdaClient} from './aws-clients';
 import {DEFAULT_EPHEMERAL_STORAGE_IN_MB, RENDER_FN_PREFIX} from './constants';
 import {getFunctionVersion} from './get-function-version';

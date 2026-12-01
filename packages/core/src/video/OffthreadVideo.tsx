@@ -34,7 +34,7 @@ export const InnerOffthreadVideo: React.FC<AllOffthreadVideoProps> = (
 
 	if (environment.isClientSideRendering) {
 		throw new Error(
-			'<OffthreadVideo> is not supported in @remotion/web-renderer. Use <Video> from @remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
+			'<OffthreadVideo> is not supported in @arckhe-remotion/web-renderer. Use <Video> from @arckhe-remotion/media instead. See https://remotion.dev/docs/client-side-rendering/limitations',
 		);
 	}
 

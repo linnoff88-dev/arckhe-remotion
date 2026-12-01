@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { RenderMediaOnLambdaOutput } from "@remotion/lambda/client";
+import type { RenderMediaOnLambdaOutput } from "@arckhe-remotion/lambda/client";
 import { ApiResponse } from "../helpers/api-response";
 import { CompositionProps } from "../../types/constants";
 import {

@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/player"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/player"
 	},
-	"name": "@remotion/player",
+	"name": "@arckhe-remotion/player",
 	"version": "4.0.417",
 	"description": "React component for embedding a Remotion preview into your app",
 	"main": "dist/cjs/index.js",
@@ -26,7 +26,7 @@
 		}
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"maintainers": [
@@ -49,7 +49,7 @@
 		"react-dom": "catalog:",
 		"webpack": "5.96.1",
 		"zod": "catalog:",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

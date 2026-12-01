@@ -1,6 +1,6 @@
 import {GetCallerIdentityCommand} from '@aws-sdk/client-sts';
-import type {AwsRegion, RequestHandler} from '@remotion/lambda-client';
-import {LambdaClientInternals} from '@remotion/lambda-client';
+import type {AwsRegion, RequestHandler} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import type {EvalDecision, SimulationResult} from './simulate-rule';
 import {simulateRule} from './simulate-rule';
 import {requiredPermissions} from './user-permissions';

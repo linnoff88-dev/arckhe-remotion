@@ -1,4 +1,4 @@
-import { getAudioDurationInSeconds } from "@remotion/media-utils";
+import { getAudioDurationInSeconds } from "@arckhe-remotion/media-utils";
 import { Composition } from "remotion";
 import { HelloWorld, mySchema } from "./HelloWorld";
 import { getTTSFromServer } from "./lib/client-utils";

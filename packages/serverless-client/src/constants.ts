@@ -11,8 +11,8 @@ import type {
 	ToOptions,
 	VideoImageFormat,
 	X264Preset,
-} from '@remotion/renderer';
-import type {BrowserSafeApis} from '@remotion/renderer/client';
+} from '@arckhe-remotion/renderer';
+import type {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type {_InternalTypes, DownloadBehavior} from 'remotion';
 import type {ExpensiveChunk} from './most-expensive-chunks';
 import type {ChunkRetry, CloudProvider, ReceivedArtifact} from './types';

@@ -1,4 +1,4 @@
-import {restartStudio} from '@remotion/studio';
+import {restartStudio} from '@arckhe-remotion/studio';
 import React, {useCallback} from 'react';
 import {AbsoluteFill} from 'remotion';
 

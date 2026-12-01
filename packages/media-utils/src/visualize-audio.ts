@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {OptimizeFor} from './fft/get-visualization';
 import {getVisualization} from './fft/get-visualization';
 import {getMaxPossibleMagnitude} from './fft/max-value-cached';
@@ -24,7 +24,7 @@ export type VisualizeAudioOptions = MandatoryVisualizeAudioOptions &
 
 /**
  * @description Takes in AudioData (preferably fetched by the useAudioData() hook) and processes it in a way that makes visualizing the audio that is playing at the current frame easy.
- * @description part of @remotion/media-utils
+ * @description part of @arckhe-remotion/media-utils
  * @see [Documentation](https://www.remotion.dev/docs/visualize-audio)
  */
 const visualizeAudioFrame = ({

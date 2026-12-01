@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/layout-utils"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/layout-utils"
 	},
-	"name": "@remotion/layout-utils",
+	"name": "@arckhe-remotion/layout-utils",
 	"version": "4.0.417",
 	"description": "Utilities for working with layouts",
 	"main": "dist/cjs/index.js",
@@ -24,7 +24,7 @@
 		}
 	},
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"author": "Yehor Misiats (https://github.com/satelllte)",
@@ -35,7 +35,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"keywords": [
 		"remotion",

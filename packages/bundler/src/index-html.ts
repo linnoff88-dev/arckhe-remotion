@@ -2,7 +2,7 @@ import type {
 	GitSource,
 	PackageManager,
 	RenderDefaults,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import type {LogLevel, StaticFile} from 'remotion';
 import {Internals, VERSION} from 'remotion';
 

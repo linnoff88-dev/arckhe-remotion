@@ -1,4 +1,4 @@
-# @remotion/astro-example
+# @arckhe-remotion/astro-example
  
 ## Usage
  

@@ -104,16 +104,16 @@ Found an issue with Remotion? Upgrade Remotion to receive fixes:
 npx remotion upgrade
 ```
 
-Didn't help? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
+Didn't help? [File an issue here](https://github.com/remotion-dev/arckhe-remotion/issues/new).
 
 ## Contributing
 
-The source of this template is in the [Remotion Monorepo](https://github.com/remotion-dev/remotion/tree/main/packages/template-ai-video).  
+The source of this template is in the [Remotion Monorepo](https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/template-ai-video).  
 Don't send pull requests here, this is only a mirror.
 
 ## License
 
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/arckhe-remotion/blob/main/LICENSE.md).
 
 ## Credits
 

@@ -15,13 +15,13 @@ for (const packageManager of packageManagers) {
 				start: 'remotion studio',
 			},
 			dependencies: {
-				'@remotion/cli': 'stale-remotion-version',
+				'@arckhe-remotion/cli': 'stale-remotion-version',
 				react: '^18.0.0',
 				remotion: 'stale-remotion-version',
 			},
 			devDependencies: {
 				'@types/react': '^18.0.6',
-				'@remotion/eslint-config': '^2.0.0',
+				'@arckhe-remotion/eslint-config': '^2.0.0',
 			},
 		};
 		let newPackageJson: typeof packageJson | null = null;
@@ -49,15 +49,15 @@ for (const packageManager of packageManagers) {
 			},
 			dependencies: {
 				...packageJson.dependencies,
-				'@remotion/cli': latestRemotionVersion,
-				'@remotion/tailwind-v4': latestRemotionVersion,
+				'@arckhe-remotion/cli': latestRemotionVersion,
+				'@arckhe-remotion/tailwind-v4': latestRemotionVersion,
 				tailwindcss: '4.0.0',
 				remotion: latestRemotionVersion,
 			},
 			sideEffects: ['*.css'],
 			devDependencies: {
 				...packageJson.devDependencies,
-				'@remotion/eslint-config': latestRemotionVersion,
+				'@arckhe-remotion/eslint-config': latestRemotionVersion,
 			},
 		});
 	});

@@ -1,4 +1,4 @@
-import { Caption, parseSrt } from "@remotion/captions";
+import { Caption, parseSrt } from "@arckhe-remotion/captions";
 
 export const getSubtitlesFromSrt = async (src: string) => {
   const res = await fetch(src);

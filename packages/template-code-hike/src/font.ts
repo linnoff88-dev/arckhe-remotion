@@ -1,4 +1,4 @@
-import { loadFont } from "@remotion/google-fonts/RobotoMono";
+import { loadFont } from "@arckhe-remotion/google-fonts/RobotoMono";
 
 export const { fontFamily, waitUntilDone } = loadFont("normal", {
   subsets: ["latin"],

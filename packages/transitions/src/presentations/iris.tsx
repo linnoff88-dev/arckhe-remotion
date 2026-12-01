@@ -1,5 +1,5 @@
-import {translatePath} from '@remotion/paths';
-import {makeCircle} from '@remotion/shapes';
+import {translatePath} from '@arckhe-remotion/paths';
+import {makeCircle} from '@arckhe-remotion/shapes';
 import React, {useMemo, useState} from 'react';
 import {AbsoluteFill, random} from 'remotion';
 import type {

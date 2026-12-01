@@ -1,7 +1,7 @@
 import {
 	TransitionPresentation,
 	TransitionPresentationComponentProps,
-} from '@remotion/transitions';
+} from '@arckhe-remotion/transitions';
 import React from 'react';
 import {Html5Audio, staticFile} from 'remotion';
 
@@ -32,9 +32,9 @@ export function addSound<T extends Record<string, unknown>>(
 	};
 }
 
-import {springTiming, TransitionSeries} from '@remotion/transitions';
-import {slide} from '@remotion/transitions/slide';
-import {wipe} from '@remotion/transitions/wipe';
+import {springTiming, TransitionSeries} from '@arckhe-remotion/transitions';
+import {slide} from '@arckhe-remotion/transitions/slide';
+import {wipe} from '@arckhe-remotion/transitions/wipe';
 import {AbsoluteFill} from 'remotion';
 
 export const Letter: React.FC<{

@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import type {EventSourceEvent} from '@remotion/studio-shared';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import type {EventSourceEvent} from '@arckhe-remotion/studio-shared';
 import type {
 	IncomingMessage,
 	OutgoingHttpHeaders,

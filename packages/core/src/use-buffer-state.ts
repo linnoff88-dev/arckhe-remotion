@@ -13,7 +13,7 @@ export const useBufferState = (): UseBufferState => {
 	const buffer = useContext(BufferingContextReact);
 
 	// Allows <Img> tag to be rendered without a context
-	// https://github.com/remotion-dev/remotion/issues/4007
+	// https://github.com/remotion-dev/arckhe-remotion/issues/4007
 	const addBlock = buffer ? buffer.addBlock : null;
 
 	return useMemo(

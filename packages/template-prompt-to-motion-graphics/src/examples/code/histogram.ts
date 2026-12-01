@@ -1,7 +1,7 @@
 import { RemotionExample } from "./index";
 
 export const histogramCode = `import { AbsoluteFill, useCurrentFrame, useVideoConfig, spring } from "remotion";
-import { Rect } from "@remotion/shapes";
+import { Rect } from "@arckhe-remotion/shapes";
 
 export const MyAnimation = () => {
   const frame = useCurrentFrame();
@@ -95,7 +95,7 @@ export const MyAnimation = () => {
 export const histogramExample: RemotionExample = {
   id: "histogram",
   name: "Histogram",
-  description: "Animated bar chart using @remotion/shapes",
+  description: "Animated bar chart using @arckhe-remotion/shapes",
   category: "Charts",
   durationInFrames: 120,
   fps: 30,

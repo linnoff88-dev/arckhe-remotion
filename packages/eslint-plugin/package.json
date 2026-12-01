@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/eslint-plugin"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/eslint-plugin"
 	},
-	"name": "@remotion/eslint-plugin",
+	"name": "@arckhe-remotion/eslint-plugin",
 	"version": "4.0.417",
 	"description": "Rules for writing Remotion code",
 	"scripts": {
@@ -11,7 +11,7 @@
 	},
 	"main": "dist/index.js",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "ISC",

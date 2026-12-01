@@ -1,4 +1,4 @@
-import type {RenderJob} from '@remotion/studio-shared';
+import type {RenderJob} from '@arckhe-remotion/studio-shared';
 import {useCallback} from 'react';
 import {remotion_outputsBase} from '../../helpers/get-asset-metadata';
 import {ClipboardIcon} from '../../icons/clipboard';

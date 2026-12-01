@@ -1,6 +1,6 @@
-import {LightLeak} from '@remotion/light-leaks';
-import {linearTiming, TransitionSeries} from '@remotion/transitions';
-import {fade} from '@remotion/transitions/fade';
+import {LightLeak} from '@arckhe-remotion/light-leaks';
+import {linearTiming, TransitionSeries} from '@arckhe-remotion/transitions';
+import {fade} from '@arckhe-remotion/transitions/fade';
 import React from 'react';
 import {
 	AbsoluteFill,

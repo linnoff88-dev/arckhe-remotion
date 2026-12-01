@@ -1,4 +1,4 @@
-# @remotion/serverless-client
+# @arckhe-remotion/serverless-client
  
 ## Usage
  

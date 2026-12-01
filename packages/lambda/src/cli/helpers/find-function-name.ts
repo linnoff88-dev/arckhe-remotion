@@ -1,8 +1,8 @@
-import {AwsProvider, LambdaClientInternals} from '@remotion/lambda-client';
-import {BINARY_NAME} from '@remotion/lambda-client/constants';
-import type {LogLevel, LogOptions} from '@remotion/renderer';
-import {ProviderSpecifics} from '@remotion/serverless';
-import {VERSION} from 'remotion/version';
+import {AwsProvider, LambdaClientInternals} from '@arckhe-remotion/lambda-client';
+import {BINARY_NAME} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel, LogOptions} from '@arckhe-remotion/renderer';
+import {ProviderSpecifics} from '@arckhe-remotion/serverless';
+import {VERSION} from 'arckhe-remotion/version';
 import {parsedLambdaCli} from '../args';
 import {FUNCTIONS_COMMAND} from '../commands/functions';
 import {FUNCTIONS_DEPLOY_SUBCOMMAND} from '../commands/functions/deploy';

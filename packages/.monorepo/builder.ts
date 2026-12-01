@@ -30,9 +30,9 @@ const getExternal = (deps: string[] | 'dependencies'): string[] => {
 	return deps;
 };
 
-// Turn @remotion/renderer/client into @remotion/renderer
-// and remotion/no-react into remotion
-// but leave @remotion/player alone
+// Turn @arckhe-remotion/renderer/client into @arckhe-remotion/renderer
+// and arckhe-remotion/no-react into remotion
+// but leave @arckhe-remotion/player alone
 const stripEntryPoints = (packageName: string) => {
 	const splitted = packageName.split('/');
 	if (splitted[0].startsWith('@')) {

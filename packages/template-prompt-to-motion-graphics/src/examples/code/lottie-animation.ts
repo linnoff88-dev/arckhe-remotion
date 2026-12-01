@@ -1,7 +1,7 @@
 import { RemotionExample } from "./index";
 
 export const lottieAnimationCode = `import { AbsoluteFill, useCurrentFrame, useVideoConfig, spring, interpolate } from "remotion";
-import { Lottie } from "@remotion/lottie";
+import { Lottie } from "@arckhe-remotion/lottie";
 import { useState, useEffect } from "react";
 
 export const MyAnimation = () => {

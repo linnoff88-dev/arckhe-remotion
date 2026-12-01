@@ -1,5 +1,5 @@
-import { parseMedia } from "@remotion/media-parser";
-import { getImageDimensions } from "@remotion/media-utils";
+import { parseMedia } from "@arckhe-remotion/media-parser";
+import { getImageDimensions } from "@arckhe-remotion/media-utils";
 import type { BRoll, BRollWithDimensions } from "../../config/scenes";
 
 const imageFileExtensions = [

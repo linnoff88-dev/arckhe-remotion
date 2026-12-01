@@ -1,5 +1,5 @@
-import {type MediaParserLogLevel} from '@remotion/media-parser';
-import {parseMediaOnWebWorker} from '@remotion/media-parser/worker';
+import {type MediaParserLogLevel} from '@arckhe-remotion/media-parser';
+import {parseMediaOnWebWorker} from '@arckhe-remotion/media-parser/worker';
 import {
 	internalExtractFrames,
 	type ExtractFramesTimestampsInSecondsFn,

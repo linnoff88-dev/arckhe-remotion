@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/shapes"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/shapes"
 	},
-	"name": "@remotion/shapes",
+	"name": "@arckhe-remotion/shapes",
 	"version": "4.0.417",
 	"description": "Generate SVG shapes",
 	"main": "dist/index.js",
@@ -18,7 +18,7 @@
 	"author": "Alex Fernandez, Jonny Burger <jonny@remotion.dev>",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"exports": {
 		"./package.json": "./package.json",
@@ -34,7 +34,7 @@
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"@happy-dom/global-registrator": "14.5.1",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [
@@ -50,7 +50,7 @@
 		"react-dom": ">=16.8.0"
 	},
 	"dependencies": {
-		"@remotion/paths": "workspace:*"
+		"@arckhe-remotion/paths": "workspace:*"
 	},
 	"homepage": "https://www.remotion.dev/docs/shapes"
 }

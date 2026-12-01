@@ -5,7 +5,7 @@ import {
 	getLoadedModels,
 	resampleTo16Khz,
 	transcribe,
-} from '@remotion/whisper-web';
+} from '@arckhe-remotion/whisper-web';
 import {useCallback, useEffect, useState} from 'react';
 import {staticFile} from 'remotion';
 

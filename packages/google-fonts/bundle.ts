@@ -15,7 +15,7 @@ const output = await build({
 	entrypoints: filteredFonts.map((p) => `src/${removeWhitespace(p.family)}.ts`),
 	external: [
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 		'react',
 		'react/jsx-runtime',
 		'react/jsx-dev-runtime',

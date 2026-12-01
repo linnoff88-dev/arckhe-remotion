@@ -1,4 +1,4 @@
-import {renderMedia} from '@remotion/renderer';
+import {renderMedia} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 
 test('Fatal error on frame 10 should yield correct error', async () => {

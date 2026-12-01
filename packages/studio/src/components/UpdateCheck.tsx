@@ -1,4 +1,4 @@
-import type {PackageManager} from '@remotion/studio-shared';
+import type {PackageManager} from '@arckhe-remotion/studio-shared';
 import React, {
 	useCallback,
 	useContext,

@@ -1,4 +1,4 @@
-import {PlayerInternals} from '@remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import type {
 	AudioCodec,
 	Codec,
@@ -6,8 +6,8 @@ import type {
 	LogLevel,
 	OpenGlRenderer,
 	X264Preset,
-} from '@remotion/renderer';
-import type {RenderStillOnWebImageFormat} from '@remotion/web-renderer';
+} from '@arckhe-remotion/renderer';
+import type {RenderStillOnWebImageFormat} from '@arckhe-remotion/web-renderer';
 import type {SVGProps} from 'react';
 import React, {useCallback, useContext, useMemo, useRef, useState} from 'react';
 import ReactDOM from 'react-dom';

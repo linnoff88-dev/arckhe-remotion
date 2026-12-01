@@ -1,5 +1,5 @@
-import {exampleVideos} from '@remotion/example-videos';
-import {nodeReader} from '@remotion/media-parser/node';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
+import {nodeReader} from '@arckhe-remotion/media-parser/node';
 import {expect, test} from 'bun:test';
 import {convertMedia} from '../convert-media';
 

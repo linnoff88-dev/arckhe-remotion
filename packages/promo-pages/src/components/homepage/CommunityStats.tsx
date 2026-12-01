@@ -44,7 +44,7 @@ const CommunityStats: React.FC = () => (
 			<SectionLink href="https://remotion.dev/discord">
 				<DiscordMembers />
 			</SectionLink>
-			<SectionLink href="https://github.com/remotion-dev/remotion/graphs/contributors">
+			<SectionLink href="https://github.com/remotion-dev/arckhe-remotion/graphs/contributors">
 				<Contributors />
 			</SectionLink>
 		</div>

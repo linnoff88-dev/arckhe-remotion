@@ -3,7 +3,7 @@ import {
 	getCompositions,
 	openBrowser,
 	renderStill,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import {beforeAll, expect, test} from 'bun:test';
 import {existsSync} from 'fs';
 import os from 'os';

@@ -8,8 +8,8 @@ import type {
 	StillImageFormat,
 	VideoImageFormat,
 	X264Preset,
-} from '@remotion/renderer';
-import type {HardwareAccelerationOption} from '@remotion/renderer/client';
+} from '@arckhe-remotion/renderer';
+import type {HardwareAccelerationOption} from '@arckhe-remotion/renderer/client';
 import type {
 	ApplyCodemodRequest,
 	CanUpdateDefaultPropsResponse,
@@ -19,9 +19,9 @@ import type {
 	RenderJob,
 	RequiredChromiumOptions,
 	VisualControlChange,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import type {_InternalTypes} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {callApi} from '../call-api';
 
 export const addStillRenderJob = ({

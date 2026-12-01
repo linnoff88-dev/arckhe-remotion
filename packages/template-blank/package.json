@@ -11,13 +11,13 @@
   "repository": {},
   "license": "UNLICENSED",
   "dependencies": {
-    "@remotion/cli": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "workspace:*"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
     "@types/react": "19.2.7",
     "@types/web": "0.0.166",
     "eslint": "9.19.0",

@@ -1,4 +1,4 @@
-import type {ProjectInfo} from '@remotion/studio-shared';
+import type {ProjectInfo} from '@arckhe-remotion/studio-shared';
 import {existsSync} from 'node:fs';
 import path from 'node:path';
 
@@ -9,13 +9,13 @@ export const getProjectInfo = (
 	const knownPaths = [
 		'src/Root.tsx',
 		'src/Root.jsx',
-		'remotion/Root.tsx',
-		'remotion/Root.jsx',
-		'app/remotion/Root.tsx',
+		'arckhe-remotion/Root.tsx',
+		'arckhe-remotion/Root.jsx',
+		'app/arckhe-remotion/Root.tsx',
 		'src/Video.tsx',
 		'src/Video.jsx',
-		'src/remotion/Root.tsx',
-		'src/remotion/Root.jsx',
+		'src/arckhe-remotion/Root.tsx',
+		'src/arckhe-remotion/Root.jsx',
 	];
 
 	const pathsToLookFor = [
@@ -24,8 +24,8 @@ export const getProjectInfo = (
 		}),
 		path.join(entryPoint, 'Root.tsx'),
 		path.join(entryPoint, 'Root.jsx'),
-		path.join(entryPoint, 'remotion/Root.tsx'),
-		path.join(entryPoint, 'remotion/Root.jsx'),
+		path.join(entryPoint, 'arckhe-remotion/Root.tsx'),
+		path.join(entryPoint, 'arckhe-remotion/Root.jsx'),
 	];
 
 	const rootFile = pathsToLookFor.find((p) => existsSync(p)) ?? null;

@@ -4,8 +4,8 @@
  *
  * All configuration options: https://remotion.dev/docs/config
  */
-import {enableSkia} from '@remotion/skia/enable';
-import {Config} from '@remotion/cli/config';
+import {enableSkia} from '@arckhe-remotion/skia/enable';
+import {Config} from '@arckhe-remotion/cli/config';
 
 Config.setVideoImageFormat('jpeg');
 Config.setOverwriteOutput(true);

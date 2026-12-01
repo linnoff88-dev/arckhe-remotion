@@ -1,5 +1,5 @@
-import type { TriangleProps } from "@remotion/shapes";
-import { Triangle } from "@remotion/shapes";
+import type { TriangleProps } from "@arckhe-remotion/shapes";
+import { Triangle } from "@arckhe-remotion/shapes";
 import React from "react";
 import { AbsoluteFill } from "remotion";
 

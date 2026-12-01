@@ -6,9 +6,9 @@ import type {
 	LogLevel,
 	OnBrowserDownload,
 	RemotionServer,
-} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import {StudioServerInternals} from '@remotion/studio-server';
+} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import type {VideoConfig} from 'remotion';
 import {Log} from './log';
 import {showSingleCompositionsPicker} from './show-compositions-picker';

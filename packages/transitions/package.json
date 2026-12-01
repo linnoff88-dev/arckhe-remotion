@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/transitions"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/transitions"
 	},
-	"name": "@remotion/transitions",
+	"name": "@arckhe-remotion/transitions",
 	"version": "4.0.417",
 	"description": "Library for creating transitions in Remotion",
 	"sideEffects": false,
@@ -19,21 +19,21 @@
 	"contributors": [],
 	"license": "UNLICENSED",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"dependencies": {
 		"remotion": "workspace:*",
-		"@remotion/shapes": "workspace:*",
-		"@remotion/paths": "workspace:*"
+		"@arckhe-remotion/shapes": "workspace:*",
+		"@arckhe-remotion/paths": "workspace:*"
 	},
 	"devDependencies": {
 		"@happy-dom/global-registrator": "14.5.1",
 		"remotion": "workspace:*",
 		"react": "catalog:",
 		"react-dom": "catalog:",
-		"@remotion/test-utils": "workspace:*",
-		"@remotion/player": "workspace:*",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/test-utils": "workspace:*",
+		"@arckhe-remotion/player": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"peerDependencies": {

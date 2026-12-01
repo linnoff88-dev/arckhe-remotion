@@ -1,5 +1,5 @@
-import type {AudioCodec, Codec} from '@remotion/renderer';
-import {NoReactAPIs} from '@remotion/renderer/pure';
+import type {AudioCodec, Codec} from '@arckhe-remotion/renderer';
+import {NoReactAPIs} from '@arckhe-remotion/renderer/pure';
 import type {OutNameInputWithoutCredentials} from './constants';
 import {validateBucketName} from './validate-bucket-name';
 

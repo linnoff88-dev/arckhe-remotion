@@ -1,4 +1,4 @@
-import type {FrameRange} from '@remotion/renderer';
+import type {FrameRange} from '@arckhe-remotion/renderer';
 
 let imageSequence = false;
 

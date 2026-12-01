@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/eslint-config"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/eslint-config"
 	},
-	"name": "@remotion/eslint-config",
+	"name": "@arckhe-remotion/eslint-config",
 	"version": "4.0.417",
 	"description": "Default configuration for Remotion templates (ESLint <= 8)",
 	"main": "dist/index.js",
@@ -15,7 +15,7 @@
 		"make": "tsc -d"
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "ISC",
@@ -24,12 +24,12 @@
 		"eslint": ">=7.15.0"
 	},
 	"devDependencies": {
-		"@remotion/eslint-plugin": "workspace:*",
+		"@arckhe-remotion/eslint-plugin": "workspace:*",
 		"@typescript-eslint/eslint-plugin": "6.21.0",
 		"@typescript-eslint/parser": "6.21.0",
 		"eslint-plugin-react": "7.37.4",
 		"eslint-plugin-react-hooks": "4.6.0",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

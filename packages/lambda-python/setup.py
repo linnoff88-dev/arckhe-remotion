@@ -18,7 +18,7 @@ setuptools.setup(
     author_email="jonny@remotion.dev",
     description="Remotion Lambda client",
     long_description_content_type="text/markdown",
-    url="https://github.com/remotion-dev/remotion/tree/main/packages/lambda-python",
+    url="https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/lambda-python",
     classifiers=[
 
     ],

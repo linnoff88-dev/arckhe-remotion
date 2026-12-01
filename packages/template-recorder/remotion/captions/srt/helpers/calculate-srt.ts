@@ -1,4 +1,4 @@
-import type { Caption } from "@remotion/captions";
+import type { Caption } from "@arckhe-remotion/captions";
 import { FPS } from "../../../../config/fps";
 import { joinBackticks } from "../../processing/join-backticks";
 import { postprocessCaptions } from "../../processing/postprocess-subs";

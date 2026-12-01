@@ -2,7 +2,7 @@ import {
   createSmoothSvgPath,
   useWindowedAudioData,
   visualizeAudioWaveform,
-} from "@remotion/media-utils";
+} from "@arckhe-remotion/media-utils";
 import React from "react";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 

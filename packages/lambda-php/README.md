@@ -1,4 +1,4 @@
-# @remotion/lambda-php
+# @arckhe-remotion/lambda-php
  
 ## Usage
  

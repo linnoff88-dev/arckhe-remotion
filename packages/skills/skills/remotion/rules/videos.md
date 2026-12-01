@@ -9,20 +9,20 @@ metadata:
 
 ## Prerequisites
 
-First, the @remotion/media package needs to be installed.  
+First, the @arckhe-remotion/media package needs to be installed.  
 If it is not, use the following command:
 
 ```bash
-npx remotion add @remotion/media # If project uses npm
-bunx remotion add @remotion/media # If project uses bun
-yarn remotion add @remotion/media # If project uses yarn
-pnpm exec remotion add @remotion/media # If project uses pnpm
+npx remotion add @arckhe-remotion/media # If project uses npm
+bunx remotion add @arckhe-remotion/media # If project uses bun
+yarn remotion add @arckhe-remotion/media # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/media # If project uses pnpm
 ```
 
-Use `<Video>` from `@remotion/media` to embed videos into your composition.
+Use `<Video>` from `@arckhe-remotion/media` to embed videos into your composition.
 
 ```tsx
-import { Video } from "@remotion/media";
+import { Video } from "@arckhe-remotion/media";
 import { staticFile } from "remotion";
 
 export const MyComposition = () => {
@@ -58,7 +58,7 @@ Wrap the video in a `<Sequence>` to delay when it appears:
 
 ```tsx
 import { Sequence, staticFile } from "remotion";
-import { Video } from "@remotion/media";
+import { Video } from "@arckhe-remotion/media";
 
 const { fps } = useVideoConfig();
 

@@ -1,5 +1,5 @@
-import type {AwsRegion, RuntimePreference} from '@remotion/lambda-client';
-import {LambdaClientInternals} from '@remotion/lambda-client';
+import type {AwsRegion, RuntimePreference} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import type {AwsLayer} from './hosted-layers';
 import {hostedLayers} from './hosted-layers';
 

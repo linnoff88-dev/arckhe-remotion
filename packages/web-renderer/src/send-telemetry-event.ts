@@ -1,4 +1,4 @@
-import {LicensingInternals} from '@remotion/licensing';
+import {LicensingInternals} from '@arckhe-remotion/licensing';
 import {Internals} from 'remotion';
 
 export const sendUsageEvent = async ({

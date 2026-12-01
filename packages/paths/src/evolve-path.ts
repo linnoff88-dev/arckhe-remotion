@@ -9,7 +9,7 @@ export const evolvePath = (progress: number, path: string) => {
 
 	if (progress === 0) {
 		// Because Remotion has not the same rounding as the browser, the length may be a bit too short.
-		// This causes a browser artifact https://github.com/remotion-dev/remotion/issues/3960
+		// This causes a browser artifact https://github.com/remotion-dev/arckhe-remotion/issues/3960
 		// But any line inbetween length and length * 2 will be invisible.
 		// So we just select the middle I guess!
 

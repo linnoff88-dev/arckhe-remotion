@@ -8,7 +8,7 @@ import {validateLoop} from './validate-loop';
 import {validatePlaybackRate} from './validate-playbackrate';
 
 /**
- * @description	Part of the @remotion/lottie package.
+ * @description	Part of the @arckhe-remotion/lottie package.
  * @see [Documentation](https://www.remotion.dev/docs/lottie/lottie)
  */
 export const Lottie = ({

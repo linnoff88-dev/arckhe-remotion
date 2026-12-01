@@ -34,7 +34,7 @@ describe('Templates should be valid', () => {
 			const body = JSON.parse(res);
 
 			expect(body.dependencies.remotion).toBe('workspace:*');
-			expect(body.dependencies['@remotion/cli']).toMatch('workspace:*');
+			expect(body.dependencies['@arckhe-remotion/cli']).toMatch('workspace:*');
 			expect(body.dependencies.react).toMatch(/^\^?19/);
 			expect(body.dependencies['react-dom']).toMatch(/^\^?19/);
 
@@ -76,13 +76,13 @@ describe('Templates should be valid', () => {
 
 				// eslint-disable-next-line @typescript-eslint/no-unused-vars
 				const eitherPluginOrConfig =
-					body.devDependencies['@remotion/eslint-config']?.match(
+					body.devDependencies['@arckhe-remotion/eslint-config']?.match(
 						'workspace:*',
 					) ||
-					body.devDependencies['@remotion/eslint-config-flat']?.match(
+					body.devDependencies['@arckhe-remotion/eslint-config-flat']?.match(
 						'workspace:*',
 					) ||
-					body.devDependencies['@remotion/eslint-plugin']?.match('workspace:*');
+					body.devDependencies['@arckhe-remotion/eslint-plugin']?.match('workspace:*');
 				expect(eitherPluginOrConfig).toBeTruthy();
 			}
 
@@ -111,9 +111,9 @@ describe('Templates should be valid', () => {
 			const {contents, entryPoint} = await findFile([
 				getFileForTemplate(template, 'src/index.ts'),
 				getFileForTemplate(template, 'src/index.js'),
-				getFileForTemplate(template, 'remotion/index.ts'),
-				getFileForTemplate(template, 'app/remotion/index.ts'),
-				getFileForTemplate(template, 'src/remotion/index.ts'),
+				getFileForTemplate(template, 'arckhe-remotion/index.ts'),
+				getFileForTemplate(template, 'app/arckhe-remotion/index.ts'),
+				getFileForTemplate(template, 'src/arckhe-remotion/index.ts'),
 			]);
 			expect(entryPoint).toBeTruthy();
 			expect(contents).toMatch(/RemotionRoot/);
@@ -123,10 +123,10 @@ describe('Templates should be valid', () => {
 			const {contents, entryPoint} = await findFile([
 				getFileForTemplate(template, 'src/Root.tsx'),
 				getFileForTemplate(template, 'src/Root.jsx'),
-				getFileForTemplate(template, 'remotion/Root.tsx'),
-				getFileForTemplate(template, 'app/remotion/Root.tsx'),
-				getFileForTemplate(template, 'src/remotion/Root.tsx'),
-				getFileForTemplate(template, 'src/remotion/Root.tsx'),
+				getFileForTemplate(template, 'arckhe-remotion/Root.tsx'),
+				getFileForTemplate(template, 'app/arckhe-remotion/Root.tsx'),
+				getFileForTemplate(template, 'src/arckhe-remotion/Root.tsx'),
+				getFileForTemplate(template, 'src/arckhe-remotion/Root.tsx'),
 			]);
 			expect(entryPoint).toBeTruthy();
 			expect(contents).toMatch(/export const RemotionRoot/);

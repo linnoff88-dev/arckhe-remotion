@@ -1,4 +1,4 @@
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 
 const autocorrectWord = (caption: Caption): Caption => {
   // Replace a single word with another one

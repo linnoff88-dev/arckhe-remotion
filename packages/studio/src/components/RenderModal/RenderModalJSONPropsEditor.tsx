@@ -1,6 +1,6 @@
 import React, {useCallback, useEffect, useMemo} from 'react';
 import type {SerializedJSONWithCustomFields} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {z} from 'zod';
 import {FAIL_COLOR} from '../../helpers/colors';
 import {setUnsavedProps} from '../../helpers/document-title';

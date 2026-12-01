@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/lambda-client"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/lambda-client"
 	},
-	"name": "@remotion/lambda-client",
+	"name": "@arckhe-remotion/lambda-client",
 	"version": "4.0.417",
 	"main": "dist/cjs/index.js",
 	"sideEffects": false,
@@ -26,10 +26,10 @@
 		"@aws-sdk/lib-storage": "catalog:",
 		"mime-types": "2.1.34",
 		"@aws-sdk/credential-provider-ini": "catalog:",
-		"@remotion/serverless-client": "workspace:*",
+		"@arckhe-remotion/serverless-client": "workspace:*",
 		"@types/express": "^5.0.0",
 		"express": "4.21.0",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:",
 		"next": "catalog:",
 		"@types/mime-types": "2.1.1"

@@ -1,4 +1,4 @@
-import { getStaticFiles } from "@remotion/studio";
+import { getStaticFiles } from "@arckhe-remotion/studio";
 
 export type PublicFolderFile = {
   filename: string;

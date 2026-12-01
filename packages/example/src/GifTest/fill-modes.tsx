@@ -1,4 +1,4 @@
-import {Gif} from '@remotion/gif';
+import {Gif} from '@arckhe-remotion/gif';
 import {AbsoluteFill, Sequence} from 'remotion';
 
 const GifTest: React.FC = () => {

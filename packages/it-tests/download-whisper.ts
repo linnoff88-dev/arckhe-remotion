@@ -2,7 +2,7 @@ import {
 	downloadWhisperModel,
 	installWhisperCpp,
 	transcribe,
-} from '@remotion/install-whisper-cpp';
+} from '@arckhe-remotion/install-whisper-cpp';
 import path from 'path';
 
 const to = path.join(process.cwd(), 'whisper.cpp');

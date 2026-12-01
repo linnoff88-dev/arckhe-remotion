@@ -1,5 +1,5 @@
-import { Caption } from "@remotion/captions";
-import { fillTextBox } from "@remotion/layout-utils";
+import { Caption } from "@arckhe-remotion/captions";
+import { fillTextBox } from "@arckhe-remotion/layout-utils";
 import { msToFrame } from "../helpers/ms-to-frame";
 import { LINES_PER_PAGE } from "./constants";
 

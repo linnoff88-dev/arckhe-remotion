@@ -3,8 +3,8 @@ import {
 	AddLayerVersionPermissionCommand,
 	PublishLayerVersionCommand,
 } from '@aws-sdk/client-lambda';
-import {LambdaClientInternals, type AwsRegion} from '@remotion/lambda-client';
-import {VERSION} from 'remotion/version';
+import {LambdaClientInternals, type AwsRegion} from '@arckhe-remotion/lambda-client';
+import {VERSION} from 'arckhe-remotion/version';
 import {getRegions} from '../api/get-regions';
 import {quit} from '../cli/helpers/quit';
 import type {HostedLayers} from '../shared/hosted-layers';

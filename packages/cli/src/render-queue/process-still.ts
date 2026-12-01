@@ -1,5 +1,5 @@
-import {BrowserSafeApis} from '@remotion/renderer/client';
-import type {JobProgressCallback, RenderJob} from '@remotion/studio-server';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
+import type {JobProgressCallback, RenderJob} from '@arckhe-remotion/studio-server';
 import {getRendererPortFromConfigFile} from '../config/preview-server';
 import {convertEntryPointToServeUrl} from '../convert-entry-point-to-serve-url';
 import {getCliOptions} from '../get-cli-options';

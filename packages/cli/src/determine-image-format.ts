@@ -1,4 +1,4 @@
-import type {StillImageFormat, VideoImageFormat} from '@remotion/renderer';
+import type {StillImageFormat, VideoImageFormat} from '@arckhe-remotion/renderer';
 
 const deriveExtensionFromFilename = (
 	filename: string | null,

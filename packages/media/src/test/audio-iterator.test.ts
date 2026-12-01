@@ -231,7 +231,7 @@ test('should create more iterators when seeking ', async () => {
 	]);
 });
 
-// https://github.com/remotion-dev/remotion/issues/5872#issuecomment-3541004403
+// https://github.com/remotion-dev/arckhe-remotion/issues/5872#issuecomment-3541004403
 test('should not schedule duplicate chunks with playbackRate=0.5', async () => {
 	const input = new Input({
 		source: new UrlSource('https://remotion.media/video.mp4'),

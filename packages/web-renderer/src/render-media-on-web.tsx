@@ -216,7 +216,7 @@ const internalRenderMediaOnWeb = async <
 			}
 
 			Internals.Log.warn(
-				{logLevel, tag: '@remotion/web-renderer'},
+				{logLevel, tag: '@arckhe-remotion/web-renderer'},
 				issue.message,
 			);
 		}

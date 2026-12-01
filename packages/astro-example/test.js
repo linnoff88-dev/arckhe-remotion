@@ -1,11 +1,11 @@
 const assert = require("assert");
 const { interpolate } = require("remotion");
-const { Player } = require("@remotion/player");
-const { VERSION } = require("remotion/version");
-const { enableSkia } = require("@remotion/skia/enable");
-const { Gif } = require("@remotion/gif");
-const { CameraMotionBlur } = require("@remotion/motion-blur");
-const { ThreeCanvas } = require("@remotion/three");
+const { Player } = require("@arckhe-remotion/player");
+const { VERSION } = require("arckhe-remotion/version");
+const { enableSkia } = require("@arckhe-remotion/skia/enable");
+const { Gif } = require("@arckhe-remotion/gif");
+const { CameraMotionBlur } = require("@arckhe-remotion/motion-blur");
+const { ThreeCanvas } = require("@arckhe-remotion/three");
 
 const val = interpolate(1, [0, 1], [0, 100]);
 

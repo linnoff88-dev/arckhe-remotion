@@ -48,7 +48,7 @@ export default () => {
 					<a
 						style={button}
 						target="_blank"
-						href="https://cal.com/remotion/evaluate"
+						href="https://cal.com/arckhe-remotion/evaluate"
 					>
 						<PlainButton size="sm" loading={false} fullWidth={false}>
 							Schedule evaluation call

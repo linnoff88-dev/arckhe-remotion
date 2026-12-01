@@ -1,4 +1,4 @@
-import { useWindowedAudioData, visualizeAudio } from "@remotion/media-utils";
+import { useWindowedAudioData, visualizeAudio } from "@arckhe-remotion/media-utils";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 import { AudioVizContainer } from "./AudioVizContainer";
 import { BASE_SIZE } from "./constants";

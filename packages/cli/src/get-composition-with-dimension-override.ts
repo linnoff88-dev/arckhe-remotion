@@ -6,7 +6,7 @@ import type {
 	LogLevel,
 	OnBrowserDownload,
 	RemotionServer,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import type {VideoConfig} from 'remotion';
 import {getCompositionId} from './get-composition-id';
 

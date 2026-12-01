@@ -1,4 +1,4 @@
-import {Video} from '@remotion/media';
+import {Video} from '@arckhe-remotion/media';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {expect, test} from 'vitest';
 import {renderStillOnWeb} from '../render-still-on-web';

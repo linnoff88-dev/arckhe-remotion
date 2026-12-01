@@ -188,7 +188,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
     );
 
     ts?.typescriptDefaults?.addExtraLib(
-      `declare module '@remotion/shapes' {
+      `declare module '@arckhe-remotion/shapes' {
         interface ShapeProps {
           fill?: string;
           stroke?: string;
@@ -206,14 +206,14 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
     );
 
     ts?.typescriptDefaults?.addExtraLib(
-      `declare module '@remotion/lottie' {
+      `declare module '@arckhe-remotion/lottie' {
         export const Lottie: React.FC<{ animationData?: any; src?: string; playbackRate?: number; style?: React.CSSProperties }>;
       }`,
       "remotion-lottie.d.ts",
     );
 
     ts?.typescriptDefaults?.addExtraLib(
-      `declare module '@remotion/three' {
+      `declare module '@arckhe-remotion/three' {
         export const ThreeCanvas: React.FC<{
           children?: any;
           style?: React.CSSProperties;

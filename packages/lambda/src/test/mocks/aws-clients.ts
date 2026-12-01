@@ -1,4 +1,4 @@
-import {LambdaClientInternals, type AwsProvider} from '@remotion/lambda-client';
+import {LambdaClientInternals, type AwsProvider} from '@arckhe-remotion/lambda-client';
 import type {
 	CallFunctionAsync,
 	CallFunctionOptions,
@@ -10,15 +10,15 @@ import type {
 	ServerlessReturnValues,
 	ServerlessRoutines,
 	StreamingMessage,
-} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
 import {
 	formatMap,
 	innerHandler,
 	messageTypeIdToMessageType,
 	ResponseStream,
 	streamWriter,
-} from '@remotion/serverless';
-import {makeStreamer} from '@remotion/streaming';
+} from '@arckhe-remotion/serverless';
+import {makeStreamer} from '@arckhe-remotion/streaming';
 import {Log} from '../../cli/log';
 import {mockServerImplementation} from '../mock-implementation';
 import {mockImplementation} from './mock-implementation';

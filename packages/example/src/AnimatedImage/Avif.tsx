@@ -1,4 +1,4 @@
-import {StudioInternals} from '@remotion/studio';
+import {StudioInternals} from '@arckhe-remotion/studio';
 import {AbsoluteFill, AnimatedImage, staticFile} from 'remotion';
 
 const Comp = () => {

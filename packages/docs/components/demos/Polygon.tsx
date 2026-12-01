@@ -1,4 +1,4 @@
-import { Polygon } from "@remotion/shapes";
+import { Polygon } from "@arckhe-remotion/shapes";
 import React from "react";
 import { AbsoluteFill } from "remotion";
 

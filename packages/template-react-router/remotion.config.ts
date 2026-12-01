@@ -5,8 +5,8 @@
  * All configuration options: https://remotion.dev/docs/config
  */
 
-import { Config } from "@remotion/cli/config";
+import { Config } from "@arckhe-remotion/cli/config";
 
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
-Config.setEntryPoint("app/remotion/index.ts");
+Config.setEntryPoint("app/arckhe-remotion/index.ts");

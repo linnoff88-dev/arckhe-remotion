@@ -9,7 +9,7 @@ export const apiKeyOption = {
 	cliFlag,
 	description: () => (
 		<>
-			API key for sending a usage event using <code>@remotion/licensing</code>.
+			API key for sending a usage event using <code>@arckhe-remotion/licensing</code>.
 		</>
 	),
 	ssrName: 'apiKey' as const,

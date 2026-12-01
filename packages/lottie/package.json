@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/lottie"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/lottie"
 	},
-	"name": "@remotion/lottie",
+	"name": "@arckhe-remotion/lottie",
 	"version": "4.0.417",
 	"description": "Include Lottie animations in Remotion",
 	"main": "dist/cjs/index.js",
@@ -16,7 +16,7 @@
 		"make": "tsc -d && bun --env-file=../.env.bundle bundle.ts"
 	},
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"author": "Arthur Denner <arthurdenner7@gmail.com>",
 	"maintainers": [
@@ -45,7 +45,7 @@
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"lottie-web": "5.13.0",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

@@ -1,4 +1,4 @@
-import type {WebpackConfiguration} from '@remotion/bundler';
+import type {WebpackConfiguration} from '@arckhe-remotion/bundler';
 
 export type WebpackOverrideFn = (
 	currentConfiguration: WebpackConfiguration,

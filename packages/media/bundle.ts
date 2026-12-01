@@ -10,7 +10,7 @@ const output = await build({
 	naming: '[name].mjs',
 	external: [
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 		'react',
 		'react/jsx-runtime',
 		'react/jsx-runtime',

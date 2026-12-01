@@ -1,7 +1,7 @@
-import {Video} from '@remotion/media';
+import {Video} from '@arckhe-remotion/media';
 import {CalculateMetadataFunction, Composition} from 'remotion';
 // https://www.remotion.dev/docs/mediabunny/metadata
-import {visualControl} from '@remotion/studio';
+import {visualControl} from '@arckhe-remotion/studio';
 import {getMediaMetadata} from './get-media-metadata';
 
 const src = visualControl('video', 'https://remotion.media/video-h265.mp4');

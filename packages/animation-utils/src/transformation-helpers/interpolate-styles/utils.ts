@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {ColorMatchers, CSSPropertiesValue} from '../../type';
 import {NUMBER, PERCENTAGE} from './constants';
 

@@ -17,14 +17,14 @@ Children are absolutely positioned.
 ## Prerequisites
 
 ```bash
-npx remotion add @remotion/transitions
+npx remotion add @arckhe-remotion/transitions
 ```
 
 ## Transition example
 
 ```tsx
-import { TransitionSeries, linearTiming } from "@remotion/transitions";
-import { fade } from "@remotion/transitions/fade";
+import { TransitionSeries, linearTiming } from "@arckhe-remotion/transitions";
+import { fade } from "@arckhe-remotion/transitions/fade";
 
 <TransitionSeries>
   <TransitionSeries.Sequence durationInFrames={60}>
@@ -45,8 +45,8 @@ import { fade } from "@remotion/transitions/fade";
 Any React component can be used as an overlay. For a ready-made effect, see the **light-leaks** rule.
 
 ```tsx
-import { TransitionSeries } from "@remotion/transitions";
-import { LightLeak } from "@remotion/light-leaks";
+import { TransitionSeries } from "@arckhe-remotion/transitions";
+import { LightLeak } from "@arckhe-remotion/light-leaks";
 
 <TransitionSeries>
   <TransitionSeries.Sequence durationInFrames={60}>
@@ -66,9 +66,9 @@ import { LightLeak } from "@remotion/light-leaks";
 Transitions and overlays can coexist in the same `<TransitionSeries>`, but an overlay cannot be adjacent to a transition or another overlay.
 
 ```tsx
-import { TransitionSeries, linearTiming } from "@remotion/transitions";
-import { fade } from "@remotion/transitions/fade";
-import { LightLeak } from "@remotion/light-leaks";
+import { TransitionSeries, linearTiming } from "@arckhe-remotion/transitions";
+import { fade } from "@arckhe-remotion/transitions/fade";
+import { LightLeak } from "@arckhe-remotion/light-leaks";
 
 <TransitionSeries>
   <TransitionSeries.Sequence durationInFrames={60}>
@@ -109,17 +109,17 @@ import { LightLeak } from "@remotion/light-leaks";
 Import transitions from their respective modules:
 
 ```tsx
-import { fade } from "@remotion/transitions/fade";
-import { slide } from "@remotion/transitions/slide";
-import { wipe } from "@remotion/transitions/wipe";
-import { flip } from "@remotion/transitions/flip";
-import { clockWipe } from "@remotion/transitions/clock-wipe";
+import { fade } from "@arckhe-remotion/transitions/fade";
+import { slide } from "@arckhe-remotion/transitions/slide";
+import { wipe } from "@arckhe-remotion/transitions/wipe";
+import { flip } from "@arckhe-remotion/transitions/flip";
+import { clockWipe } from "@arckhe-remotion/transitions/clock-wipe";
 ```
 
 ## Slide transition with direction
 
 ```tsx
-import { slide } from "@remotion/transitions/slide";
+import { slide } from "@arckhe-remotion/transitions/slide";
 
 <TransitionSeries.Transition
   presentation={slide({ direction: "from-left" })}
@@ -132,7 +132,7 @@ Directions: `"from-left"`, `"from-right"`, `"from-top"`, `"from-bottom"`
 ## Timing options
 
 ```tsx
-import { linearTiming, springTiming } from "@remotion/transitions";
+import { linearTiming, springTiming } from "@arckhe-remotion/transitions";
 
 // Linear timing - constant speed
 linearTiming({ durationInFrames: 20 });
@@ -157,7 +157,7 @@ Adding an overlay between two other sequences does not change the total.
 Use the `getDurationInFrames()` method on the timing object:
 
 ```tsx
-import { linearTiming, springTiming } from "@remotion/transitions";
+import { linearTiming, springTiming } from "@arckhe-remotion/transitions";
 
 const linearDuration = linearTiming({
   durationInFrames: 20,
@@ -175,7 +175,7 @@ For `springTiming` without an explicit `durationInFrames`, the duration depends 
 ### Calculating total composition duration
 
 ```tsx
-import { linearTiming } from "@remotion/transitions";
+import { linearTiming } from "@arckhe-remotion/transitions";
 
 const scene1Duration = 60;
 const scene2Duration = 60;

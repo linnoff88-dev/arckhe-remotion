@@ -1,5 +1,5 @@
-import type {EmittedArtifact} from '@remotion/renderer';
-import type {DownloadBehavior} from 'remotion/no-react';
+import type {EmittedArtifact} from '@arckhe-remotion/renderer';
+import type {DownloadBehavior} from 'arckhe-remotion/no-react';
 
 export type SerializedArtifact = {
 	filename: string;

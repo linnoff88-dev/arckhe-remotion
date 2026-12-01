@@ -3,8 +3,8 @@
  * and improved: https://discord.com/channels/809501355504959528/833092843290624050/1379446302903107624
  */
 
-import {measureText} from '@remotion/layout-utils';
-import {createRoundedTextBox} from '@remotion/rounded-text-box';
+import {measureText} from '@arckhe-remotion/layout-utils';
+import {createRoundedTextBox} from '@arckhe-remotion/rounded-text-box';
 
 interface TikTokTextBoxProps {
 	lines: string[];

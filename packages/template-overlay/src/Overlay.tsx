@@ -6,7 +6,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import React, { useMemo } from "react";
-import { loadFont } from "@remotion/google-fonts/Roboto";
+import { loadFont } from "@arckhe-remotion/google-fonts/Roboto";
 
 const { fontFamily } = loadFont("normal", {
   subsets: ["latin"],

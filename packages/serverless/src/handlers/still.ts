@@ -1,5 +1,5 @@
-import type {EmittedArtifact, StillImageFormat} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {EmittedArtifact, StillImageFormat} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 
 import type {
 	CloudProvider,
@@ -9,7 +9,7 @@ import type {
 	RenderMetadata,
 	RenderStillFunctionResponsePayload,
 	ServerlessPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	artifactName,
 	decompressInputProps,
@@ -24,7 +24,7 @@ import {
 	validateOutname,
 	validatePrivacy,
 	VERSION,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import fs from 'node:fs';
 import path from 'node:path';
 import {cleanupSerializedInputProps} from '../cleanup-serialized-input-props';

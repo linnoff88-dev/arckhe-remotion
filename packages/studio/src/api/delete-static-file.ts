@@ -1,4 +1,4 @@
-import type {DeleteStaticFileResponse} from '@remotion/studio-shared';
+import type {DeleteStaticFileResponse} from '@arckhe-remotion/studio-shared';
 import {getRemotionEnvironment} from 'remotion';
 import {callApi} from '../components/call-api';
 

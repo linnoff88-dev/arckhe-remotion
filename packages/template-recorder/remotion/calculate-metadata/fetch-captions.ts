@@ -1,5 +1,5 @@
-import { Caption } from "@remotion/captions";
-import { StaticFile } from "@remotion/studio";
+import { Caption } from "@arckhe-remotion/captions";
+import { StaticFile } from "@arckhe-remotion/studio";
 
 export const fetchCaptions = async (
   file: StaticFile | null,

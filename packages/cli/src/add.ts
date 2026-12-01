@@ -1,5 +1,5 @@
-import {RenderInternals, type LogLevel} from '@remotion/renderer';
-import {StudioServerInternals} from '@remotion/studio-server';
+import {RenderInternals, type LogLevel} from '@arckhe-remotion/renderer';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {spawn} from 'node:child_process';
 import fs from 'node:fs';
 import {chalk} from './chalk';

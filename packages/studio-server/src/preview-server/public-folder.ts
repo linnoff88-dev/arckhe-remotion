@@ -1,4 +1,4 @@
-import {BundlerInternals} from '@remotion/bundler';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
 import {existsSync, watch} from 'node:fs';
 import path from 'node:path';
 import type {StaticFile} from 'remotion';

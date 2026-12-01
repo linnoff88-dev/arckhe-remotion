@@ -1,7 +1,7 @@
 import { Easing } from "remotion";
 import { interpolate } from "remotion";
 import React, { useMemo } from "react";
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 import { msToFrame } from "../helpers/ms-to-frame";
 
 export const Word: React.FC<{

@@ -1,5 +1,5 @@
-import type {CustomCredentials, LogLevel} from '@remotion/serverless-client';
-import {getProgress, ServerlessRoutines} from '@remotion/serverless-client';
+import type {CustomCredentials, LogLevel} from '@arckhe-remotion/serverless-client';
+import {getProgress, ServerlessRoutines} from '@arckhe-remotion/serverless-client';
 import {awsImplementation, type AwsProvider} from './aws-provider';
 import type {RenderProgress} from './constants';
 import {getRenderProgressPayload} from './make-lambda-payload';

@@ -1,4 +1,4 @@
-import {Video as NewVideo} from '@remotion/media';
+import {Video as NewVideo} from '@arckhe-remotion/media';
 import {
 	OffthreadVideo,
 	Sequence,

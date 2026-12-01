@@ -1,5 +1,5 @@
 import Head from '@docusaurus/Head';
-import {PromptsSubmitPage} from '@remotion/promo-pages/dist/prompts/PromptsSubmit.js';
+import {PromptsSubmitPage} from '@arckhe-remotion/promo-pages/dist/prompts/PromptsSubmit.js';
 import Layout from '@theme/Layout';
 import React from 'react';
 

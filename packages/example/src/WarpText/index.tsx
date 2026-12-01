@@ -1,5 +1,5 @@
-import {CameraMotionBlur} from '@remotion/motion-blur';
-import {getBoundingBox, resetPath, warpPath, WarpPathFn} from '@remotion/paths';
+import {CameraMotionBlur} from '@arckhe-remotion/motion-blur';
+import {getBoundingBox, resetPath, warpPath, WarpPathFn} from '@arckhe-remotion/paths';
 import opentype from 'opentype.js';
 import React, {useEffect, useRef, useState} from 'react';
 import {

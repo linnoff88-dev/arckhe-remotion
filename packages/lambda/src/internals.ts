@@ -8,4 +8,4 @@ export const LambdaInternals = {
 	getLayers,
 };
 
-export type {OverallRenderProgress as _InternalOverallRenderProgress} from '@remotion/serverless';
+export type {OverallRenderProgress as _InternalOverallRenderProgress} from '@arckhe-remotion/serverless';

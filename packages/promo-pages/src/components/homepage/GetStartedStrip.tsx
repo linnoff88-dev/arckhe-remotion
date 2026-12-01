@@ -1,4 +1,4 @@
-import {Button} from '@remotion/design';
+import {Button} from '@arckhe-remotion/design';
 import React, {useState} from 'react';
 import {GithubButton} from './GitHubButton';
 

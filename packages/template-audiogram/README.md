@@ -35,11 +35,11 @@ Or check out the [Remotion docs](/docs/render/). There are lots of ways to rende
 
 ## Where to get a transcript?
 
-You can generate the captions or supply a .srt file or a .json file that follows the [`@remotion/captions`](https://remotion.dev/docs/captions/caption) format.
+You can generate the captions or supply a .srt file or a .json file that follows the [`@arckhe-remotion/captions`](https://remotion.dev/docs/captions/caption) format.
 
 ### Generate captions
 
-- With the built-in transcription script using [`@remotion/install-whisper-cpp`](https://www.remotion.dev/docs/install-whisper-cpp/):
+- With the built-in transcription script using [`@arckhe-remotion/install-whisper-cpp`](https://www.remotion.dev/docs/install-whisper-cpp/):
 
   ```console
   bun transcribe.ts
@@ -52,7 +52,7 @@ You can generate the captions or supply a .srt file or a .json file that follows
   - Ask for the speech start time (to avoid false triggers from background music, intro jingles or noise)
   - Generate captions.json in the public folder
 
-- Alternatively, use [`@remotion/openai-whisper`](https://www.remotion.dev/docs/openai-whisper/openai-whisper-api-to-captions) to get captions from OpenAI Whisper into the right shape.
+- Alternatively, use [`@arckhe-remotion/openai-whisper`](https://www.remotion.dev/docs/openai-whisper/openai-whisper-api-to-captions) to get captions from OpenAI Whisper into the right shape.
 
 **Get it from a provider:**
 
@@ -85,13 +85,13 @@ Found an issue with Remotion? Upgrade Remotion to receive fixes:
 npx remotion upgrade
 ```
 
-Didn't help? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
+Didn't help? [File an issue here](https://github.com/remotion-dev/arckhe-remotion/issues/new).
 
 ## Contributing
 
-The source of this template is in the [Remotion Monorepo](https://github.com/remotion-dev/remotion/tree/main/packages/template-audiogram).  
+The source of this template is in the [Remotion Monorepo](https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/template-audiogram).  
 Don't send pull requests here, this is only a mirror.
 
 ## License
 
-Note that for some entities a company license is needed. Read [the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Note that for some entities a company license is needed. Read [the terms here](https://github.com/remotion-dev/arckhe-remotion/blob/main/LICENSE.md).

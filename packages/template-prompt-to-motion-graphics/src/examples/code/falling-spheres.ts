@@ -1,7 +1,7 @@
 import { RemotionExample } from "./index";
 
 export const fallingSpheresCode = `import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
-import { ThreeCanvas } from "@remotion/three";
+import { ThreeCanvas } from "@arckhe-remotion/three";
 
 export const MyAnimation = () => {
   const frame = useCurrentFrame();

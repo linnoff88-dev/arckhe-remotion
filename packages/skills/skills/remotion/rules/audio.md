@@ -9,19 +9,19 @@ metadata:
 
 ## Prerequisites
 
-First, the @remotion/media package needs to be installed.
+First, the @arckhe-remotion/media package needs to be installed.
 If it is not installed, use the following command:
 
 ```bash
-npx remotion add @remotion/media
+npx remotion add @arckhe-remotion/media
 ```
 
 ## Importing Audio
 
-Use `<Audio>` from `@remotion/media` to add audio to your composition.
+Use `<Audio>` from `@arckhe-remotion/media` to add audio to your composition.
 
 ```tsx
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 import { staticFile } from "remotion";
 
 export const MyComposition = () => {
@@ -62,7 +62,7 @@ Wrap the audio in a `<Sequence>` to delay when it starts:
 
 ```tsx
 import { Sequence, staticFile } from "remotion";
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 
 const { fps } = useVideoConfig();
 

@@ -1,4 +1,4 @@
-# @remotion/it-tests
+# @arckhe-remotion/it-tests
  
 ## Usage
  

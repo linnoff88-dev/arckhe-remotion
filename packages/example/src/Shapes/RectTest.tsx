@@ -1,4 +1,4 @@
-import {Circle, Rect} from '@remotion/shapes';
+import {Circle, Rect} from '@arckhe-remotion/shapes';
 import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 

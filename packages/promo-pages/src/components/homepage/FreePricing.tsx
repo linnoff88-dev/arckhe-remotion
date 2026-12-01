@@ -1,4 +1,4 @@
-import {Switch} from '@remotion/design';
+import {Switch} from '@arckhe-remotion/design';
 import React, {useCallback, useMemo} from 'react';
 import {cn} from '../../cn';
 import {InfoTooltip} from './InfoTooltip';

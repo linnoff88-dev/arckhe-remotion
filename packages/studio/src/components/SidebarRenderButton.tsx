@@ -5,7 +5,7 @@ import type {
 	LogLevel,
 	OpenGlRenderer,
 	X264Preset,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import type {SVGProps} from 'react';
 import React, {useCallback, useContext, useMemo} from 'react';
 import type {_InternalTypes} from 'remotion';

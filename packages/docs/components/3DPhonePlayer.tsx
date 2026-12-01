@@ -1,4 +1,4 @@
-import { Player } from "@remotion/player";
+import { Player } from "@arckhe-remotion/player";
 import React from "react";
 import phone from "./3DPhone/assets/phone.mp4";
 import { Scene } from "./3DPhone/Scene";

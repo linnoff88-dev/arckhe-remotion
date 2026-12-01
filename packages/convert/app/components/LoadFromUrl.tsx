@@ -1,4 +1,4 @@
-import {Button as RemotionButton} from '@remotion/design';
+import {Button as RemotionButton} from '@arckhe-remotion/design';
 import React, {useCallback, useMemo} from 'react';
 import {Button} from './ui/button';
 import {

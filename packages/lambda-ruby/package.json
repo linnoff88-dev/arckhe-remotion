@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/lambda-ruby"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/lambda-ruby"
 	},
-	"name": "@remotion/lambda-ruby",
+	"name": "@arckhe-remotion/lambda-ruby",
 	"private": true,
 	"version": "4.0.417",
 	"scripts": {

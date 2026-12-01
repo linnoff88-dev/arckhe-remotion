@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/zod-types"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/zod-types"
 	},
-	"name": "@remotion/zod-types",
+	"name": "@arckhe-remotion/zod-types",
 	"version": "4.0.417",
 	"description": "Zod types for Remotion",
 	"main": "dist/cjs/index.js",
@@ -18,7 +18,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"dependencies": {
 		"remotion": "workspace:*"
@@ -28,7 +28,7 @@
 	},
 	"devDependencies": {
 		"zod": "catalog:",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

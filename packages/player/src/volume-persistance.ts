@@ -18,7 +18,7 @@ export const persistVolume = (
 		);
 	} catch (e) {
 		// User can disallow localStorage access
-		// https://github.com/remotion-dev/remotion/issues/3540
+		// https://github.com/remotion-dev/arckhe-remotion/issues/3540
 
 		Internals.Log.error({logLevel, tag: null}, 'Could not persist volume', e);
 	}
@@ -38,7 +38,7 @@ export const getPreferredVolume = (
 		return val ? Number(val) : 1;
 	} catch {
 		// User can disallow localStorage access
-		// https://github.com/remotion-dev/remotion/issues/3540
+		// https://github.com/remotion-dev/arckhe-remotion/issues/3540
 		return 1;
 	}
 };

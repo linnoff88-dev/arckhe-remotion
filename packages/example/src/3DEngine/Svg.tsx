@@ -1,5 +1,5 @@
-import {getBoundingBox} from '@remotion/paths';
-import {MatrixTransform4D, transformPath} from '@remotion/svg-3d-engine';
+import {getBoundingBox} from '@arckhe-remotion/paths';
+import {MatrixTransform4D, transformPath} from '@arckhe-remotion/svg-3d-engine';
 import React, {useMemo} from 'react';
 
 export const Svg: React.FC<{

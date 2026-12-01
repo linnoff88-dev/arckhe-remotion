@@ -1,7 +1,7 @@
 import type {
 	MediaParserLogLevel,
 	MediaParserOnVideoTrack,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {canCopyVideoTrack} from './can-copy-video-track';
 import type {ConvertMediaOnVideoFrame} from './convert-media';
 import {copyVideoTrack} from './copy-video-track';

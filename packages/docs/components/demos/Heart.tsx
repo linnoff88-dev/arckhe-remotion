@@ -1,4 +1,4 @@
-import {Heart} from '@remotion/shapes';
+import {Heart} from '@arckhe-remotion/shapes';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 

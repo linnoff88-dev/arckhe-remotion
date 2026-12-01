@@ -1,5 +1,5 @@
 {
-  "name": "remotion/lambda",
+  "name": "arckhe-remotion/lambda",
   "type": "library",
   "version": "4.0.417",
   "description": "A PHP library for working with Remotion Lambda",

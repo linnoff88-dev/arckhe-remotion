@@ -1,5 +1,5 @@
-import {translatePath} from '@remotion/paths';
-import {makeCircle, makeRect} from '@remotion/shapes';
+import {translatePath} from '@arckhe-remotion/paths';
+import {makeCircle, makeRect} from '@arckhe-remotion/shapes';
 import React from 'react';
 import {RotateX} from '../3DContext/transformation-context';
 import {G3D} from './G3D';
@@ -19,7 +19,7 @@ export const ThreeDSvgContent: React.FC = () => {
 				<G3D backFace="red" d="M 0 0 L 574 434" depth={0}>
 					<g id="remotionwebcodecs">
 						<text
-							id="@remotion/webcodecs"
+							id="@arckhe-remotion/webcodecs"
 							fill="black"
 							xmlSpace="preserve"
 							style={{whiteSpace: 'pre'}}
@@ -29,7 +29,7 @@ export const ThreeDSvgContent: React.FC = () => {
 							letterSpacing="0em"
 						>
 							<tspan x="171.172" y="34.001">
-								@remotion/webcodecs
+								@arckhe-remotion/webcodecs
 							</tspan>
 						</text>
 						<g id="Video Conversion in the browser Experimental">

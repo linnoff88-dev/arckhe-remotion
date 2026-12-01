@@ -1,11 +1,11 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {
 	extraPackages,
 	type InstallPackageRequest,
 	type InstallPackageResponse,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import {spawn} from 'node:child_process';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import {getInstallCommand} from '../../helpers/install-command';
 import type {ApiHandler} from '../api-types';
 import {getPackageManager, lockFilePaths} from '../get-package-manager';
@@ -26,7 +26,7 @@ export const handleInstallPackage: ApiHandler<
 	InstallPackageResponse
 > = async ({logLevel, remotionRoot, input: {packageNames}}) => {
 	for (const packageName of packageNames) {
-		if (!packageName.startsWith('@remotion/') && !isExtraPackage(packageName)) {
+		if (!packageName.startsWith('@arckhe-remotion/') && !isExtraPackage(packageName)) {
 			return Promise.reject(
 				new Error(`Package ${packageName} is not allowed to be installed.`),
 			);

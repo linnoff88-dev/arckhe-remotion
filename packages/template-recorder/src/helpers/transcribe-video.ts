@@ -1,4 +1,4 @@
-import { makeStreamer } from "@remotion/streaming";
+import { makeStreamer } from "@arckhe-remotion/streaming";
 import { TRANSCRIBE_VIDEO } from "../../scripts/server/constants";
 import {
   MessageTypeId,

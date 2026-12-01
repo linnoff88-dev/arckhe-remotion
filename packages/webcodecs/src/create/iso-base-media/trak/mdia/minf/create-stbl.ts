@@ -1,4 +1,4 @@
-import type {MediaParserInternalTypes} from '@remotion/media-parser';
+import type {MediaParserInternalTypes} from '@arckhe-remotion/media-parser';
 import {truthy} from '../../../../../truthy';
 import {combineUint8Arrays} from '../../../../matroska/matroska-utils';
 import {addSize, stringsToUint8Array} from '../../../primitives';

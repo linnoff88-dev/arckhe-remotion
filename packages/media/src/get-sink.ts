@@ -11,7 +11,7 @@ export const getSink = (src: string, logLevel: LogLevel) => {
 		Internals.Log.verbose(
 			{
 				logLevel,
-				tag: '@remotion/media',
+				tag: '@arckhe-remotion/media',
 			},
 			`Sink for ${src} was not found, creating new sink`,
 		);

@@ -8,7 +8,7 @@ const ruleTester = new ESLintUtils.RuleTester({
 ruleTester.run('v4-import', rule, {
 	valid: [
 		'import {interpolate} from "remotion"',
-		'import {Config} from "@remotion/cli/config"',
+		'import {Config} from "@arckhe-remotion/cli/config"',
 	],
 	invalid: [
 		{

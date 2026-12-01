@@ -1,6 +1,6 @@
-import type {ChromeMode, LogLevel, OnBrowserDownload} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {BrowserDownloadState} from '@remotion/studio-shared';
+import type {ChromeMode, LogLevel, OnBrowserDownload} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {BrowserDownloadState} from '@arckhe-remotion/studio-shared';
 import {chalk} from './chalk';
 import {Log} from './log';
 import {makeProgressBar} from './make-progress-bar';

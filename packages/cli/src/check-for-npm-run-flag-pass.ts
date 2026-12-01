@@ -1,7 +1,7 @@
 // If someone passes --log=verbose to npm run render
 // We don't receive it.
 
-import type {LogLevel} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {Log} from './log';
 
 export const checkForNpmRunFlagPass = ({

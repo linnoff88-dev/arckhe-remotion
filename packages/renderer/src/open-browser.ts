@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import type {NoReactInternals} from 'remotion/no-react';
+import type {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {Browser} from './browser';
 import type {HeadlessBrowser} from './browser/Browser';
 import {defaultBrowserDownloadProgress} from './browser/browser-download-progress-bar';

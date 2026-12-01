@@ -1,4 +1,4 @@
-import {PlayerInternals} from '@remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import React, {
 	createRef,
 	useCallback,
@@ -6,7 +6,7 @@ import React, {
 	useImperativeHandle,
 } from 'react';
 import {Internals} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {BLUE} from '../helpers/colors';
 import {
 	areKeyboardShortcutsDisabled,

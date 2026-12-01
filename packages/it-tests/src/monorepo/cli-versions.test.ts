@@ -11,6 +11,6 @@ test('should return list of versions', async () => {
 	const text = stdout.toString();
 
 	expect(text).toInclude(`On version: ${VERSION}`);
-	expect(text).toInclude(`- @remotion/three`);
+	expect(text).toInclude(`- @arckhe-remotion/three`);
 	expect(text).toInclude(`All packages have the correct version`);
 });

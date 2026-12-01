@@ -2,8 +2,8 @@ import type {
 	WebRendererAudioCodec,
 	WebRendererContainer,
 	WebRendererQuality,
-} from '@remotion/web-renderer';
-import {getSupportedAudioCodecsForContainer} from '@remotion/web-renderer';
+} from '@arckhe-remotion/web-renderer';
+import {getSupportedAudioCodecsForContainer} from '@arckhe-remotion/web-renderer';
 import React, {useMemo} from 'react';
 import {Checkmark} from '../../icons/Checkmark';
 import {VERTICAL_SCROLLBAR_CLASSNAME} from '../Menu/is-menu-item';

@@ -1,6 +1,6 @@
 import {rmSync, writeFileSync} from 'fs';
 import {join} from 'path';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import {callFf} from './call-ffmpeg';
 import type {Codec} from './codec';
 import {convertNumberOfGifLoopsToFfmpegSyntax} from './convert-number-of-gif-loops-to-ffmpeg';

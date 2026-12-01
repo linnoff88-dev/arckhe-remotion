@@ -13,11 +13,11 @@ This guide explains how to display captions in Remotion, assuming you already ha
 
 Read [Transcribing audio](transcribe-captions.md) for how to generate captions.
 
-First, the [`@remotion/captions`](https://www.remotion.dev/docs/captions) package needs to be installed.
+First, the [`@arckhe-remotion/captions`](https://www.remotion.dev/docs/captions) package needs to be installed.
 If it is not installed, use the following command:
 
 ```bash
-npx remotion add @remotion/captions
+npx remotion add @arckhe-remotion/captions
 ```
 
 ## Fetching captions
@@ -27,7 +27,7 @@ First, fetch your captions JSON file. Use [`useDelayRender()`](https://www.remot
 ```tsx
 import { useState, useEffect, useCallback } from "react";
 import { AbsoluteFill, staticFile, useDelayRender } from "remotion";
-import type { Caption } from "@remotion/captions";
+import type { Caption } from "@arckhe-remotion/captions";
 
 export const MyComponent: React.FC = () => {
   const [captions, setCaptions] = useState<Caption[] | null>(null);
@@ -64,8 +64,8 @@ Use `createTikTokStyleCaptions()` to group captions into pages. The `combineToke
 
 ```tsx
 import { useMemo } from "react";
-import { createTikTokStyleCaptions } from "@remotion/captions";
-import type { Caption } from "@remotion/captions";
+import { createTikTokStyleCaptions } from "@arckhe-remotion/captions";
+import type { Caption } from "@arckhe-remotion/captions";
 
 // How often captions should switch (in milliseconds)
 // Higher values = more words per page
@@ -86,7 +86,7 @@ Map over the pages and render each one in a `<Sequence>`. Calculate the start fr
 
 ```tsx
 import { Sequence, useVideoConfig, AbsoluteFill } from "remotion";
-import type { TikTokPage } from "@remotion/captions";
+import type { TikTokPage } from "@arckhe-remotion/captions";
 
 const CaptionedContent: React.FC = () => {
   const { fps } = useVideoConfig();
@@ -136,7 +136,7 @@ A caption page contains `tokens` which you can use to highlight the currently sp
 
 ```tsx
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
-import type { TikTokPage } from "@remotion/captions";
+import type { TikTokPage } from "@arckhe-remotion/captions";
 
 const HIGHLIGHT_COLOR = "#39E508";
 

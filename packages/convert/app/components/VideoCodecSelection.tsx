@@ -9,7 +9,7 @@ import {
 	SelectItem,
 	SelectTrigger,
 	SelectValue,
-} from '@remotion/design';
+} from '@arckhe-remotion/design';
 import {VideoOperationOption} from './VideoOperationOption';
 
 export const VideoCodecSelection: React.FC<{

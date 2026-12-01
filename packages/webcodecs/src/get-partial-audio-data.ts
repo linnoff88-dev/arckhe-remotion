@@ -2,7 +2,7 @@ import {
 	hasBeenAborted,
 	mediaParserController,
 	parseMedia,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {createAudioDecoder} from './create-audio-decoder';
 
 /**

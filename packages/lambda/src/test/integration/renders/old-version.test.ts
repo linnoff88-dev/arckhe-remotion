@@ -1,4 +1,4 @@
-import {ServerlessRoutines} from '@remotion/serverless';
+import {ServerlessRoutines} from '@arckhe-remotion/serverless';
 import {expect, test} from 'bun:test';
 import {mockImplementation} from '../../mocks/mock-implementation';
 

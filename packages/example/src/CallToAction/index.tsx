@@ -1,4 +1,4 @@
-import {visualControl} from '@remotion/studio';
+import {visualControl} from '@arckhe-remotion/studio';
 import React, {useContext} from 'react';
 import {
 	AbsoluteFill,

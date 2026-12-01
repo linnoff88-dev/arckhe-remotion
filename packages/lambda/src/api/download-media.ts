@@ -1,14 +1,14 @@
-import type {AwsRegion, RequestHandler} from '@remotion/lambda-client';
-import {LambdaClientInternals, type AwsProvider} from '@remotion/lambda-client';
-import {REMOTION_BUCKET_PREFIX} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import type {ProviderSpecifics} from '@remotion/serverless';
+import type {AwsRegion, RequestHandler} from '@arckhe-remotion/lambda-client';
+import {LambdaClientInternals, type AwsProvider} from '@arckhe-remotion/lambda-client';
+import {REMOTION_BUCKET_PREFIX} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {ProviderSpecifics} from '@arckhe-remotion/serverless';
 import {
 	getExpectedOutName,
 	getOverallProgressFromStorage,
 	type CustomCredentials,
-} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
 import path from 'node:path';
 import type {LambdaReadFileProgress} from '../functions/helpers/read-with-progress';
 import {lambdaDownloadFileWithProgress} from '../functions/helpers/read-with-progress';

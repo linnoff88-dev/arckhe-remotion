@@ -1,5 +1,5 @@
-import {getBoundingBox} from '@remotion/paths';
-import {makeRect} from '@remotion/shapes';
+import {getBoundingBox} from '@arckhe-remotion/paths';
+import {makeRect} from '@arckhe-remotion/shapes';
 import React, {useMemo} from 'react';
 
 type PathContext = {

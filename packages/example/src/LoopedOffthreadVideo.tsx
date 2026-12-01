@@ -1,4 +1,4 @@
-import {mediaParserController, parseMedia} from '@remotion/media-parser';
+import {mediaParserController, parseMedia} from '@arckhe-remotion/media-parser';
 import React, {useEffect, useState} from 'react';
 import {
 	cancelRender,

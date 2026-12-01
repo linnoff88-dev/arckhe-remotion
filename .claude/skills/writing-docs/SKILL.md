@@ -14,13 +14,13 @@ Documentation lives in `packages/docs/docs` as `.mdx` files.
 3. Write the content following guidelines below
 4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards
 
-**Breadcrumb (`crumb`)**: If a documentation page belongs to a package, add `crumb: '@remotion/package-name'` to the frontmatter. This displays the package name as a breadcrumb above the title.
+**Breadcrumb (`crumb`)**: If a documentation page belongs to a package, add `crumb: '@arckhe-remotion/package-name'` to the frontmatter. This displays the package name as a breadcrumb above the title.
 
 ```md
 ---
 image: /generated/articles-docs-my-package-my-api.png
 title: '<MyComponent>'
-crumb: '@remotion/my-package'
+crumb: '@arckhe-remotion/my-package'
 ---
 ```
 
@@ -119,7 +119,7 @@ Use to indicate when a feature or parameter was added. No import needed - it's g
 ```
 
 ```md
-# @remotion/my-package<AvailableFrom v="4.0.123" />
+# @arckhe-remotion/my-package<AvailableFrom v="4.0.123" />
 ```
 
 For section headings:

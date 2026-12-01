@@ -1,4 +1,4 @@
-import { StaticFile } from "@remotion/studio";
+import { StaticFile } from "@arckhe-remotion/studio";
 import React from "react";
 import { useRemotionEnvironment } from "remotion";
 import { Theme } from "../../../../config/themes";

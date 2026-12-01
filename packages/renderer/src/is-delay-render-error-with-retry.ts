@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 
 export const getRetriesLeftFromError = (error: Error | undefined): number => {
 	if (!error) {

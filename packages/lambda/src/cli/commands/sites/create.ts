@@ -1,13 +1,13 @@
-import {CliInternals} from '@remotion/cli';
-import {ConfigInternals} from '@remotion/cli/config';
-import type {LogLevel} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {ConfigInternals} from '@arckhe-remotion/cli/config';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 
-import {AwsProvider} from '@remotion/lambda-client';
-import {BINARY_NAME} from '@remotion/lambda-client/constants';
-import type {ProviderSpecifics} from '@remotion/serverless';
-import {internalGetOrCreateBucket, type Privacy} from '@remotion/serverless';
-import {NoReactInternals} from 'remotion/no-react';
+import {AwsProvider} from '@arckhe-remotion/lambda-client';
+import {BINARY_NAME} from '@arckhe-remotion/lambda-client/constants';
+import type {ProviderSpecifics} from '@arckhe-remotion/serverless';
+import {internalGetOrCreateBucket, type Privacy} from '@arckhe-remotion/serverless';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {awsFullClientSpecifics} from '../../../functions/full-client-implementation';
 import {LambdaInternals} from '../../../internals';
 import {validateSiteName} from '../../../shared/validate-site-name';

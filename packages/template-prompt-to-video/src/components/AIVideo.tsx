@@ -1,9 +1,9 @@
 import { AbsoluteFill, Sequence, staticFile, useVideoConfig } from "remotion";
 import { z } from "zod";
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 import { TimelineSchema } from "../lib/types";
 import { FPS, INTRO_DURATION } from "../lib/constants";
-import { loadFont } from "@remotion/google-fonts/BreeSerif";
+import { loadFont } from "@arckhe-remotion/google-fonts/BreeSerif";
 import { Background } from "./Background";
 import Subtitle from "./Subtitle";
 import { calculateFrameTiming, getAudioPath } from "../lib/utils";

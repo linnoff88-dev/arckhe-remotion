@@ -2,7 +2,7 @@ import {
   speculateFunctionName,
   AwsRegion,
   getRenderProgress,
-} from "@remotion/lambda/client";
+} from "@arckhe-remotion/lambda/client";
 import { DISK, RAM, REGION, TIMEOUT } from "../../../../../config.mjs";
 import { executeApi } from "../../../../helpers/api-response";
 import { ProgressRequest, ProgressResponse } from "../../../../types/schema";

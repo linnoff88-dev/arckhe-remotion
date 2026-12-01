@@ -234,7 +234,7 @@ export const useWindowedAudioData = ({
 				if (isMatroska && !warnedMatroska[src]) {
 					warnedMatroska[src] = true;
 					Internals.Log.warn(
-						{logLevel: 'info', tag: '@remotion/media-utils'},
+						{logLevel: 'info', tag: '@arckhe-remotion/media-utils'},
 						`[useWindowedAudioData] Matroska/WebM file detected at "${src}".\n\nDue to format limitation, audio decoding must start from the beginning of the file, which may lead to increased memory usage and slower performance for large files. Consider converting the audio to a more suitable format like MP3 or AAC for better performance.`,
 					);
 				}

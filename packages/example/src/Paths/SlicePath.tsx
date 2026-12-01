@@ -1,5 +1,5 @@
-import {PathInternals, getLength} from '@remotion/paths';
-import {makeStar} from '@remotion/shapes';
+import {PathInternals, getLength} from '@arckhe-remotion/paths';
+import {makeStar} from '@arckhe-remotion/shapes';
 import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 

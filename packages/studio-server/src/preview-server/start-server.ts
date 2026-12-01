@@ -1,12 +1,12 @@
-import type {WebpackOverrideFn} from '@remotion/bundler';
-import {BundlerInternals, webpack} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {WebpackOverrideFn} from '@arckhe-remotion/bundler';
+import {BundlerInternals, webpack} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	GitSource,
 	RenderDefaults,
 	RenderJob,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import type {IncomingMessage} from 'node:http';
 import http from 'node:http';
 import {handleRoutes} from '../routes';

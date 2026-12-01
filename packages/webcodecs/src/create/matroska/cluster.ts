@@ -1,12 +1,12 @@
 import type {
 	MediaParserInternalTypes,
 	MediaParserLogLevel,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {
 	MediaParserInternals,
 	type MediaParserAudioSample,
 	type MediaParserVideoSample,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {Log} from '../../log';
 import {
 	CLUSTER_MIN_VINT_WIDTH,

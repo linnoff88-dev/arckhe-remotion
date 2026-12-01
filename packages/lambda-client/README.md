@@ -1,4 +1,4 @@
-# @remotion/lambda-client
+# @arckhe-remotion/lambda-client
  
 ## Usage
  

@@ -1,4 +1,4 @@
-import { interpolateStyles } from "@remotion/animation-utils";
+import { interpolateStyles } from "@arckhe-remotion/animation-utils";
 import React, { useMemo } from "react";
 import {
   AbsoluteFill,

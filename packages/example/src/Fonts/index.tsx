@@ -1,4 +1,4 @@
-import {loadFont} from '@remotion/fonts';
+import {loadFont} from '@arckhe-remotion/fonts';
 import React from 'react';
 import {AbsoluteFill, staticFile} from 'remotion';
 

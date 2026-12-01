@@ -1,4 +1,4 @@
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 import type { Theme } from "../../../config/themes";

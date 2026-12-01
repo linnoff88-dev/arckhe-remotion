@@ -1,4 +1,4 @@
-import type {LogLevel} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {BROWSER_COMMAND} from './browser';
 import {chalk} from './chalk';
 import {GPU_COMMAND} from './gpu';
@@ -8,7 +8,7 @@ import {VERSIONS_COMMAND} from './versions';
 const packagejson = require('../package.json');
 
 export const printHelp = (logLevel: LogLevel) => {
-	Log.info({indent: false, logLevel}, `@remotion/cli ${packagejson.version}`);
+	Log.info({indent: false, logLevel}, `@arckhe-remotion/cli ${packagejson.version}`);
 	Log.info(
 		{indent: false, logLevel},
 		`© ${new Date().getFullYear()} Remotion AG`,

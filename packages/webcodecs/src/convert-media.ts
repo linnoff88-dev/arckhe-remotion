@@ -12,16 +12,16 @@ import type {
 	Options,
 	ParseMediaFields,
 	ParseMediaOptions,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {
 	defaultSelectM3uAssociatedPlaylists,
 	defaultSelectM3uStreamFn,
 	MediaParserAbortError,
 	MediaParserInternals,
 	type MediaParserOnVideoTrack,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 
-import {webReader} from '@remotion/media-parser/web';
+import {webReader} from '@arckhe-remotion/media-parser/web';
 import {autoSelectWriter} from './auto-select-writer';
 import {calculateProgress} from './calculate-progress';
 import {createMedia} from './create-media';

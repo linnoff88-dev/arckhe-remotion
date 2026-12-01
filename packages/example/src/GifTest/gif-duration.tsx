@@ -1,4 +1,4 @@
-import {getGifDurationInSeconds} from '@remotion/gif';
+import {getGifDurationInSeconds} from '@arckhe-remotion/gif';
 import {useEffect, useState} from 'react';
 import {AbsoluteFill, staticFile} from 'remotion';
 

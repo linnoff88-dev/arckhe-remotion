@@ -1,4 +1,4 @@
-import {Button, CheckIcon, Input, PlanePaperIcon} from '@remotion/design';
+import {Button, CheckIcon, Input, PlanePaperIcon} from '@arckhe-remotion/design';
 import React, {useCallback, useState} from 'react';
 import {SectionTitle} from './VideoAppsTitle';
 

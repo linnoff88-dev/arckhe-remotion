@@ -1,5 +1,5 @@
-import {exampleVideos} from '@remotion/example-videos';
-import {VideoMetadata, getVideoMetadata} from '@remotion/renderer';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
+import {VideoMetadata, getVideoMetadata} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import path from 'node:path';
 

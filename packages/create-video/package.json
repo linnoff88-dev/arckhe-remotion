@@ -1,6 +1,6 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/create-video"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/create-video"
 	},
 	"name": "create-video",
 	"version": "4.0.417",
@@ -29,7 +29,7 @@
 		"@types/prompts": "^2.0.12",
 		"@types/tar": "6.1.1",
 		"react": "catalog:",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"exports": {

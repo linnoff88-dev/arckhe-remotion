@@ -1,5 +1,5 @@
 import {ArtifactRegistryClient} from '@google-cloud/artifact-registry';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 
 export const validateImageRemotionVersion = async () => {
 	const client = new ArtifactRegistryClient({

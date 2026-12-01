@@ -1,5 +1,5 @@
-import type {PlayerRef} from '@remotion/player';
-import {renderMediaOnWeb} from '@remotion/web-renderer';
+import type {PlayerRef} from '@arckhe-remotion/player';
+import {renderMediaOnWeb} from '@arckhe-remotion/web-renderer';
 import React, {useCallback} from 'react';
 import {z} from 'zod';
 import {PALETTE} from '../layout/colors';

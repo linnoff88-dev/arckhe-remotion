@@ -1,11 +1,11 @@
-import type {WebpackOverrideFn} from '@remotion/bundler';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {WebpackOverrideFn} from '@arckhe-remotion/bundler';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	GitSource,
 	RenderDefaults,
 	RenderJob,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import crypto from 'node:crypto';
 import {existsSync} from 'node:fs';
 import path from 'node:path';

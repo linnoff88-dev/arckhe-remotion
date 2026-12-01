@@ -1,4 +1,4 @@
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 import { FPS } from "../../config/fps";
 import { SelectableVideoScene } from "../../config/scenes";
 import { postprocessCaptions } from "../captions/processing/postprocess-subs";

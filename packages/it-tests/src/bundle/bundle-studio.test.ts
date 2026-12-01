@@ -1,4 +1,4 @@
-import {RenderInternals, openBrowser} from '@remotion/renderer';
+import {RenderInternals, openBrowser} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import {existsSync, readFileSync} from 'fs';
 import path from 'path';

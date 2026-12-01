@@ -10,7 +10,7 @@ import {
 } from "../../config/sounds";
 import { SCENE_TRANSITION_DURATION } from "../../config/transitions";
 import { getShouldTransitionOut } from "../animations/transitions";
-import { Audio } from "@remotion/media";
+import { Audio } from "@arckhe-remotion/media";
 
 type LoudPart = [number, number];
 
@@ -85,7 +85,7 @@ const AudioClip: React.FC<{
 
   return (
     <Audio
-      // Lint false positive: https://github.com/remotion-dev/remotion/issues/2706
+      // Lint false positive: https://github.com/remotion-dev/arckhe-remotion/issues/2706
       volume={volumeFunction}
       loopVolumeCurveBehavior="extend"
       src={src}

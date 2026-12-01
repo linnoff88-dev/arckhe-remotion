@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {SampleOutputRange} from './get-wave-form-samples';
 import {getWaveformSamples} from './get-wave-form-samples';
 import type {MediaUtilsAudioData} from './types';

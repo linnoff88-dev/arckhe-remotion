@@ -222,7 +222,7 @@ const VideoForPreviewAssertedShowing: React.FC<VideoForPreviewProps> = ({
 
 						// action === 'fallback'
 						Internals.Log.warn(
-							{logLevel, tag: '@remotion/media'},
+							{logLevel, tag: '@arckhe-remotion/media'},
 							fallbackMessage,
 						);
 						setShouldFallbackToNativeVideo(true);
@@ -278,7 +278,7 @@ const VideoForPreviewAssertedShowing: React.FC<VideoForPreviewProps> = ({
 					}
 
 					Internals.Log.error(
-						{logLevel, tag: '@remotion/media'},
+						{logLevel, tag: '@arckhe-remotion/media'},
 						'[VideoForPreview] Failed to initialize MediaPlayer',
 						errorToUse,
 					);
@@ -297,7 +297,7 @@ const VideoForPreviewAssertedShowing: React.FC<VideoForPreviewProps> = ({
 			}
 
 			Internals.Log.error(
-				{logLevel, tag: '@remotion/media'},
+				{logLevel, tag: '@arckhe-remotion/media'},
 				'[VideoForPreview] MediaPlayer initialization failed',
 				errorToUse,
 			);
@@ -307,7 +307,7 @@ const VideoForPreviewAssertedShowing: React.FC<VideoForPreviewProps> = ({
 		return () => {
 			if (mediaPlayerRef.current) {
 				Internals.Log.trace(
-					{logLevel, tag: '@remotion/media'},
+					{logLevel, tag: '@arckhe-remotion/media'},
 					`[VideoForPreview] Disposing MediaPlayer`,
 				);
 				mediaPlayerRef.current.dispose();
@@ -464,7 +464,7 @@ const VideoForPreviewAssertedShowing: React.FC<VideoForPreviewProps> = ({
 			// Might be disposed
 		});
 		Internals.Log.trace(
-			{logLevel, tag: '@remotion/media'},
+			{logLevel, tag: '@arckhe-remotion/media'},
 			`[VideoForPreview] Updating target time to ${currentTime.toFixed(3)}s`,
 		);
 	}, [currentTime, logLevel, mediaPlayerReady]);

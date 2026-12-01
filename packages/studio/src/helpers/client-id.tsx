@@ -1,4 +1,4 @@
-import type {EventSourceEvent} from '@remotion/studio-shared';
+import type {EventSourceEvent} from '@arckhe-remotion/studio-shared';
 import React, {useCallback, useEffect, useMemo, useRef} from 'react';
 import type {WatchRemotionStaticFilesPayload} from 'remotion';
 import {Internals} from 'remotion';

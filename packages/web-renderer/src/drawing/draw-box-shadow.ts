@@ -119,9 +119,9 @@ export const drawBorderRadius = ({
 			Internals.Log.warn(
 				{
 					logLevel,
-					tag: '@remotion/web-renderer',
+					tag: '@arckhe-remotion/web-renderer',
 				},
-				'Detected "box-shadow" with "inset". This is not yet supported in @remotion/web-renderer',
+				'Detected "box-shadow" with "inset". This is not yet supported in @arckhe-remotion/web-renderer',
 			);
 			continue;
 		}

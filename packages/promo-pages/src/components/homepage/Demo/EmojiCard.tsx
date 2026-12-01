@@ -1,4 +1,4 @@
-import type {EmojiName} from '@remotion/animated-emoji';
+import type {EmojiName} from '@arckhe-remotion/animated-emoji';
 import React, {
 	forwardRef,
 	useCallback,

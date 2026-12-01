@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/studio"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/studio"
 	},
-	"name": "@remotion/studio",
+	"name": "@arckhe-remotion/studio",
 	"version": "4.0.417",
 	"description": "APIs for interacting with the Remotion Studio",
 	"main": "dist",
@@ -17,7 +17,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"peerDependencies": {
 		"react": ">=16.8.0",
@@ -26,12 +26,12 @@
 	"dependencies": {
 		"semver": "7.5.3",
 		"remotion": "workspace:*",
-		"@remotion/player": "workspace:*",
-		"@remotion/media-utils": "workspace:*",
-		"@remotion/renderer": "workspace:*",
-		"@remotion/web-renderer": "workspace:*",
-		"@remotion/studio-shared": "workspace:*",
-		"@remotion/zod-types": "workspace:*",
+		"@arckhe-remotion/player": "workspace:*",
+		"@arckhe-remotion/media-utils": "workspace:*",
+		"@arckhe-remotion/renderer": "workspace:*",
+		"@arckhe-remotion/web-renderer": "workspace:*",
+		"@arckhe-remotion/studio-shared": "workspace:*",
+		"@arckhe-remotion/zod-types": "workspace:*",
 		"mediabunny": "catalog:",
 		"memfs": "3.4.3",
 		"source-map": "0.7.3",
@@ -42,7 +42,7 @@
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"@types/semver": "^7.3.4",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"publishConfig": {

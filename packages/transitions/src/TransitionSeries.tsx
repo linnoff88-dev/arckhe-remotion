@@ -6,7 +6,7 @@ import type {
 	SequencePropsWithoutDuration,
 } from 'remotion';
 import {Internals, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import {
 	WrapInEnteringProgressContext,
 	WrapInExitingProgressContext,

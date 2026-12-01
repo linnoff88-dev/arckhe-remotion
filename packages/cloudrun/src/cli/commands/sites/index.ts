@@ -1,5 +1,5 @@
-import {CliInternals} from '@remotion/cli';
-import type {LogLevel} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import type {Site} from '../../../api/get-sites';
 import {BINARY_NAME} from '../../../shared/constants';
 import {quit} from '../../helpers/quit';

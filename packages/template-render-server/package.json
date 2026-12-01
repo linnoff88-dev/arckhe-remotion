@@ -13,10 +13,10 @@
   "repository": {},
   "license": "UNLICENSED",
   "dependencies": {
-    "@remotion/bundler": "workspace:*",
-    "@remotion/cli": "workspace:*",
-    "@remotion/renderer": "workspace:*",
-    "@remotion/zod-types": "workspace:*",
+    "@arckhe-remotion/bundler": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
+    "@arckhe-remotion/renderer": "workspace:*",
+    "@arckhe-remotion/zod-types": "workspace:*",
     "express": "5.1.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -24,8 +24,8 @@
     "zod": "3.22.3"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "workspace:*",
-    "@remotion/eslint-plugin": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-plugin": "workspace:*",
     "@types/express": "5.0.1",
     "@types/react": "19.2.7",
     "@types/web": "0.0.166",

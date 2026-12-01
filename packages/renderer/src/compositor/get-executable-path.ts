@@ -89,7 +89,7 @@ export const getExecutableDir = (
 		case 'win32':
 			switch (process.arch) {
 				case 'x64':
-					return require('@remotion/compositor-win32-x64-msvc').dir;
+					return require('@arckhe-remotion/compositor-win32-x64-msvc').dir;
 				default:
 					throw new Error(
 						`Unsupported architecture on Windows: ${process.arch}`,
@@ -99,9 +99,9 @@ export const getExecutableDir = (
 		case 'darwin':
 			switch (process.arch) {
 				case 'x64':
-					return require('@remotion/compositor-darwin-x64').dir;
+					return require('@arckhe-remotion/compositor-darwin-x64').dir;
 				case 'arm64':
-					return require('@remotion/compositor-darwin-arm64').dir;
+					return require('@arckhe-remotion/compositor-darwin-arm64').dir;
 				default:
 					throw new Error(`Unsupported architecture on macOS: ${process.arch}`);
 			}
@@ -111,16 +111,16 @@ export const getExecutableDir = (
 			switch (process.arch) {
 				case 'x64':
 					if (musl) {
-						return require('@remotion/compositor-linux-x64-musl').dir;
+						return require('@arckhe-remotion/compositor-linux-x64-musl').dir;
 					}
 
-					return require('@remotion/compositor-linux-x64-gnu').dir;
+					return require('@arckhe-remotion/compositor-linux-x64-gnu').dir;
 				case 'arm64':
 					if (musl) {
-						return require('@remotion/compositor-linux-arm64-musl').dir;
+						return require('@arckhe-remotion/compositor-linux-arm64-musl').dir;
 					}
 
-					return require('@remotion/compositor-linux-arm64-gnu').dir;
+					return require('@arckhe-remotion/compositor-linux-arm64-gnu').dir;
 
 				default:
 					throw new Error(`Unsupported architecture on Linux: ${process.arch}`);

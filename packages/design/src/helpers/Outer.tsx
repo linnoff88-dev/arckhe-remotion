@@ -1,6 +1,6 @@
-import {parsePath, PathInternals, reduceInstructions} from '@remotion/paths';
-import {makeRect} from '@remotion/shapes';
-import type {MatrixTransform4D} from '@remotion/svg-3d-engine';
+import {parsePath, PathInternals, reduceInstructions} from '@arckhe-remotion/paths';
+import {makeRect} from '@arckhe-remotion/shapes';
+import type {MatrixTransform4D} from '@arckhe-remotion/svg-3d-engine';
 import {
 	extrudeAndTransformElement,
 	interpolateMatrix4d,
@@ -12,7 +12,7 @@ import {
 	translateX,
 	translateY,
 	translateZ,
-} from '@remotion/svg-3d-engine';
+} from '@arckhe-remotion/svg-3d-engine';
 import {interpolate} from 'remotion';
 import {Faces} from './Faces';
 import {useClickTransforms, useMousePosition} from './hover-transforms';

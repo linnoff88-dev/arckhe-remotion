@@ -1,7 +1,7 @@
-import {loadFont} from '@remotion/google-fonts/Figtree';
-import {fitTextOnNLines, measureText} from '@remotion/layout-utils';
-import type {TextAlign} from '@remotion/rounded-text-box';
-import {createRoundedTextBox} from '@remotion/rounded-text-box';
+import {loadFont} from '@arckhe-remotion/google-fonts/Figtree';
+import {fitTextOnNLines, measureText} from '@arckhe-remotion/layout-utils';
+import type {TextAlign} from '@arckhe-remotion/rounded-text-box';
+import {createRoundedTextBox} from '@arckhe-remotion/rounded-text-box';
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill} from 'remotion';
 

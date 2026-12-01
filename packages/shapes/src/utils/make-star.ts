@@ -1,12 +1,12 @@
 // Copied from https://stackblitz.com/edit/svg-star-generator?file=index.js
 
-import type {Instruction} from '@remotion/paths';
+import type {Instruction} from '@arckhe-remotion/paths';
 import {
 	PathInternals,
 	reduceInstructions,
 	resetPath,
 	serializeInstructions,
-} from '@remotion/paths';
+} from '@arckhe-remotion/paths';
 import {joinPoints} from './join-points';
 import type {ShapeInfo} from './shape-info';
 

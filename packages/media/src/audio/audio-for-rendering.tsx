@@ -148,7 +148,7 @@ export const AudioForRendering: React.FC<AudioProps> = ({
 					}
 
 					Internals.Log.warn(
-						{logLevel, tag: '@remotion/media'},
+						{logLevel, tag: '@arckhe-remotion/media'},
 						fallbackMessage,
 					);
 

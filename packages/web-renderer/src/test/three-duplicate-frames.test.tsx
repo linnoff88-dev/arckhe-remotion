@@ -1,5 +1,5 @@
 /* eslint-disable react/no-unknown-property */
-import {ThreeCanvas} from '@remotion/three';
+import {ThreeCanvas} from '@arckhe-remotion/three';
 import React from 'react';
 import {interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {expect, test} from 'vitest';

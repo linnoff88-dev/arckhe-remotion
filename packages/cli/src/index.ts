@@ -1,5 +1,5 @@
-import {RenderInternals} from '@remotion/renderer';
-import {StudioServerInternals} from '@remotion/studio-server';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import minimist from 'minimist';
 import {addCommand} from './add';
 import {benchmarkCommand} from './benchmark';
@@ -119,7 +119,7 @@ export const cli = async () => {
 		} else if (command === 'add') {
 			if (args.length === 0) {
 				throw new Error(
-					'Please specify at least one package name. Example: npx remotion add @remotion/transitions',
+					'Please specify at least one package name. Example: npx remotion add @arckhe-remotion/transitions',
 				);
 			}
 

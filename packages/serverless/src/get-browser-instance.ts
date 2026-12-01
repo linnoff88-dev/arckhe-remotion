@@ -1,11 +1,11 @@
-import type {ChromiumOptions, LogLevel, openBrowser} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {ChromiumOptions, LogLevel, openBrowser} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	Await,
 	CloudProvider,
 	ProviderSpecifics,
-} from '@remotion/serverless-client';
-import {VERSION} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
+import {VERSION} from '@arckhe-remotion/serverless-client';
 import type {
 	ForgetBrowserEventLoop,
 	GetBrowserInstance,

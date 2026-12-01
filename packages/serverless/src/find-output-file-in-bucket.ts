@@ -3,8 +3,8 @@ import type {
 	CustomCredentials,
 	ProviderSpecifics,
 	RenderMetadata,
-} from '@remotion/serverless-client';
-import {getExpectedOutName} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
+import {getExpectedOutName} from '@arckhe-remotion/serverless-client';
 
 export type OutputFileMetadata = {
 	url: string;

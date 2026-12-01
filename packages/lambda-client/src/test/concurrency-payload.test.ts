@@ -1,4 +1,4 @@
-import {ServerlessRoutines} from '@remotion/serverless-client';
+import {ServerlessRoutines} from '@arckhe-remotion/serverless-client';
 import {expect, test} from 'bun:test';
 import {makeLambdaRenderMediaPayload} from '../make-lambda-payload';
 

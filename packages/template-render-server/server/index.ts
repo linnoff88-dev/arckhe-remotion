@@ -1,8 +1,8 @@
 import express from "express";
 import { makeRenderQueue } from "./render-queue";
-import { bundle } from "@remotion/bundler";
+import { bundle } from "@arckhe-remotion/bundler";
 import path from "node:path";
-import { ensureBrowser } from "@remotion/renderer";
+import { ensureBrowser } from "@arckhe-remotion/renderer";
 
 const { PORT = 3000, REMOTION_SERVE_URL } = process.env;
 
@@ -73,7 +73,7 @@ async function main() {
   const remotionBundleUrl = REMOTION_SERVE_URL
     ? REMOTION_SERVE_URL
     : await bundle({
-        entryPoint: path.resolve("remotion/index.ts"),
+        entryPoint: path.resolve("arckhe-remotion/index.ts"),
         onProgress(progress) {
           console.info(`Bundling Remotion project: ${progress}%`);
         },

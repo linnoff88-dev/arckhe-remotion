@@ -1,5 +1,5 @@
 import {continueRender, delayRender} from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 
 const loadedFonts: Record<string, Promise<void> | undefined> = {};
 

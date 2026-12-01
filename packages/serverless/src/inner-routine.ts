@@ -1,16 +1,16 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	CloudProvider,
 	OrError,
 	ProviderSpecifics,
 	ServerlessPayload,
 	StreamingPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	COMMAND_NOT_FOUND,
 	makeStreamPayload,
 	ServerlessRoutines,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {compositionsHandler} from './handlers/compositions';
 import {launchHandler} from './handlers/launch';
 import {progressHandler} from './handlers/progress';

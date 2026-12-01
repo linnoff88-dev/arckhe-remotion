@@ -1,6 +1,6 @@
-import {makeTransform, matrix3d} from '@remotion/animation-utils';
-import {visualControl} from '@remotion/studio';
-import {zMatrix} from '@remotion/zod-types';
+import {makeTransform, matrix3d} from '@arckhe-remotion/animation-utils';
+import {visualControl} from '@arckhe-remotion/studio';
+import {zMatrix} from '@arckhe-remotion/zod-types';
 import {AbsoluteFill} from 'remotion';
 
 export const VisualControls = () => {

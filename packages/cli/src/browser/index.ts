@@ -1,4 +1,4 @@
-import type {LogLevel} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {chalk} from '../chalk';
 import {Log} from '../log';
 import {ENSURE_COMMAND, ensureCommand} from './ensure';

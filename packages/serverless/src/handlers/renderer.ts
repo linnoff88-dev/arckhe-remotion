@@ -3,9 +3,9 @@ import type {
 	BrowserLog,
 	Codec,
 	OnArtifact,
-} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
-import {NoReactAPIs} from '@remotion/renderer/pure';
+} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import {NoReactAPIs} from '@arckhe-remotion/renderer/pure';
 
 import type {
 	CloudProvider,
@@ -13,7 +13,7 @@ import type {
 	OnStream,
 	ProviderSpecifics,
 	ServerlessPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	decompressInputProps,
 	RENDERER_PATH_TOKEN,
@@ -21,7 +21,7 @@ import {
 	ServerlessRoutines,
 	truthy,
 	VERSION,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import fs from 'node:fs';
 import path from 'node:path';
 import type {LaunchedBrowser} from '../get-browser-instance';

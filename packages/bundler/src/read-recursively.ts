@@ -3,7 +3,7 @@ import path from 'node:path';
 import type {StaticFile} from 'remotion';
 
 // There can be symbolic links that point to files that don't exist.
-// https://github.com/remotion-dev/remotion/issues/2587
+// https://github.com/remotion-dev/arckhe-remotion/issues/2587
 const statOrNull = (p: string) => {
 	try {
 		return statSync(p);

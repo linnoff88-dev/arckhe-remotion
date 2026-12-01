@@ -1,5 +1,5 @@
-import type {PlayerRef} from '@remotion/player';
-import {Player} from '@remotion/player';
+import type {PlayerRef} from '@arckhe-remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React, {
 	useCallback,
 	useEffect,

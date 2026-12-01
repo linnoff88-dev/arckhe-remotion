@@ -1,4 +1,4 @@
-import {Player} from '@remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import React, {useCallback, useMemo, useState} from 'react';
 import type {MainProps} from './Main';
 import {Main} from './Main';

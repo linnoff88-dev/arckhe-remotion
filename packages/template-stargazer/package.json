@@ -8,16 +8,16 @@
   },
   "license": "UNLICENSED",
   "dependencies": {
-    "@remotion/bundler": "workspace:*",
-    "@remotion/cli": "workspace:*",
-    "@remotion/renderer": "workspace:*",
+    "@arckhe-remotion/bundler": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
+    "@arckhe-remotion/renderer": "workspace:*",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "workspace:*",
     "zod": "3.22.3"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
     "@types/react": "19.2.7",
     "eslint": "9.19.0",
     "prettier": "3.6.0",

@@ -4,7 +4,7 @@ import {
 	openBrowser,
 	renderFrames,
 	stitchFramesToVideo,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import fs from 'fs';
 import os from 'os';

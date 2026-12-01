@@ -1,4 +1,4 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import path from 'node:path';
 import {getCloudStorageClient} from './helpers/get-cloud-storage-client';
 

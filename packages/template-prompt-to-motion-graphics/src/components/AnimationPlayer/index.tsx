@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useEffect } from "react";
-import { Player, type ErrorFallback, type PlayerRef } from "@remotion/player";
+import { Player, type ErrorFallback, type PlayerRef } from "@arckhe-remotion/player";
 import { ErrorDisplay, type ErrorType } from "../ErrorDisplay";
 import { RenderControls } from "./RenderControls";
 import { SettingsModal } from "./SettingsModal";

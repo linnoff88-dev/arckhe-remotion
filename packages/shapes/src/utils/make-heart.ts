@@ -1,5 +1,5 @@
-import type {Instruction} from '@remotion/paths';
-import {serializeInstructions} from '@remotion/paths';
+import type {Instruction} from '@arckhe-remotion/paths';
+import {serializeInstructions} from '@arckhe-remotion/paths';
 import type {ShapeInfo} from './shape-info';
 
 export type MakeHeartProps = {

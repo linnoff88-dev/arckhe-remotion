@@ -5,7 +5,7 @@ import {
 	SelectItem,
 	SelectTrigger,
 	SelectValue,
-} from '@remotion/design';
+} from '@arckhe-remotion/design';
 
 const formatSampleRate = (rate: number): string => {
 	return `${(rate / 1000).toFixed(3)} Hz`;

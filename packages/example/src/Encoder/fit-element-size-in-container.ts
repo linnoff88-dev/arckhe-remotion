@@ -1,4 +1,4 @@
-import type {Dimensions} from '@remotion/layout-utils';
+import type {Dimensions} from '@arckhe-remotion/layout-utils';
 
 type Rect = {
 	width: number;

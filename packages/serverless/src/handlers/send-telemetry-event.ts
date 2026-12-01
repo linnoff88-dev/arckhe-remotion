@@ -1,6 +1,6 @@
-import {LicensingInternals} from '@remotion/licensing';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import {LicensingInternals} from '@arckhe-remotion/licensing';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 
 export const sendTelemetryEvent = async ({
 	licenseKey,

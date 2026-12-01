@@ -1,10 +1,10 @@
-import {StudioServerInternals} from '@remotion/studio-server';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import {expect, test} from 'bun:test';
 
 const contents = `
-import {makeTransform, matrix3d} from '@remotion/animation-utils';
-import {visualControl} from '@remotion/studio';
-import {zMatrix, zTextarea} from '@remotion/zod-types';
+import {makeTransform, matrix3d} from '@arckhe-remotion/animation-utils';
+import {visualControl} from '@arckhe-remotion/studio';
+import {zMatrix, zTextarea} from '@arckhe-remotion/zod-types';
 import {AbsoluteFill, staticFile} from 'remotion';
 
 export const VisualControls = () => {

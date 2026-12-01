@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path, {extname} from 'node:path';
-import type {AudioOrVideoAsset} from 'remotion/no-react';
-import {random} from 'remotion/no-react';
+import type {AudioOrVideoAsset} from 'arckhe-remotion/no-react';
+import {random} from 'arckhe-remotion/no-react';
 import {isAssetCompressed} from '../compress-assets';
 import {ensureOutputDirectory} from '../ensure-output-directory';
 import type {LogLevel} from '../log-level';

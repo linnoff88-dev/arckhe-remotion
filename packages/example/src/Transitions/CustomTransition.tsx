@@ -1,11 +1,11 @@
-import {getBoundingBox, translatePath} from '@remotion/paths';
-import {makeStar} from '@remotion/shapes';
+import {getBoundingBox, translatePath} from '@arckhe-remotion/paths';
+import {makeStar} from '@arckhe-remotion/shapes';
 import {
 	TransitionPresentation,
 	TransitionPresentationComponentProps,
 	TransitionSeries,
 	TransitionTiming,
-} from '@remotion/transitions';
+} from '@arckhe-remotion/transitions';
 import React, {useMemo, useState} from 'react';
 import {
 	AbsoluteFill,

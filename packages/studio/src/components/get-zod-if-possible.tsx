@@ -10,7 +10,7 @@ import React, {
 export type ZodType = Awaited<typeof import('zod')>['z'];
 export type ZodTypesType = Awaited<
 	// eslint-disable-next-line @typescript-eslint/consistent-type-imports
-	typeof import('@remotion/zod-types')
+	typeof import('@arckhe-remotion/zod-types')
 >;
 
 export const getZodIfPossible = async (): Promise<ZodType | null> => {
@@ -24,7 +24,7 @@ export const getZodIfPossible = async (): Promise<ZodType | null> => {
 
 export const getZTypesIfPossible = async (): Promise<ZodTypesType | null> => {
 	try {
-		const mod = await import('@remotion/zod-types');
+		const mod = await import('@arckhe-remotion/zod-types');
 		return mod;
 	} catch {
 		return null;

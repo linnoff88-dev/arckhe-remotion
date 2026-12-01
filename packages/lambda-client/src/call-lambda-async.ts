@@ -3,7 +3,7 @@ import type {
 	CallFunctionOptions,
 	CloudProvider,
 	ServerlessRoutines,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {getLambdaClient} from './aws-clients';
 import type {AwsRegion} from './regions';
 

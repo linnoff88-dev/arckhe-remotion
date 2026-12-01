@@ -1,7 +1,7 @@
 import { Composition } from "remotion";
 import { compSchema } from "./types";
 import { HelloWorld } from "./HelloWorld";
-import { getAudioDurationInSeconds } from "@remotion/media-utils";
+import { getAudioDurationInSeconds } from "@arckhe-remotion/media-utils";
 import { audioAlreadyExists, createS3Url, synthesizeSpeech } from "./tts";
 import { waitForNoInput } from "./debounce";
 

@@ -10,7 +10,7 @@ const mainModule = await build({
 	external: [
 		'react',
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 		'react/jsx-runtime',
 		'@shopify/react-native-skia',
 	],
@@ -25,7 +25,7 @@ const skiaModule = await build({
 	entrypoints: ['src/enable.ts'],
 	naming: '[name].mjs',
 	target: 'node',
-	external: ['@remotion/bundler', 'canvaskit-wasm/bin/full/canvaskit.wasm'],
+	external: ['@arckhe-remotion/bundler', 'canvaskit-wasm/bin/full/canvaskit.wasm'],
 });
 
 const [enableFile] = skiaModule.outputs;

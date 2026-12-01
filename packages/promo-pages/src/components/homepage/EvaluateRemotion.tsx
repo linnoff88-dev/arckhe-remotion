@@ -33,7 +33,7 @@ const EvaluateRemotionSection: React.FC = () => {
 				<div className="flex-1" />
 				<a
 					target="_blank"
-					href="https://cal.com/remotion/evaluate"
+					href="https://cal.com/arckhe-remotion/evaluate"
 					style={{textDecoration: 'none'}}
 				>
 					<BlueButton size="sm" loading={false}>

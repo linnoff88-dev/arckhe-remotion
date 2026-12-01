@@ -1,4 +1,4 @@
-import {getStaticFiles} from '@remotion/studio';
+import {getStaticFiles} from '@arckhe-remotion/studio';
 import {Html5Audio, interpolate, Sequence} from 'remotion';
 
 const AudioTesting: React.FC = () => {

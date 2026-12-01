@@ -9,7 +9,7 @@
   </a>
 </p>
 
-This is a [React Router 7 starter kit](https://reactrouter.com/home) with [Remotion](https://remotion.dev), [`@remotion/player`](https://remotion.dev/player) and [`@remotion/lambda`](https://remotion.dev/lambda) built in.  
+This is a [React Router 7 starter kit](https://reactrouter.com/home) with [Remotion](https://remotion.dev), [`@arckhe-remotion/player`](https://remotion.dev/player) and [`@arckhe-remotion/lambda`](https://remotion.dev/lambda) built in.  
 It lets you render a video from a React Router app with AWS Lambda.
 
 ## Getting started

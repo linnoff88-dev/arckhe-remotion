@@ -1,4 +1,4 @@
-import {saveDefaultProps, updateDefaultProps} from '@remotion/studio';
+import {saveDefaultProps, updateDefaultProps} from '@arckhe-remotion/studio';
 import React, {useCallback} from 'react';
 import {AbsoluteFill, useVideoConfig} from 'remotion';
 import {z} from 'zod';

@@ -1,5 +1,5 @@
-import {LambdaClientInternals} from '@remotion/lambda-client';
-import {rendersPrefix} from '@remotion/serverless';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
+import {rendersPrefix} from '@arckhe-remotion/serverless';
 import {expect, test} from 'bun:test';
 import {createWriteStream, unlinkSync} from 'fs';
 import path from 'path';

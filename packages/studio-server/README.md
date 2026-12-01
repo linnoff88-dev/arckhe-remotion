@@ -1,4 +1,4 @@
-# @remotion/studio-server
+# @arckhe-remotion/studio-server
  
 Run a Remotion Studio with a server backend
  

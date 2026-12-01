@@ -6,9 +6,9 @@ import type {
 	PixelFormat,
 	StillImageFormat,
 	VideoImageFormat,
-} from '@remotion/renderer';
-import type {TypeOfOption} from '@remotion/renderer/client';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+} from '@arckhe-remotion/renderer';
+import type {TypeOfOption} from '@arckhe-remotion/renderer/client';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type {_InternalTypes} from 'remotion';
 import {Config, ConfigInternals} from './config';
 import {Log} from './log';

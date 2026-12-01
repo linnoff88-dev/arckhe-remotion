@@ -1,5 +1,5 @@
-import {Gif} from '@remotion/gif';
-import {Player} from '@remotion/player';
+import {Gif} from '@arckhe-remotion/gif';
+import {Player} from '@arckhe-remotion/player';
 import './Counter.css';
 
 const Comp: React.FC = () => {

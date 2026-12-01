@@ -1,7 +1,7 @@
-import {stringifyDefaultProps} from '@remotion/studio-shared';
+import {stringifyDefaultProps} from '@arckhe-remotion/studio-shared';
 import {expect, test} from 'bun:test';
 // eslint-disable-next-line @typescript-eslint/no-restricted-imports
-import * as zodTypes from '@remotion/zod-types';
+import * as zodTypes from '@arckhe-remotion/zod-types';
 // eslint-disable-next-line @typescript-eslint/no-restricted-imports
 import {z} from 'zod';
 import {createZodValues} from '../components/RenderModal/SchemaEditor/create-zod-values';

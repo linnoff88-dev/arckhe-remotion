@@ -1,5 +1,5 @@
-import {CliInternals} from '@remotion/cli';
-import type {LogLevel} from '@remotion/renderer';
+import {CliInternals} from '@arckhe-remotion/cli';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import {BINARY_NAME} from '../shared/constants';
 import {PERMISSIONS_COMMAND} from './commands/permissions';
 import {REGIONS_COMMAND} from './commands/regions';

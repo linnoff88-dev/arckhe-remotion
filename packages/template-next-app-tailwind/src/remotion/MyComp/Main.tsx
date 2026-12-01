@@ -8,7 +8,7 @@ import {
 } from "remotion";
 import { CompositionProps } from "../../../types/constants";
 import { NextLogo } from "./NextLogo";
-import { loadFont, fontFamily } from "@remotion/google-fonts/Inter";
+import { loadFont, fontFamily } from "@arckhe-remotion/google-fonts/Inter";
 import { Rings } from "./Rings";
 import { TextFade } from "./TextFade";
 

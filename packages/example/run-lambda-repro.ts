@@ -1,5 +1,5 @@
-import type {_InternalOverallRenderProgress} from '@remotion/lambda';
-import {AwsProvider} from '@remotion/lambda-client';
+import type {_InternalOverallRenderProgress} from '@arckhe-remotion/lambda';
+import {AwsProvider} from '@arckhe-remotion/lambda-client';
 import {$} from 'bun';
 
 const progress = (await Bun.file(

@@ -1,8 +1,8 @@
 // eslint-disable-next-line @typescript-eslint/triple-slash-reference
 
-import { Caption } from "@remotion/captions";
+import { Caption } from "@arckhe-remotion/captions";
 import { expect, test } from "bun:test";
-import { fixBackticks } from "../remotion/captions/processing/fix-backticks";
+import { fixBackticks } from "../arckhe-remotion/captions/processing/fix-backticks";
 
 const example: Caption[] = [
   {

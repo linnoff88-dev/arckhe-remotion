@@ -1,6 +1,6 @@
 import {useThree} from '@react-three/fiber';
-import {Video} from '@remotion/media';
-import {ThreeCanvas} from '@remotion/three';
+import {Video} from '@arckhe-remotion/media';
+import {ThreeCanvas} from '@arckhe-remotion/three';
 import React, {useCallback, useState} from 'react';
 import {useVideoConfig} from 'remotion';
 import {CanvasTexture} from 'three';

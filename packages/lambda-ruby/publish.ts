@@ -2,7 +2,7 @@ import {execSync} from 'node:child_process';
 import {cpSync, existsSync, mkdirSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 
 const tmpDir = tmpdir();
 

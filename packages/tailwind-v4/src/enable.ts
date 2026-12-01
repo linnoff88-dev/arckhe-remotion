@@ -1,4 +1,4 @@
-import type {WebpackConfiguration, WebpackOverrideFn} from '@remotion/bundler';
+import type {WebpackConfiguration, WebpackOverrideFn} from '@arckhe-remotion/bundler';
 
 /**
  * @description A function that modifies the default Webpack configuration to make the necessary changes to support Tailwind.

@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/skia"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/skia"
 	},
-	"name": "@remotion/skia",
+	"name": "@arckhe-remotion/skia",
 	"version": "4.0.417",
 	"description": "Include React Native Skia components in a Remotion video",
 	"main": "dist/cjs/index.js",
@@ -18,7 +18,7 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"dependencies": {
 		"remotion": "workspace:*"
@@ -29,14 +29,14 @@
 		"react-dom": ">=16.8.0"
 	},
 	"devDependencies": {
-		"@remotion/bundler": "workspace:*",
+		"@arckhe-remotion/bundler": "workspace:*",
 		"@shopify/react-native-skia": "2.0.0",
 		"canvaskit-wasm": "0.40.0",
 		"@types/react-native": "^0.69.2",
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"remotion": "workspace:*",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

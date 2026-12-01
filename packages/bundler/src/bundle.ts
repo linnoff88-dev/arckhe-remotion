@@ -1,5 +1,5 @@
-import type {GitSource, RenderDefaults} from '@remotion/studio-shared';
-import {getProjectName, SOURCE_MAP_ENDPOINT} from '@remotion/studio-shared';
+import type {GitSource, RenderDefaults} from '@arckhe-remotion/studio-shared';
+import {getProjectName, SOURCE_MAP_ENDPOINT} from '@arckhe-remotion/studio-shared';
 import fs, {promises} from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -77,7 +77,7 @@ export const getConfig = ({
 }) => {
 	return webpackConfig({
 		entry: path.join(
-			require.resolve('@remotion/studio/renderEntry'),
+			require.resolve('@arckhe-remotion/studio/renderEntry'),
 			'..',
 			'esm',
 			'renderEntry.mjs',

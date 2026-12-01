@@ -1,4 +1,4 @@
-# @remotion/streaming
+# @arckhe-remotion/streaming
  
 Utilities for streaming data between programs
  

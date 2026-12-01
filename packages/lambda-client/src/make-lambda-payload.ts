@@ -19,7 +19,7 @@ import type {
 	VideoImageFormat,
 	WebhookOption,
 	X264Preset,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	compressInputProps,
 	ENABLE_V5_BREAKING_CHANGES,
@@ -28,12 +28,12 @@ import {
 	ServerlessRoutines,
 	validateDownloadBehavior,
 	VERSION,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import type {AwsProvider} from './aws-provider';
 import {awsImplementation} from './aws-provider';
 
 import type {StorageClass} from '@aws-sdk/client-s3';
-import {validateWebhook} from '@remotion/serverless-client';
+import {validateWebhook} from '@arckhe-remotion/serverless-client';
 import type {GetRenderProgressInput} from './get-render-progress';
 import type {AwsRegion} from './regions';
 import type {RenderStillOnLambdaNonNullInput} from './render-still-on-lambda';

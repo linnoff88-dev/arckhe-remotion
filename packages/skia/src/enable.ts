@@ -1,5 +1,5 @@
-import type {WebpackOverrideFn} from '@remotion/bundler';
-import {webpack} from '@remotion/bundler';
+import type {WebpackOverrideFn} from '@arckhe-remotion/bundler';
+import {webpack} from '@arckhe-remotion/bundler';
 import fs from 'fs';
 
 /**

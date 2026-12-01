@@ -5,7 +5,7 @@ import {
 	rotateX,
 	translateY,
 	translateZ,
-} from '@remotion/svg-3d-engine';
+} from '@arckhe-remotion/svg-3d-engine';
 import React from 'react';
 import {useTransformations} from './transformation-context';
 import {isTopsideVisible} from './viewing-frontside';

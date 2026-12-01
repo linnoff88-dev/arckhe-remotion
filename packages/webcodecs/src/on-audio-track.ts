@@ -1,7 +1,7 @@
 import {
 	type MediaParserLogLevel,
 	type MediaParserOnAudioTrack,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {canCopyAudioTrack} from './can-copy-audio-track';
 import type {ConvertMediaOnAudioData} from './convert-media';
 import {copyAudioTrack} from './copy-audio-track';

@@ -1,5 +1,5 @@
-import type {MediaParserLogLevel} from '@remotion/media-parser';
-import {MediaParserInternals} from '@remotion/media-parser';
+import type {MediaParserLogLevel} from '@arckhe-remotion/media-parser';
+import {MediaParserInternals} from '@arckhe-remotion/media-parser';
 
 const {Log} = MediaParserInternals;
 

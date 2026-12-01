@@ -1,6 +1,6 @@
 import {ContactShadows, MeshDistortMaterial} from '@react-three/drei';
-import {Video} from '@remotion/media';
-import {ThreeCanvas} from '@remotion/three';
+import {Video} from '@arckhe-remotion/media';
+import {ThreeCanvas} from '@arckhe-remotion/three';
 import React, {useCallback, useEffect} from 'react';
 import {
 	AbsoluteFill,

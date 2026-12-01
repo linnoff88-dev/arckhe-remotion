@@ -1,7 +1,7 @@
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import ReactDOM from 'react-dom';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {Configuration} from 'webpack';
 import webpack, {ProgressPlugin} from 'webpack';
 import {CaseSensitivePathsPlugin} from './case-sensitive-paths';
@@ -165,8 +165,8 @@ export const webpackConfig = async ({
 				'react/jsx-runtime': require.resolve('react/jsx-runtime'),
 				'react/jsx-dev-runtime': require.resolve('react/jsx-dev-runtime'),
 				react: require.resolve('react'),
-				// Needed to not fail on this: https://github.com/remotion-dev/remotion/issues/5045
-				'remotion/no-react': path.resolve(
+				// Needed to not fail on this: https://github.com/remotion-dev/arckhe-remotion/issues/5045
+				'arckhe-remotion/no-react': path.resolve(
 					require.resolve('remotion'),
 					'..',
 					'..',
@@ -181,14 +181,14 @@ export const webpackConfig = async ({
 					'index.mjs',
 				),
 
-				'@remotion/media-parser/worker': path.resolve(
-					require.resolve('@remotion/media-parser'),
+				'@arckhe-remotion/media-parser/worker': path.resolve(
+					require.resolve('@arckhe-remotion/media-parser'),
 					'..',
 					'esm',
 					'worker.mjs',
 				),
 				// test visual controls before removing this
-				'@remotion/studio': require.resolve('@remotion/studio'),
+				'@arckhe-remotion/studio': require.resolve('@arckhe-remotion/studio'),
 				'react-dom/client': shouldUseReactDomClient
 					? require.resolve('react-dom/client')
 					: require.resolve('react-dom'),

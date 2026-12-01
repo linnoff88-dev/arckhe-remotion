@@ -13,9 +13,9 @@
   "license": "UNLICENSED",
   "dependencies": {
     "@aws-sdk/client-s3": "3.936.0",
-    "@remotion/cli": "workspace:*",
-    "@remotion/media-utils": "workspace:*",
-    "@remotion/zod-types": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
+    "@arckhe-remotion/media-utils": "workspace:*",
+    "@arckhe-remotion/zod-types": "workspace:*",
     "md5": "2.3.0",
     "microsoft-cognitiveservices-speech-sdk": "1.17.0",
     "react": "19.2.3",
@@ -24,8 +24,8 @@
   },
   "devDependencies": {
     "@types/node": "20.12.14",
-    "@remotion/eslint-config-flat": "workspace:*",
-    "@remotion/eslint-plugin": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-plugin": "workspace:*",
     "@types/md5": "2.3.0",
     "@types/react": "19.2.7",
     "eslint": "9.19.0",

@@ -1,4 +1,4 @@
-import type {PackageManager} from '@remotion/studio-shared';
+import type {PackageManager} from '@arckhe-remotion/studio-shared';
 import fs from 'node:fs';
 import path from 'node:path';
 

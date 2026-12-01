@@ -1,4 +1,4 @@
-import {getPointAtLength, getTangentAtLength} from '@remotion/paths';
+import {getPointAtLength, getTangentAtLength} from '@arckhe-remotion/paths';
 import React from 'react';
 import {useVideoConfig} from 'remotion';
 import {COLOR_1, COLOR_2} from './config';

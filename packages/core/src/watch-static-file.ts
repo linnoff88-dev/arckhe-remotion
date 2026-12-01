@@ -20,7 +20,7 @@ export const watchStaticFile = (
 ): {cancel: () => void} => {
 	if (ENABLE_V5_BREAKING_CHANGES) {
 		throw new Error(
-			'watchStaticFile() has moved into the `@remotion/studio` package. Update your imports.',
+			'watchStaticFile() has moved into the `@arckhe-remotion/studio` package. Update your imports.',
 		);
 	}
 

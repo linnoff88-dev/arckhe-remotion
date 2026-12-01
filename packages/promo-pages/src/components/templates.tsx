@@ -1,4 +1,4 @@
-import {Button} from '@remotion/design';
+import {Button} from '@arckhe-remotion/design';
 import {CreateVideoInternals} from 'create-video';
 import React from 'react';
 import {IconForTemplate} from './homepage/IconForTemplate';

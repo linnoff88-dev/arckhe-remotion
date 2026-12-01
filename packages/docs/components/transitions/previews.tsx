@@ -1,26 +1,26 @@
 import type {CubeDirection} from '@remotion-dev/cube-presentation';
 import {cube} from '@remotion-dev/cube-presentation';
-import type {PlayerRef} from '@remotion/player';
-import {Player} from '@remotion/player';
+import type {PlayerRef} from '@arckhe-remotion/player';
+import {Player} from '@arckhe-remotion/player';
 import type {
 	TransitionPresentation,
 	TransitionTiming,
-} from '@remotion/transitions';
+} from '@arckhe-remotion/transitions';
 import {
 	TransitionSeries,
 	linearTiming,
 	springTiming,
-} from '@remotion/transitions';
-import {clockWipe} from '@remotion/transitions/clock-wipe';
-import {fade} from '@remotion/transitions/fade';
-import type {FlipDirection} from '@remotion/transitions/flip';
-import {flip} from '@remotion/transitions/flip';
-import {iris} from '@remotion/transitions/iris';
-import {none} from '@remotion/transitions/none';
-import type {SlideDirection} from '@remotion/transitions/slide';
-import {slide} from '@remotion/transitions/slide';
-import type {WipeDirection} from '@remotion/transitions/wipe';
-import {wipe} from '@remotion/transitions/wipe';
+} from '@arckhe-remotion/transitions';
+import {clockWipe} from '@arckhe-remotion/transitions/clock-wipe';
+import {fade} from '@arckhe-remotion/transitions/fade';
+import type {FlipDirection} from '@arckhe-remotion/transitions/flip';
+import {flip} from '@arckhe-remotion/transitions/flip';
+import {iris} from '@arckhe-remotion/transitions/iris';
+import {none} from '@arckhe-remotion/transitions/none';
+import type {SlideDirection} from '@arckhe-remotion/transitions/slide';
+import {slide} from '@arckhe-remotion/transitions/slide';
+import type {WipeDirection} from '@arckhe-remotion/transitions/wipe';
+import {wipe} from '@arckhe-remotion/transitions/wipe';
 import React, {useEffect, useRef} from 'react';
 import type {SpringConfig} from 'remotion';
 import {AbsoluteFill, measureSpring, spring, useVideoConfig} from 'remotion';

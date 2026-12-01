@@ -1,4 +1,4 @@
-import {PlayerInternals} from '@remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import React, {useCallback, useEffect, useMemo} from 'react';
 import type {CurrentScaleContextType} from 'remotion';
 import {Internals} from 'remotion';

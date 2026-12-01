@@ -1,11 +1,11 @@
 import {
   renderMediaOnLambda,
   speculateFunctionName,
-} from "@remotion/lambda/client";
+} from "@arckhe-remotion/lambda/client";
 import type { RenderResponse } from "./types";
 import { z } from "zod";
-import { CompositionProps } from "~/remotion/schemata";
-import { DISK, RAM, REGION, TIMEOUT } from "~/remotion/constants.mjs";
+import { CompositionProps } from "~/arckhe-remotion/schemata";
+import { DISK, RAM, REGION, TIMEOUT } from "~/arckhe-remotion/constants.mjs";
 
 export const renderVideo = async ({
   serveUrl,

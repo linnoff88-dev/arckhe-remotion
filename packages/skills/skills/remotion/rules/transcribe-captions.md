@@ -7,15 +7,15 @@ metadata:
 
 # Transcribing audio
 
-To transcribe audio to generate captions in Remotion, you can use the [`transcribe()`](https://www.remotion.dev/docs/install-whisper-cpp/transcribe) function from the [`@remotion/install-whisper-cpp`](https://www.remotion.dev/docs/install-whisper-cpp) package.
+To transcribe audio to generate captions in Remotion, you can use the [`transcribe()`](https://www.remotion.dev/docs/install-whisper-cpp/transcribe) function from the [`@arckhe-remotion/install-whisper-cpp`](https://www.remotion.dev/docs/install-whisper-cpp) package.
 
 ## Prerequisites
 
-First, the @remotion/install-whisper-cpp package needs to be installed.
+First, the @arckhe-remotion/install-whisper-cpp package needs to be installed.
 If it is not installed, use the following command:
 
 ```bash
-npx remotion add @remotion/install-whisper-cpp
+npx remotion add @arckhe-remotion/install-whisper-cpp
 ```
 
 ## Transcribing
@@ -29,7 +29,7 @@ import {
   installWhisperCpp,
   transcribe,
   toCaptions,
-} from "@remotion/install-whisper-cpp";
+} from "@arckhe-remotion/install-whisper-cpp";
 import fs from "fs";
 
 const to = path.join(process.cwd(), "whisper.cpp");

@@ -1,4 +1,4 @@
-import type {Instruction} from '@remotion/paths';
+import type {Instruction} from '@arckhe-remotion/paths';
 
 export type ShapeInfo = {
 	path: string;

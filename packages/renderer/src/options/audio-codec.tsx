@@ -166,7 +166,7 @@ export const resolveAudioCodec = ({
 		}
 	}
 
-	// Explanation: https://github.com/remotion-dev/remotion/issues/1647
+	// Explanation: https://github.com/remotion-dev/arckhe-remotion/issues/1647
 	if (preferLossless) {
 		const selected = getDefaultAudioCodec({codec, preferLossless});
 		if (

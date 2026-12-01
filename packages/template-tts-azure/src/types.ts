@@ -1,4 +1,4 @@
-import { zColor } from "@remotion/zod-types";
+import { zColor } from "@arckhe-remotion/zod-types";
 import { z } from "zod";
 
 export const env = z

@@ -1,4 +1,4 @@
-import {makePie} from '@remotion/shapes';
+import {makePie} from '@arckhe-remotion/shapes';
 import React, {useCallback} from 'react';
 import {MultiSelectItem} from './MultiSelect';
 

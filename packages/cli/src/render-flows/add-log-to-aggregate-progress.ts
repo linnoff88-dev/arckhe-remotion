@@ -1,5 +1,5 @@
-import {RenderInternals} from '@remotion/renderer';
-import type {AggregateRenderProgress} from '@remotion/studio-shared';
+import {RenderInternals} from '@arckhe-remotion/renderer';
+import type {AggregateRenderProgress} from '@arckhe-remotion/studio-shared';
 import type {LogLevel} from 'remotion';
 
 export const addLogToAggregateProgress = ({

@@ -1,7 +1,7 @@
 import type {
 	ApplyVisualControlRequest,
 	ApplyVisualControlResponse,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import {readFileSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {parseAst, serializeAst} from '../../codemods/parse-ast';

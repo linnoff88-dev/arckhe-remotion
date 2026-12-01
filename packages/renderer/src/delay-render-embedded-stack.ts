@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {UnsymbolicatedStackFrame} from './parse-browser-error-stack';
 import {parseStack} from './parse-browser-error-stack';
 

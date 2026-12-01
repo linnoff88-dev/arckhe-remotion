@@ -1,4 +1,4 @@
-import type {WebpackOverrideFn} from '@remotion/bundler';
+import type {WebpackOverrideFn} from '@arckhe-remotion/bundler';
 
 export const enableScss: WebpackOverrideFn = (currentConfiguration) => {
 	return {

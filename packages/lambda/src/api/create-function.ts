@@ -10,17 +10,17 @@ import {
 	PutRuntimeManagementConfigCommand,
 	TagResourceCommand,
 } from '@aws-sdk/client-lambda';
-import type {RequestHandler} from '@remotion/lambda-client';
+import type {RequestHandler} from '@arckhe-remotion/lambda-client';
 import {
 	LambdaClientInternals,
 	type AwsRegion,
 	type RuntimePreference,
-} from '@remotion/lambda-client';
-import {LOG_GROUP_PREFIX} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+} from '@arckhe-remotion/lambda-client';
+import {LOG_GROUP_PREFIX} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {readFileSync} from 'node:fs';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import {getLayers} from '../shared/get-layers';
 import {lambdaInsightsExtensions} from '../shared/lambda-insights-extensions';
 import {ROLE_NAME} from './iam-validation/suggested-policy';

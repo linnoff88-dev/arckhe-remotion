@@ -1,4 +1,4 @@
-# @remotion/compositor-win32-x64-msvc
+# @arckhe-remotion/compositor-win32-x64-msvc
  
 ## Usage
  

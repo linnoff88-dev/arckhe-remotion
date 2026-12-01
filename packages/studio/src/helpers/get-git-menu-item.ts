@@ -1,4 +1,4 @@
-import type {GitSource} from '@remotion/studio-shared';
+import type {GitSource} from '@arckhe-remotion/studio-shared';
 import type {ComboboxValue} from '../components/NewComposition/ComboBox';
 import type {OriginalPosition} from '../error-overlay/react-overlay/utils/get-source-map';
 

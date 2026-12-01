@@ -1,4 +1,4 @@
-import {LambdaClientInternals} from '@remotion/lambda-client';
+import {LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import {$} from 'bun';
 import {beforeAll, describe, expect, test} from 'bun:test';
 import {execSync} from 'child_process';
@@ -57,7 +57,7 @@ class Semantic
 			'utf-8',
 		);
 		const composerJsonJson = JSON.parse(composerJson);
-		composerJsonJson.require['remotion/lambda'] = version;
+		composerJsonJson.require['arckhe-remotion/lambda'] = version;
 		writeFileSync(
 			path.join(process.cwd(), '..', 'lambda-php-example', 'composer.json'),
 			JSON.stringify(composerJsonJson, null, 2) + '\n',

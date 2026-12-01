@@ -3,7 +3,7 @@ import { Audiogram } from "./Audiogram/Main";
 import { audiogramSchema } from "./Audiogram/schema";
 import { getSubtitles } from "./helpers/fetch-captions";
 import { FPS } from "./helpers/ms-to-frame";
-import { parseMedia } from "@remotion/media-parser";
+import { parseMedia } from "@arckhe-remotion/media-parser";
 
 export const RemotionRoot: React.FC = () => {
   return (

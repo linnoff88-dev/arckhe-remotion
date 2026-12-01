@@ -1,4 +1,4 @@
-import type {AnyRemotionOption} from '@remotion/renderer';
+import type {AnyRemotionOption} from '@arckhe-remotion/renderer';
 import React from 'react';
 import {INPUT_BACKGROUND} from '../../helpers/colors';
 import {MenuDivider} from '../Menu/MenuDivider';

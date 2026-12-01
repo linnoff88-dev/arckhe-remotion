@@ -1,4 +1,4 @@
-import {Lottie} from '@remotion/lottie';
+import {Lottie} from '@arckhe-remotion/lottie';
 import {useEffect, useState} from 'react';
 import {
 	AbsoluteFill,

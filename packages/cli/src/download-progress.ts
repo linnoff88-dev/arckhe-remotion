@@ -1,6 +1,6 @@
-import type {DownloadProgress} from '@remotion/studio-server';
-import {StudioServerInternals} from '@remotion/studio-server';
-import {formatBytes} from '@remotion/studio-shared';
+import type {DownloadProgress} from '@arckhe-remotion/studio-server';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
+import {formatBytes} from '@arckhe-remotion/studio-shared';
 import {chalk} from './chalk';
 import {makeHyperlink} from './hyperlinks/make-link';
 import {makeProgressBar} from './make-progress-bar';

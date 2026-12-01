@@ -11,7 +11,7 @@
   "repository": {},
   "license": "UNLICENSED",
   "devDependencies": {
-    "@remotion/eslint-config-flat": "workspace:*",
+    "@arckhe-remotion/eslint-config-flat": "workspace:*",
     "@types/react": "19.2.7",
     "@types/web": "0.0.166",
     "eslint": "9.19.0",
@@ -19,8 +19,8 @@
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@remotion/cli": "workspace:*",
-    "@remotion/google-fonts": "workspace:*",
+    "@arckhe-remotion/cli": "workspace:*",
+    "@arckhe-remotion/google-fonts": "workspace:*",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "workspace:*"

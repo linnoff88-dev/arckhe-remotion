@@ -2,8 +2,8 @@
 // - using verbose logging (intersection of Chrome + Remotion + compositor logs)
 // - using a non-interactive terminal such as CI
 
-import type {LogLevel} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 
 export const shouldUseNonOverlayingLogger = ({
 	logLevel,

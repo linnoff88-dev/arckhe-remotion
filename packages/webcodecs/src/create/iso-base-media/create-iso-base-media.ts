@@ -1,11 +1,11 @@
 import type {
 	MediaParserAudioSample,
 	MediaParserVideoSample,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import {
 	MediaParserInternals,
 	type MediaParserInternalTypes,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import type {MakeTrackAudio, MakeTrackVideo} from '../make-track-info';
 import {combineUint8Arrays} from '../matroska/matroska-utils';
 import type {MediaFn, MediaFnGeneratorInput} from '../media-fn';

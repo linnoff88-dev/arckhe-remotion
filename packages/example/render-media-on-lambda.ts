@@ -1,10 +1,10 @@
 /* eslint-disable no-undef */
-import {deployFunction} from '@remotion/lambda';
+import {deployFunction} from '@arckhe-remotion/lambda';
 import {
 	getRenderProgress,
 	renderMediaOnLambda,
 	speculateFunctionName,
-} from '@remotion/lambda-client';
+} from '@arckhe-remotion/lambda-client';
 import dotenv from 'dotenv';
 dotenv.config();
 

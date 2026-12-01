@@ -1,5 +1,5 @@
 import type {_InternalTypes} from 'remotion';
-import type {VideoConfig} from 'remotion/no-react';
+import type {VideoConfig} from 'arckhe-remotion/no-react';
 import type {BrowserLog} from './browser-log';
 import type {OnLog, Page} from './browser/BrowserPage';
 import type {SourceMapGetter} from './browser/source-map-getter';

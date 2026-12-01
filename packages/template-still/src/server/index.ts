@@ -1,9 +1,9 @@
-import { bundle } from "@remotion/bundler";
+import { bundle } from "@arckhe-remotion/bundler";
 import {
   ensureBrowser,
   renderStill,
   selectComposition,
-} from "@remotion/renderer";
+} from "@arckhe-remotion/renderer";
 import dotenv from "dotenv";
 import express from "express";
 import rateLimit from "express-rate-limit";

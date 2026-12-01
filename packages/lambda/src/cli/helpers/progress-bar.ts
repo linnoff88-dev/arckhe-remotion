@@ -1,5 +1,5 @@
-import {CliInternals} from '@remotion/cli';
-import {NoReactInternals} from 'remotion/no-react';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 
 export type BundleProgress = {
 	progress: number;

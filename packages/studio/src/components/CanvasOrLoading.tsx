@@ -1,4 +1,4 @@
-import type {Size} from '@remotion/player';
+import type {Size} from '@arckhe-remotion/player';
 import React, {useContext, useEffect} from 'react';
 import {Internals} from 'remotion';
 import {ErrorLoader} from '../error-overlay/remotion-overlay/ErrorLoader';

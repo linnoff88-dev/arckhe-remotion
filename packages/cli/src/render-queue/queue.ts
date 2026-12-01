@@ -1,11 +1,11 @@
-import type {LogLevel} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import type {
 	AggregateRenderProgress,
 	JobProgressCallback,
 	RenderJob,
 	RenderJobWithCleanup,
-} from '@remotion/studio-server';
-import {StudioServerInternals} from '@remotion/studio-server';
+} from '@arckhe-remotion/studio-server';
+import {StudioServerInternals} from '@arckhe-remotion/studio-server';
 import path from 'node:path';
 import {chalk} from '../chalk';
 import {Log} from '../log';

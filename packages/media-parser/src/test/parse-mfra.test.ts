@@ -1,4 +1,4 @@
-import {getRemoteExampleVideo} from '@remotion/example-videos';
+import {getRemoteExampleVideo} from '@arckhe-remotion/example-videos';
 import {expect, test} from 'bun:test';
 import {getTfraBoxes} from '../containers/iso-base-media/traversal';
 import {mediaParserController} from '../controller/media-parser-controller';

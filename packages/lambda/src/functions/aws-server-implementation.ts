@@ -1,10 +1,10 @@
-import {LambdaClientInternals, type AwsProvider} from '@remotion/lambda-client';
-import type {InsideFunctionSpecifics} from '@remotion/serverless';
+import {LambdaClientInternals, type AwsProvider} from '@arckhe-remotion/lambda-client';
+import type {InsideFunctionSpecifics} from '@arckhe-remotion/serverless';
 import {
 	forgetBrowserEventLoopImplementation,
 	getBrowserInstanceImplementation,
 	invokeWebhook,
-} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
 import {deleteTmpDir} from './helpers/clean-tmpdir';
 import {getCurrentRegionInFunctionImplementation} from './helpers/get-current-region';
 import {getFolderFiles} from './helpers/get-folder-files';

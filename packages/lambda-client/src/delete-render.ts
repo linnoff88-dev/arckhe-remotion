@@ -1,10 +1,10 @@
-import type {ProviderSpecifics} from '@remotion/serverless-client';
+import type {ProviderSpecifics} from '@arckhe-remotion/serverless-client';
 import {
 	getExpectedOutName,
 	getOverallProgressFromStorage,
 	rendersPrefix,
 	type CustomCredentials,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import type {AwsProvider} from './aws-provider';
 import {awsImplementation} from './aws-provider';
 import {cleanItems} from './clean-items';

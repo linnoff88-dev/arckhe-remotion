@@ -1,14 +1,14 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	CloudProvider,
 	ProviderSpecifics,
 	ServerlessPayload,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import {
 	ServerlessRoutines,
 	decompressInputProps,
 	internalGetOrCreateBucket,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
 import type {LaunchedBrowser} from '../get-browser-instance';
 import type {InsideFunctionSpecifics} from '../provider-implementation';
 import {checkVersionMismatch} from './check-version-mismatch';

@@ -3,7 +3,7 @@
  * @see [Documentation](https://www.remotion.dev/docs/studio/restart-studio)
  */
 
-import type {RestartStudioResponse} from '@remotion/studio-shared';
+import type {RestartStudioResponse} from '@arckhe-remotion/studio-shared';
 import {getRemotionEnvironment} from 'remotion';
 import {callApi} from '../components/call-api';
 

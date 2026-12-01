@@ -1,5 +1,5 @@
-import {parsePath, PathInternals, reduceInstructions} from '@remotion/paths';
-import {makeRect} from '@remotion/shapes';
+import {parsePath, PathInternals, reduceInstructions} from '@arckhe-remotion/paths';
+import {makeRect} from '@arckhe-remotion/shapes';
 import {
 	extrudeAndTransformElement,
 	interpolateMatrix4d,
@@ -12,7 +12,7 @@ import {
 	translateX,
 	translateY,
 	translateZ,
-} from '@remotion/svg-3d-engine';
+} from '@arckhe-remotion/svg-3d-engine';
 import {useRef} from 'react';
 import {interpolate} from 'remotion';
 import {Faces} from './Faces';

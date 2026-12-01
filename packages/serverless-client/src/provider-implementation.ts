@@ -1,4 +1,4 @@
-import type {LogLevel} from '@remotion/renderer';
+import type {LogLevel} from '@arckhe-remotion/renderer';
 import type {Readable} from 'node:stream';
 import type {DownloadBehavior} from 'remotion';
 import type {CustomCredentials, Privacy, ServerlessRoutines} from './constants';

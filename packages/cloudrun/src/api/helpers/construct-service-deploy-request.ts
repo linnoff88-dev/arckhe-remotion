@@ -1,5 +1,5 @@
 import type {google} from '@google-cloud/run/build/protos/protos';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 
 // taken from within the @google-cloud/run package, can't import it directly
 enum ExecutionEnvironment {

@@ -1,5 +1,5 @@
-import {RemotionRiveCanvas} from '@remotion/rive';
-import {focusDefaultPropsPath} from '@remotion/studio';
+import {RemotionRiveCanvas} from '@arckhe-remotion/rive';
+import {focusDefaultPropsPath} from '@arckhe-remotion/studio';
 import {useCallback} from 'react';
 import {AbsoluteFill, useVideoConfig} from 'remotion';
 

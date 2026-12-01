@@ -1,4 +1,4 @@
-import {getVideoMetadata} from '@remotion/media-utils';
+import {getVideoMetadata} from '@arckhe-remotion/media-utils';
 import type {CanvasContent} from 'remotion';
 import {staticFile} from 'remotion';
 import {getPreviewFileType} from '../components/Preview';

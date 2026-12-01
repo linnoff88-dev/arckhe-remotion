@@ -1,5 +1,5 @@
 /* eslint-disable no-console */
-import type {AudioOrVideoAsset} from 'remotion/no-react';
+import type {AudioOrVideoAsset} from 'arckhe-remotion/no-react';
 
 // An unsafe asset is an asset with looser types, which occurs
 // during construction of the asset list. Prefer the MediaAsset

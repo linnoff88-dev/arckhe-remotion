@@ -1,4 +1,4 @@
-import {PlayerInternals} from '@remotion/player';
+import {PlayerInternals} from '@arckhe-remotion/player';
 import React, {useCallback, useMemo, useRef, useState} from 'react';
 import {
 	INPUT_BACKGROUND,

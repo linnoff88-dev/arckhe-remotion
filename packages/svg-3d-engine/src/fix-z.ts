@@ -1,5 +1,5 @@
-import type {Instruction} from '@remotion/paths';
-import {reduceInstructions} from '@remotion/paths';
+import type {Instruction} from '@arckhe-remotion/paths';
+import {reduceInstructions} from '@arckhe-remotion/paths';
 import type {ThreeDReducedInstruction} from './3d-svg';
 import type {Vector4D} from './matrix';
 

@@ -1,4 +1,4 @@
-import type {UnsubscribeFromFileExistenceRequest} from '@remotion/studio-shared';
+import type {UnsubscribeFromFileExistenceRequest} from '@arckhe-remotion/studio-shared';
 import type {ApiHandler} from '../api-types';
 import {unsubscribeFromFileExistenceWatchers} from '../file-existence-watchers';
 

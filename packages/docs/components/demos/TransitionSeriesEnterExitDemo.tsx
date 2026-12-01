@@ -1,7 +1,7 @@
-import {linearTiming, TransitionSeries} from '@remotion/transitions';
-import {fade} from '@remotion/transitions/fade';
-import {slide} from '@remotion/transitions/slide';
-import {wipe} from '@remotion/transitions/wipe';
+import {linearTiming, TransitionSeries} from '@arckhe-remotion/transitions';
+import {fade} from '@arckhe-remotion/transitions/fade';
+import {slide} from '@arckhe-remotion/transitions/slide';
+import {wipe} from '@arckhe-remotion/transitions/wipe';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 

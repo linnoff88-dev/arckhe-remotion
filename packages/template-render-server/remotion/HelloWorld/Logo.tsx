@@ -8,7 +8,7 @@ import {
 import { Arc } from "./Arc";
 import { Atom } from "./Atom";
 import { z } from "zod";
-import { zColor } from "@remotion/zod-types";
+import { zColor } from "@arckhe-remotion/zod-types";
 
 export const myCompSchema2 = z.object({
   logoColor1: zColor(),

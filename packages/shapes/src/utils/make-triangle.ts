@@ -1,7 +1,7 @@
 // Copied from https://stackblitz.com/edit/react-triangle-svg?file=index.js
 
-import type {Instruction} from '@remotion/paths';
-import {serializeInstructions} from '@remotion/paths';
+import type {Instruction} from '@arckhe-remotion/paths';
+import {serializeInstructions} from '@arckhe-remotion/paths';
 import {joinPoints} from './join-points';
 import type {ShapeInfo} from './shape-info';
 

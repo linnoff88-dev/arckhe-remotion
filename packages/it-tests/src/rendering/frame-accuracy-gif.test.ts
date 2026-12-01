@@ -1,4 +1,4 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import execa from 'execa';
 import fs from 'fs';

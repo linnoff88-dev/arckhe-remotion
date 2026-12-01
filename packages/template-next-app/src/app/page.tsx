@@ -1,9 +1,9 @@
 "use client";
 
-import { Player } from "@remotion/player";
+import { Player } from "@arckhe-remotion/player";
 import type { NextPage } from "next";
 import React, { useMemo, useState } from "react";
-import { Main } from "../remotion/MyComp/Main";
+import { Main } from "../arckhe-remotion/MyComp/Main";
 import {
   CompositionProps,
   defaultMyCompProps,

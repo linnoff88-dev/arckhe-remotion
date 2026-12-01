@@ -6,7 +6,7 @@ import {
 	useRemotionEnvironment,
 	useVideoConfig,
 } from 'remotion';
-import {NoReactInternals} from 'remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {Texture} from 'three';
 
 export type UseOffthreadVideoTextureOptions = {

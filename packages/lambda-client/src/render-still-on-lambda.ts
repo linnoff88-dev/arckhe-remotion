@@ -4,8 +4,8 @@ import type {
 	DownloadBehavior,
 	StillImageFormat,
 	ToOptions,
-} from '@remotion/serverless-client';
-import {ServerlessRoutines} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
+import {ServerlessRoutines} from '@arckhe-remotion/serverless-client';
 
 import type {StorageClass} from '@aws-sdk/client-s3';
 import type {
@@ -14,8 +14,8 @@ import type {
 	Privacy,
 	ReceivedArtifact,
 	RenderStillFunctionResponsePayload,
-} from '@remotion/serverless-client';
-import {wrapWithErrorHandling} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';
+import {wrapWithErrorHandling} from '@arckhe-remotion/serverless-client';
 import {awsImplementation, type AwsProvider} from './aws-provider';
 import {DEFAULT_MAX_RETRIES} from './constants';
 import {getCloudwatchMethodUrl, getLambdaInsightsUrl} from './get-aws-urls';

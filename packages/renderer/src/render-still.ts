@@ -1,9 +1,9 @@
-import {LicensingInternals} from '@remotion/licensing';
+import {LicensingInternals} from '@arckhe-remotion/licensing';
 import fs, {statSync} from 'node:fs';
 import path from 'node:path';
 import type {_InternalTypes} from 'remotion';
-import type {VideoConfig} from 'remotion/no-react';
-import {NoReactInternals} from 'remotion/no-react';
+import type {VideoConfig} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'arckhe-remotion/no-react';
 import type {RenderMediaOnDownload} from './assets/download-and-map-assets-to-file';
 import {DEFAULT_BROWSER} from './browser';
 import type {BrowserExecutable} from './browser-executable';

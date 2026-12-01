@@ -1,14 +1,14 @@
-import {CliInternals} from '@remotion/cli';
-import {AwsProvider, LambdaClientInternals} from '@remotion/lambda-client';
+import {CliInternals} from '@arckhe-remotion/cli';
+import {AwsProvider, LambdaClientInternals} from '@arckhe-remotion/lambda-client';
 import {
 	DEFAULT_CLOUDWATCH_RETENTION_PERIOD,
 	DEFAULT_EPHEMERAL_STORAGE_IN_MB,
 	DEFAULT_MEMORY_SIZE,
 	DEFAULT_TIMEOUT,
-} from '@remotion/lambda-client/constants';
-import type {LogLevel} from '@remotion/renderer';
-import {FullClientSpecifics, ProviderSpecifics} from '@remotion/serverless';
-import {VERSION} from 'remotion/version';
+} from '@arckhe-remotion/lambda-client/constants';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {FullClientSpecifics, ProviderSpecifics} from '@arckhe-remotion/serverless';
+import {VERSION} from 'arckhe-remotion/version';
 import {internalDeployFunction} from '../../../api/deploy-function';
 import {validateCustomRoleArn} from '../../../shared/validate-custom-role-arn';
 import {validateTimeout} from '../../../shared/validate-timeout';

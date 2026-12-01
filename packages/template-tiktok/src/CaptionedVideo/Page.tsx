@@ -6,9 +6,9 @@ import {
   useVideoConfig,
 } from "remotion";
 import { TheBoldFont } from "../load-font";
-import { fitText } from "@remotion/layout-utils";
-import { makeTransform, scale, translateY } from "@remotion/animation-utils";
-import { TikTokPage } from "@remotion/captions";
+import { fitText } from "@arckhe-remotion/layout-utils";
+import { makeTransform, scale, translateY } from "@arckhe-remotion/animation-utils";
+import { TikTokPage } from "@arckhe-remotion/captions";
 
 const fontFamily = TheBoldFont;
 

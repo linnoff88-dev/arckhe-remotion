@@ -1,5 +1,5 @@
-import type {FrameRange} from '@remotion/renderer';
-import {RenderInternals} from '@remotion/renderer';
+import type {FrameRange} from '@arckhe-remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 
 let range: FrameRange | null = null;
 

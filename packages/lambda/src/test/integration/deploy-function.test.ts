@@ -1,9 +1,9 @@
 import {
 	LambdaClientInternals,
 	speculateFunctionName,
-} from '@remotion/lambda-client';
+} from '@arckhe-remotion/lambda-client';
 import {expect, test} from 'bun:test';
-import {VERSION} from 'remotion/version';
+import {VERSION} from 'arckhe-remotion/version';
 import {internalDeployFunction} from '../../api/deploy-function';
 import {mockFullClientSpecifics} from '../mock-implementation';
 import {

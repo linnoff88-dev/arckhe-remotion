@@ -1,4 +1,4 @@
-# @remotion/example-without-zod
+# @arckhe-remotion/example-without-zod
  
 ## Usage
  

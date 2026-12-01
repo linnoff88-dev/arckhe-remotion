@@ -1,4 +1,4 @@
-import {interpolatePath} from '@remotion/paths';
+import {interpolatePath} from '@arckhe-remotion/paths';
 import React from 'react';
 import {spring, useCurrentFrame, useVideoConfig} from 'remotion';
 

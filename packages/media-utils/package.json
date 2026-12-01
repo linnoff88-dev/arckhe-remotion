@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/media-utils"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/media-utils"
 	},
-	"name": "@remotion/media-utils",
+	"name": "@arckhe-remotion/media-utils",
 	"version": "4.0.417",
 	"description": "Utilities for working with media files",
 	"main": "dist/index.js",
@@ -15,11 +15,11 @@
 	"author": "Jonny Burger <jonny@remotion.dev>",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"dependencies": {
-		"@remotion/media-parser": "workspace:*",
-		"@remotion/webcodecs": "workspace:*",
+		"@arckhe-remotion/media-parser": "workspace:*",
+		"@arckhe-remotion/webcodecs": "workspace:*",
 		"remotion": "workspace:*",
 		"mediabunny": "catalog:"
 	},
@@ -28,7 +28,7 @@
 		"react-dom": ">=16.8.0"
 	},
 	"devDependencies": {
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"keywords": [

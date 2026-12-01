@@ -1,4 +1,4 @@
-import {audioBufferToDataUrl} from '@remotion/media-utils';
+import {audioBufferToDataUrl} from '@arckhe-remotion/media-utils';
 import {useCallback, useEffect, useState} from 'react';
 import {
 	AbsoluteFill,

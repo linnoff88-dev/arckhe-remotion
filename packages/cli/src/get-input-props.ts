@@ -1,4 +1,4 @@
-import type {LogLevel, LogOptions} from '@remotion/renderer';
+import type {LogLevel, LogOptions} from '@arckhe-remotion/renderer';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';

@@ -1,4 +1,4 @@
-import {getRemoteExampleVideo} from '@remotion/example-videos';
+import {getRemoteExampleVideo} from '@arckhe-remotion/example-videos';
 import {beforeAll, expect, test} from 'bun:test';
 import {mediaParserController} from '../controller/media-parser-controller';
 import {hasBeenAborted} from '../errors';

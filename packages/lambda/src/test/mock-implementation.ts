@@ -1,15 +1,15 @@
-import type {AwsProvider} from '@remotion/lambda-client';
+import type {AwsProvider} from '@arckhe-remotion/lambda-client';
 import {
 	LambdaClientInternals,
 	speculateFunctionName,
-} from '@remotion/lambda-client';
-import {openBrowser} from '@remotion/renderer';
+} from '@arckhe-remotion/lambda-client';
+import {openBrowser} from '@arckhe-remotion/renderer';
 import type {
 	FullClientSpecifics,
 	GetBrowserInstance,
 	InsideFunctionSpecifics,
 	InvokeWebhookParams,
-} from '@remotion/serverless';
+} from '@arckhe-remotion/serverless';
 import {Log} from '../cli/log';
 import {mockBundleSite} from './mocks/mock-bundle-site';
 import {mockCreateFunction} from './mocks/mock-create-function';

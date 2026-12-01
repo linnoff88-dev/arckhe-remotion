@@ -1,6 +1,6 @@
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {Templates} from '@remotion/promo-pages/dist/templates.js';
+import {Templates} from '@arckhe-remotion/promo-pages/dist/templates.js';
 import Layout from '@theme/Layout';
 import React from 'react';
 import {Seo} from '../../components/Seo';

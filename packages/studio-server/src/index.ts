@@ -1,10 +1,10 @@
-import {formatBytes} from '@remotion/studio-shared';
+import {formatBytes} from '@arckhe-remotion/studio-shared';
 export {
 	ApiRoutes,
 	CopyStillToClipboardRequest,
 	getDefaultOutLocation,
 	OpenInFileExplorerRequest,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 export type {
 	AggregateRenderProgress,
 	BundlingState,
@@ -21,7 +21,7 @@ export type {
 	RequiredChromiumOptions,
 	StitchingProgressInput,
 	UiOpenGlOptions,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 
 import {AnsiDiff} from './ansi-diff';
 import {openBrowser} from './better-opn';

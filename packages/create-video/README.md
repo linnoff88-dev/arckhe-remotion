@@ -1,4 +1,4 @@
-# @remotion/create-video
+# @arckhe-remotion/create-video
  
 Create a new Remotion project
  
@@ -10,7 +10,7 @@ Create a new Remotion project
 npm install create-video --save-exact
 ```
  
-When installing a Remotion package, make sure to align the version of all `remotion` and `@remotion/*` packages to the same version.
+When installing a Remotion package, make sure to align the version of all `remotion` and `@arckhe-remotion/*` packages to the same version.
 Remove the `^` character from the version number to use the exact version.
  
 ## Usage

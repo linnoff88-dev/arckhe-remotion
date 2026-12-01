@@ -1,4 +1,4 @@
-import {reevaluateComposition} from '@remotion/studio';
+import {reevaluateComposition} from '@arckhe-remotion/studio';
 import React, {useCallback} from 'react';
 import {AbsoluteFill} from 'remotion';
 

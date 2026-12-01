@@ -23,7 +23,7 @@ npx remotion render --image-format=png --pixel-format=yuva444p10le --codec=prore
 
 ```ts
 // remotion.config.ts
-import { Config } from "@remotion/cli/config";
+import { Config } from "@arckhe-remotion/cli/config";
 
 Config.setVideoImageFormat("png");
 Config.setPixelFormat("yuva444p10le");
@@ -72,7 +72,7 @@ npx remotion render --image-format=png --pixel-format=yuva420p --codec=vp9 MyCom
 
 ```ts
 // remotion.config.ts
-import { Config } from "@remotion/cli/config";
+import { Config } from "@arckhe-remotion/cli/config";
 
 Config.setVideoImageFormat("png");
 Config.setPixelFormat("yuva420p");

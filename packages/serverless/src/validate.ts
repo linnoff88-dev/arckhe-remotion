@@ -2,4 +2,4 @@ export {
 	validateDimension,
 	validateDurationInFrames,
 	validateFps,
-} from '@remotion/serverless-client';
+} from '@arckhe-remotion/serverless-client';

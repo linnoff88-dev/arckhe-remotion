@@ -1,4 +1,4 @@
-import {exampleVideos} from '@remotion/example-videos';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
 import {test} from 'bun:test';
 import {nodeReader} from '../node';
 import {parseMedia} from '../parse-media';

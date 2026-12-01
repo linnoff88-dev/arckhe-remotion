@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/test-utils"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/test-utils"
 	},
-	"name": "@remotion/test-utils",
+	"name": "@arckhe-remotion/test-utils",
 	"version": "4.0.417",
 	"main": "dist",
 	"sideEffects": false,
@@ -14,13 +14,13 @@
 	"contributors": [],
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"devDependencies": {
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"remotion": "workspace:*",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"private": true

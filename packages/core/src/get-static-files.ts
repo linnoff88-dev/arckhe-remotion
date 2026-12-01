@@ -34,7 +34,7 @@ const warnPlayerOnce = () => {
 export const getStaticFiles = (): StaticFile[] => {
 	if (ENABLE_V5_BREAKING_CHANGES) {
 		throw new Error(
-			'getStaticFiles() has moved into the `@remotion/studio` package. Update your imports.',
+			'getStaticFiles() has moved into the `@arckhe-remotion/studio` package. Update your imports.',
 		);
 	}
 

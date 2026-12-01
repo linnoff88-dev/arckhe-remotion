@@ -9,13 +9,13 @@ metadata:
 
 ## Prerequisites
 
-Install @remotion/layout-utils if it is not already installed:
+Install @arckhe-remotion/layout-utils if it is not already installed:
 
 ```bash
-npx remotion add @remotion/layout-utils # If project uses npm
-bunx remotion add @remotion/layout-utils # If project uses bun
-yarn remotion add @remotion/layout-utils # If project uses yarn
-pnpm exec remotion add @remotion/layout-utils # If project uses pnpm
+npx remotion add @arckhe-remotion/layout-utils # If project uses npm
+bunx remotion add @arckhe-remotion/layout-utils # If project uses bun
+yarn remotion add @arckhe-remotion/layout-utils # If project uses yarn
+pnpm exec remotion add @arckhe-remotion/layout-utils # If project uses pnpm
 ```
 
 ## Measuring text dimensions
@@ -23,7 +23,7 @@ pnpm exec remotion add @remotion/layout-utils # If project uses pnpm
 Use `measureText()` to calculate the width and height of text:
 
 ```tsx
-import { measureText } from "@remotion/layout-utils";
+import { measureText } from "@arckhe-remotion/layout-utils";
 
 const { width, height } = measureText({
   text: "Hello World",
@@ -40,7 +40,7 @@ Results are cached - duplicate calls return the cached result.
 Use `fitText()` to find the optimal font size for a container:
 
 ```tsx
-import { fitText } from "@remotion/layout-utils";
+import { fitText } from "@arckhe-remotion/layout-utils";
 
 const { fontSize } = fitText({
   text: "Hello World",
@@ -67,7 +67,7 @@ return (
 Use `fillTextBox()` to check if text exceeds a box:
 
 ```tsx
-import { fillTextBox } from "@remotion/layout-utils";
+import { fillTextBox } from "@arckhe-remotion/layout-utils";
 
 const box = fillTextBox({ maxBoxWidth: 400, maxLines: 3 });
 
@@ -90,7 +90,7 @@ for (const word of words) {
 **Load fonts first:** Only call measurement functions after fonts are loaded.
 
 ```tsx
-import { loadFont } from "@remotion/google-fonts/Inter";
+import { loadFont } from "@arckhe-remotion/google-fonts/Inter";
 
 const { fontFamily, waitUntilDone } = loadFont("normal", {
   weights: ["400"],

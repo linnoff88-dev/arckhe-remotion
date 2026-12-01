@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/web-renderer"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/web-renderer"
 	},
-	"name": "@remotion/web-renderer",
+	"name": "@arckhe-remotion/web-renderer",
 	"version": "4.0.417",
 	"main": "dist/index.js",
 	"type": "module",
@@ -19,16 +19,16 @@
 	"author": "Remotion <jonny@remotion.dev>",
 	"license": "UNLICENSED",
 	"dependencies": {
-		"@remotion/licensing": "workspace:*",
+		"@arckhe-remotion/licensing": "workspace:*",
 		"remotion": "workspace:*",
 		"mediabunny": "catalog:"
 	},
 	"devDependencies": {
 		"@react-three/fiber": "catalog:",
-		"@remotion/eslint-config-internal": "workspace:*",
-		"@remotion/player": "workspace:*",
-		"@remotion/media": "workspace:*",
-		"@remotion/three": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/player": "workspace:*",
+		"@arckhe-remotion/media": "workspace:*",
+		"@arckhe-remotion/three": "workspace:*",
 		"@types/three": "catalog:",
 		"@typescript/native-preview": "catalog:",
 		"@vitejs/plugin-react": "catalog:",

@@ -31,7 +31,7 @@ export const Re = () => {
 }
           `,
 		`
-import {Video} from '@remotion/media';
+import {Video} from '@arckhe-remotion/media';
 
 export const Re = () => {
   return (

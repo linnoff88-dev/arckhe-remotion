@@ -14,7 +14,7 @@ export const LicenseDisclaimer: React.FC = () => {
 				obtained to use this package.
 				<br /> In a future version of{' '}
 				<a>
-					<code>@remotion/webcodecs</code>
+					<code>@arckhe-remotion/webcodecs</code>
 				</a>
 				, this package will also require the purchase of a newly created
 				"WebCodecs Conversion Seat". <a href="/contact">Get in touch</a> with us

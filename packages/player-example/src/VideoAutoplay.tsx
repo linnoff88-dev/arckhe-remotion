@@ -1,4 +1,4 @@
-import {preloadAudio, preloadVideo} from '@remotion/preload';
+import {preloadAudio, preloadVideo} from '@arckhe-remotion/preload';
 import {
 	AbsoluteFill,
 	Html5Audio,

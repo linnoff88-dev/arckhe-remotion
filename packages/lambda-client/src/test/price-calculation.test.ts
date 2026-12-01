@@ -1,4 +1,4 @@
-import {estimatePriceFromMetadata} from '@remotion/serverless-client';
+import {estimatePriceFromMetadata} from '@arckhe-remotion/serverless-client';
 import {expect, test} from 'bun:test';
 import {awsImplementation} from '../aws-provider';
 

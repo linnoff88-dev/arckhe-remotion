@@ -1,6 +1,6 @@
-import {BundlerInternals} from '@remotion/bundler';
-import {exampleVideos} from '@remotion/example-videos';
-import {RenderInternals} from '@remotion/renderer';
+import {BundlerInternals} from '@arckhe-remotion/bundler';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import {expect, test} from 'bun:test';
 import {execSync} from 'node:child_process';
 import {copyFileSync, cpSync, readdirSync, rmSync} from 'node:fs';

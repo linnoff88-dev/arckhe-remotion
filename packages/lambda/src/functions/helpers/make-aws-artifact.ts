@@ -1,5 +1,5 @@
-import type {AwsProvider} from '@remotion/lambda-client';
-import type {MakeArtifactWithDetails} from '@remotion/serverless';
+import type {AwsProvider} from '@arckhe-remotion/lambda-client';
+import type {MakeArtifactWithDetails} from '@arckhe-remotion/serverless';
 
 export const makeAwsArtifact: MakeArtifactWithDetails<AwsProvider> = ({
 	region,

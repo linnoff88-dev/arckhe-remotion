@@ -1,4 +1,4 @@
-import {measureText} from '@remotion/layout-utils';
+import {measureText} from '@arckhe-remotion/layout-utils';
 import {
 	AXIS_LABEL_WIDTH,
 	PADDING_BOTTOM,

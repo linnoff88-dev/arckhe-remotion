@@ -1,4 +1,4 @@
-import type {RenderJob} from '@remotion/studio-shared';
+import type {RenderJob} from '@arckhe-remotion/studio-shared';
 import React, {
 	useCallback,
 	useContext,

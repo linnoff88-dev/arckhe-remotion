@@ -1,4 +1,4 @@
-import { measureText } from "@remotion/layout-utils";
+import { measureText } from "@arckhe-remotion/layout-utils";
 import React, { useMemo } from "react";
 import { TITLE_FONT } from "../../../config/fonts";
 import { FPS } from "../../../config/fps";

@@ -1,4 +1,4 @@
-# @remotion/compositor-linux-x64-gnu
+# @arckhe-remotion/compositor-linux-x64-gnu
  
 Linux x64 binary for the Remotion Rust code
  

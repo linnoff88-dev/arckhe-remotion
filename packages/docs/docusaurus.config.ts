@@ -266,7 +266,7 @@ const config: Config = {
 					path: 'docs',
 					sidebarPath: './sidebars.ts',
 					editUrl:
-						'https://github.com/remotion-dev/remotion/edit/main/packages/docs/',
+						'https://github.com/remotion-dev/arckhe-remotion/edit/main/packages/docs/',
 					showLastUpdateTime: true,
 					remarkPlugins: [remarkExportRaw],
 				},
@@ -276,7 +276,7 @@ const config: Config = {
 					showReadingTime: true,
 					// Please change this to your repo.
 					editUrl:
-						'https://github.com/remotion-dev/remotion/edit/main/packages/docs/blog/',
+						'https://github.com/remotion-dev/arckhe-remotion/edit/main/packages/docs/blog/',
 				},
 				theme: {
 					customCss: [require.resolve('./src/css/custom.css')],

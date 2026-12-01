@@ -10,7 +10,7 @@ export const licenseKeyOption = {
 	description: () => (
 		<>
 			License key for sending a usage event using{' '}
-			<code>@remotion/licensing</code>.
+			<code>@arckhe-remotion/licensing</code>.
 		</>
 	),
 	ssrName: 'licenseKey' as const,

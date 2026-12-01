@@ -1,4 +1,4 @@
-import {getLocationFromBuildError} from '@remotion/studio-shared';
+import {getLocationFromBuildError} from '@arckhe-remotion/studio-shared';
 import {expect, test} from 'bun:test';
 
 const message = "Cannot find module 'does not exist'";

@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import {
   compileCode as compile,
   type CompilationResult,
-} from "../remotion/compiler";
+} from "../arckhe-remotion/compiler";
 
 export interface AnimationState {
   code: string;

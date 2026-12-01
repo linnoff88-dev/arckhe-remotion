@@ -1,4 +1,4 @@
-import {DEFAULT_TIMELINE_TRACKS} from '@remotion/studio-shared';
+import {DEFAULT_TIMELINE_TRACKS} from '@arckhe-remotion/studio-shared';
 import React from 'react';
 import {TIMELINE_PADDING} from '../../helpers/timeline-layout';
 

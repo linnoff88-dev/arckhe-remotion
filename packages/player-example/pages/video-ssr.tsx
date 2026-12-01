@@ -1,5 +1,5 @@
-import {Video} from '@remotion/media';
-import {Player} from '@remotion/player';
+import {Video} from '@arckhe-remotion/media';
+import {Player} from '@arckhe-remotion/player';
 import React from 'react';
 
 const NewVideoTag: React.FC = () => {

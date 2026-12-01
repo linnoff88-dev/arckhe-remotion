@@ -1,5 +1,5 @@
-import type {LogLevel} from '@remotion/renderer';
-import {BrowserSafeApis} from '@remotion/renderer/client';
+import type {LogLevel} from '@arckhe-remotion/renderer';
+import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import path from 'path';
 import {loadConfig} from './get-config-file-name';
 import {makeHyperlink} from './hyperlinks/make-link';

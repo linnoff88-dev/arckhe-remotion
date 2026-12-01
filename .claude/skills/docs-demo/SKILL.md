@@ -5,7 +5,7 @@ description: Add an interactive demo to the Remotion documentation. Use when cre
 
 # Adding an Interactive Demo to Docs
 
-Interactive demos render a Remotion composition inline in documentation pages using `@remotion/player`. They live in `packages/docs/components/demos/`.
+Interactive demos render a Remotion composition inline in documentation pages using `@arckhe-remotion/player`. They live in `packages/docs/components/demos/`.
 
 ## Steps
 

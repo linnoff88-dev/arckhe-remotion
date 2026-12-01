@@ -4,7 +4,7 @@ import {
 	renderStill,
 	selectComposition,
 	StillImageFormat,
-} from '@remotion/renderer';
+} from '@arckhe-remotion/renderer';
 import {$} from 'bun';
 import {beforeAll, expect, test} from 'bun:test';
 import {execSync} from 'node:child_process';

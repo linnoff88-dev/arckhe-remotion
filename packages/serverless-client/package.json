@@ -1,8 +1,8 @@
 {
 	"repository": {
-		"url": "https://github.com/remotion-dev/remotion/tree/main/packages/serverless-client"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/tree/main/packages/serverless-client"
 	},
-	"name": "@remotion/serverless-client",
+	"name": "@arckhe-remotion/serverless-client",
 	"version": "4.0.417",
 	"main": "dist",
 	"sideEffects": false,
@@ -16,7 +16,7 @@
 	"contributors": [],
 	"license": "UNLICENSED",
 	"bugs": {
-		"url": "https://github.com/remotion-dev/remotion/issues"
+		"url": "https://github.com/remotion-dev/arckhe-remotion/issues"
 	},
 	"publishConfig": {
 		"access": "public"
@@ -24,9 +24,9 @@
 	"dependencies": {},
 	"devDependencies": {
 		"remotion": "workspace:*",
-		"@remotion/streaming": "workspace:*",
-		"@remotion/renderer": "workspace:*",
-		"@remotion/eslint-config-internal": "workspace:*",
+		"@arckhe-remotion/streaming": "workspace:*",
+		"@arckhe-remotion/renderer": "workspace:*",
+		"@arckhe-remotion/eslint-config-internal": "workspace:*",
 		"eslint": "catalog:"
 	},
 	"exports": {

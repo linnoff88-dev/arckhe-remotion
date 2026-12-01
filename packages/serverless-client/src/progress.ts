@@ -1,4 +1,4 @@
-import {NoReactAPIs} from '@remotion/renderer/pure';
+import {NoReactAPIs} from '@arckhe-remotion/renderer/pure';
 
 import {calculateChunkTimes} from './calculate-chunk-times';
 import type {CustomCredentials} from './constants';

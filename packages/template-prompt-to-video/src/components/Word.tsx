@@ -1,8 +1,8 @@
 import type React from "react";
 import { AbsoluteFill, interpolate, useVideoConfig } from "remotion";
-import { fitText } from "@remotion/layout-utils";
-import { makeTransform, scale, translateY } from "@remotion/animation-utils";
-import { loadFont } from "@remotion/google-fonts/BreeSerif";
+import { fitText } from "@arckhe-remotion/layout-utils";
+import { makeTransform, scale, translateY } from "@arckhe-remotion/animation-utils";
+import { loadFont } from "@arckhe-remotion/google-fonts/BreeSerif";
 
 export const Word: React.FC<{
   enterProgress: number;

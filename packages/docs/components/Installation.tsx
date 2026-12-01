@@ -18,7 +18,7 @@ const VersionWarning: React.FC<{
 		<>
 			This assumes you are currently using v{VERSION} of Remotion.
 			<br />
-			Also update <code>remotion</code> and all <code>`@remotion/*`</code>{' '}
+			Also update <code>remotion</code> and all <code>`@arckhe-remotion/*`</code>{' '}
 			packages to the same version.
 			<br />
 			Remove all <code>^</code> character in front of the version numbers of
@@ -56,12 +56,12 @@ export const Installation: React.FC<{
 	const pkgList = pkg.split(' ');
 
 	const allRemotionOnly = pkgList.every(
-		(p) => p.startsWith('@remotion/') || p === 'remotion',
+		(p) => p.startsWith('@arckhe-remotion/') || p === 'remotion',
 	);
 	const showRemotionCli =
 		allRemotionOnly &&
 		!pkgList.includes('remotion') &&
-		!pkgList.includes('@remotion/cli');
+		!pkgList.includes('@arckhe-remotion/cli');
 
 	const packages = pkgList
 		.map((p) => {

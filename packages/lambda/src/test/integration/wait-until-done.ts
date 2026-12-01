@@ -1,5 +1,5 @@
-import {ServerlessRoutines} from '@remotion/serverless';
-import {VERSION} from 'remotion/version';
+import {ServerlessRoutines} from '@arckhe-remotion/serverless';
+import {VERSION} from 'arckhe-remotion/version';
 import {mockImplementation} from '../mocks/mock-implementation';
 
 export const waitUntilDone = async (bucketName: string, renderId: string) => {

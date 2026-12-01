@@ -171,7 +171,7 @@ export default function DocBreadcrumbsWrapper(props: Props): ReactNode {
 	const handleConnectToCursor = useCallback(() => {
 		const config = {
 			command: 'npx',
-			args: ['@remotion/mcp@latest'],
+			args: ['@arckhe-remotion/mcp@latest'],
 		};
 		const base64Config = btoa(JSON.stringify(config));
 		const cursorUrl = `cursor://anysphere.cursor-deeplink/mcp/install?name=remotion-documentation&config=${base64Config}`;
@@ -182,7 +182,7 @@ export default function DocBreadcrumbsWrapper(props: Props): ReactNode {
 		const config = {
 			name: 'remotion-documentation',
 			command: 'npx',
-			args: ['@remotion/mcp@latest'],
+			args: ['@arckhe-remotion/mcp@latest'],
 		};
 		const vscodeUrl = `vscode:mcp/install?${encodeURIComponent(JSON.stringify(config))}`;
 		window.location.href = vscodeUrl;

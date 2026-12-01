@@ -10,7 +10,7 @@ const output = await build({
 	external: [
 		'react',
 		'remotion',
-		'remotion/no-react',
+		'arckhe-remotion/no-react',
 		'react/jsx-runtime',
 		'zod',
 	],

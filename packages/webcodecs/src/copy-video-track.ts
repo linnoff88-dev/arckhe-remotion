@@ -2,7 +2,7 @@ import type {
 	MediaParserLogLevel,
 	MediaParserOnVideoSample,
 	MediaParserVideoTrack,
-} from '@remotion/media-parser';
+} from '@arckhe-remotion/media-parser';
 import type {MediaFn} from './create/media-fn';
 import type {ProgressTracker} from './create/progress-tracker';
 import {Log} from './log';

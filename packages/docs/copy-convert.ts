@@ -4,7 +4,7 @@ import path from 'path';
 // @ts-ignore outside project
 import * as seo from '../convert/app/seo';
 
-await $`bunx turbo "@remotion/convert#build-spa"`;
+await $`bunx turbo "@arckhe-remotion/convert#build-spa"`;
 
 const dir = path.join(__dirname, '../convert/spa-dist/client');
 

@@ -1,8 +1,8 @@
-import {RenderInternals} from '@remotion/renderer';
+import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {
 	ApplyCodemodRequest,
 	ApplyCodemodResponse,
-} from '@remotion/studio-shared';
+} from '@arckhe-remotion/studio-shared';
 import {readFileSync, writeFileSync} from 'node:fs';
 import {
 	formatOutput,
