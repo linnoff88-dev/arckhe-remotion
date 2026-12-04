@@ -53,7 +53,7 @@ All parameters can be modified in `src/Root.tsx` or directly in the Studio sideb
 
 Then render your video by running clicking "Render" button in Remotion Studio.
 
-Check out the [Remotion docs](/docs/render/) for more rendering options.
+Check out the [Remotion docs](/docs) for more rendering options.
 
 ## Docs
 

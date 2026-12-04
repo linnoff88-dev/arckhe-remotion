@@ -33,7 +33,7 @@ crumb: '@arckhe-remotion/my-package'
 ## Language guidelines
 
 - **Keep it brief**: Developers don't like to read. Extra words cause information loss.
-- **Link to terminology**: Use [terminology](/docs/terminology) page for Remotion-specific terms.
+- **Link to terminology**: Use [terminology](/docs) page for Remotion-specific terms.
 - **Avoid emotions**: Remove filler like "Great! Let's move on..." - it adds no information.
 - **Separate into paragraphs**: Break up long sections.
 - **Address as "you"**: Not "we".

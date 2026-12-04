@@ -56,8 +56,8 @@ API Reference: [**remotion.dev/api**](https://www.remotion.dev/api)
 
 ## License
 
-Be aware of that Remotion has a special license and requires obtaining a company license in some cases. Read the [LICENSE](LICENSE.md) page for more information.
+Be aware of that Remotion has a special license and requires obtaining a company license in some cases. Read the [LICENSE](https://linnoff88-dev.github.io/arckhe-remotion/) page for more information.
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn about contributing to this project.
+Please read [https://linnoff88-dev.github.io/arckhe-remotion/](https://linnoff88-dev.github.io/arckhe-remotion/) to learn about contributing to this project.

@@ -18,7 +18,7 @@ Remove the `^` character from the version number to use the exact version.
 See the [documentation](https://remotion.dev/webcodecs) for more information.
 
 ## License
-This package is licensed under the [Remotion License](/docs/license).
+This package is licensed under the [Remotion License](/docs).
 We consider a team of 4 or more people a "company".
 
 **For "companies"**: A Remotion Company license needs to be obtained to use this package.
@@ -26,4 +26,4 @@ In a future version of `@arckhe-remotion/webcodecs`, this package will also requ
 
 **For individuals and teams up to 3**: You can use this package for free.
 
-This is a short, non-binding explanation of our license. See the [License](https://remotion.dev/docs/license) itself for more details.
+This is a short, non-binding explanation of our license. See the [License](https://remotion.dev/docs) itself for more details.

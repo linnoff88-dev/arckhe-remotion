@@ -10,7 +10,7 @@ The Dockerfile also bundles chromium and ffmpeg, and installs the [functions-fra
 
 ## GCP Artifact Registry
 
-The Artifact Registry in GCP is a place to store container images. The Remotion-dev project has been created in GCP as a central place to host a public registry which can be read from by anyone. In particular, it is read from in the [Remotion GCP API when deploying a new Cloud Run instance](../src/api/deploy-new-cloud-run.ts).
+The Artifact Registry in GCP is a place to store container images. The Remotion-dev project has been created in GCP as a central place to host a public registry which can be read from by anyone. In particular, it is read from in the [Remotion GCP API when deploying a new Cloud Run instance](https://linnoff88-dev.github.io/arckhe-remotion/).
 
 There are two folders in the registry, production and development. When uploading a new image using `node submit.mjs`, you need to pass `ARTIFACT_REGISTRY_ENV=development` or `ARTIFACT_REGISTRY_ENV=production` as detailed in the upload steps below.
 

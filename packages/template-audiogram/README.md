@@ -31,7 +31,7 @@ Run this:
 npx remotion render
 ```
 
-Or check out the [Remotion docs](/docs/render/). There are lots of ways to render.
+Or check out the [Remotion docs](/docs). There are lots of ways to render.
 
 ## Where to get a transcript?
 
@@ -65,7 +65,7 @@ If you supply a .srt, make sure to export subtitles that are segmented by word r
 ## Optimizing for long audio files
 
 If your audio is long, make sure to pass a `.wav` file as audio.  
-The template will use [`useWindowedAudioData()`](/docs/use-windowed-audio-data) to only fetch the data around the current time.
+The template will use [`useWindowedAudioData()`](/docs) to only fetch the data around the current time.
 
 Otherwise, the waveform of the whole audio needs to be fetched, which may be slow.
 

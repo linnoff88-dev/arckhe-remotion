@@ -29,7 +29,7 @@ MakeStories is a web based tool where you can create stories for websites. For c
 
 We started to build a Web Story builder for social media. For that reason we were looking for a rendering engine and that was when we came across Remotion. Now a Web Story created on MakeStories is compatible with any platform - Google as well as social media.
 
-![Screenshot of MakeStories' export feature](/img/makestories-export.png)
+![Screenshot of MakeStories' export feature](/)
 
 <p align="center"><em>MakeStories customers get two options to export their stories - either in AMP format to publish on Google or as MP4 to post to social media.</em></p>
 

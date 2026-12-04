@@ -80,7 +80,7 @@ Navigate to https://console.cloud.google.com/apis/library/texttospeech.googleapi
 
 You may be required to enable billing, by creating a billing account. (Be sure to also review the pricing tab)
 
-  <!-- ![Enable API](/assets/gcp-enable-api.png) -->
+  <!-- ![Enable API](/assets) -->
   <img src="assets/gcp-enable-api.png" alt="Enable API" width="450"/>
 
 https://user-images.githubusercontent.com/38887390/233017359-daadcd50-bd5b-42bb-81a4-dd8cfca48a79.mp4
@@ -92,13 +92,13 @@ https://user-images.githubusercontent.com/38887390/233017359-daadcd50-bd5b-42bb-
 - After API is enabled, go to **Credentials** (in the sidebar)
 
   <img src="assets/gcp-manage-api.png" alt="Manage API" width="450"/>
-  <!-- ![Manage API](/assets/gcp-manage-api.png) -->
+  <!-- ![Manage API](/assets) -->
 
 - Click **Create Credentials** and select **Service Account**.
 
   <img src="assets/gcp-create-credentials.png" alt="Create credentials" width="450"/>
 
-<!-- ![Create credentials](/assets/gcp-create-credentials.png) -->
+<!-- ![Create credentials](/assets) -->
 
 - Fill relevant fields, select the _Basic_ role of **_Owner_**, and skip the other optional fields if not required.
 

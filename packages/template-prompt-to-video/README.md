@@ -33,7 +33,7 @@ npm run dev
 npx remotion render
 ```
 
-Or check out the [Remotion docs](/docs/render/). There are lots of ways to render.
+Or check out the [Remotion docs](/docs). There are lots of ways to render.
 
 ## Creating a new story
 
