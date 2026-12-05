@@ -399,5 +399,5 @@ Remotion requer licença comercial para alguns usos empresariais. Veja [LICENSE.
 
 <p align="center">
   Feito com ❤️ pelo time <a href="https://remotion.dev">Remotion</a><br>
-  Fork mantido por <a href="https://github.com/linnoff88-dev">ARCKHÉ AI</a>
+  Fork mantido por <a href="https://github.com/linnoff88-dev">Arckhé</a>
 </p>

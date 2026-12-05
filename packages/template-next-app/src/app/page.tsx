@@ -47,7 +47,7 @@ const Home: NextPage = () => {
   return (
     <div>
       <div style={container}>
-        <div className="cARCKHÉtics" style={outer}>
+        <div className="cinematics" style={outer}>
           <Player
             component={Main}
             inputProps={inputProps}

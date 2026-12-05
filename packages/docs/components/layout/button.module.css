@@ -1,18 +1,1 @@
-.buttoncontainer {
-  border-radius: 8px;
-  font-weight: bold;
-  appearance: none;
-  border: 2px solid black;
-  border-bottom: 4px solid black;
-  font: inherit;
-  font-weight: bold;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  transition: background-color 0.1s;
-}
-
-.buttoncontainer:not([disabled]):hover {
-  background-color: var(--hover-color) !important;
-}
+.buttoncontainer{align-items:center;appearance:none;border:solid #000;border-radius:8px;border-width:2px 2px 4px;display:flex;flex-direction:row;font:inherit;font-weight:700;justify-content:center;transition:background-color .1s}.buttoncontainer:not([disabled]):hover{background-color:var(--hover-color)!important}

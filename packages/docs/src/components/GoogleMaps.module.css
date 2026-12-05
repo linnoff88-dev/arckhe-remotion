@@ -1,8 +1,1 @@
-.mapContainer {
-	display: flex;
-	margin-top: 50px;
-	margin-bottom: 20px;
-	justify-content: center;
-	align-items: center;
-	width: 100%;
-}
+.mapContainer{align-items:center;display:flex;justify-content:center;margin-bottom:20px;margin-top:50px;width:100%}
