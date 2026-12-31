@@ -3,7 +3,7 @@ import type {RenderProgress} from '@arckhe-remotion/lambda-client/constants';
 import {RenderInternals} from '@arckhe-remotion/renderer';
 import type {CloudProvider, ReceivedArtifact} from '@arckhe-remotion/serverless';
 import {truthy} from '@arckhe-remotion/serverless';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 
 type LambdaInvokeProgress = {
 	totalLambdas: number | null;

@@ -1,5 +1,5 @@
 import {expect, test} from '@playwright/test';
-import {WEBCODECS_TIMESCALE} from '@remotion/media-parser';
+import {WEBCODECS_TIMESCALE} from '@arckhe-remotion/media-parser';
 import path from 'path';
 import type {ViteDevServer} from 'vite';
 import {createServer} from 'vite';

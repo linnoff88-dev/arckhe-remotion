@@ -1,4 +1,4 @@
-import {remotionFlatConfig} from '@remotion/eslint-config-internal';
+import {remotionFlatConfig} from '@arckhe-remotion/eslint-config-internal';
 
 const config = remotionFlatConfig({react: true});
 
@@ -32,7 +32,7 @@ export default {
 						allowTypeImports: true,
 					},
 					{
-						name: '@remotion/zod-types',
+						name: '@arckhe-remotion/zod-types',
 						message: 'Can only import @remotion/zod-types as a type',
 						allowTypeImports: true,
 					},

@@ -1,4 +1,4 @@
-import {remotionFlatConfig} from '@remotion/eslint-config-internal';
+import {remotionFlatConfig} from '@arckhe-remotion/eslint-config-internal';
 
 const config = remotionFlatConfig({react: true});
 

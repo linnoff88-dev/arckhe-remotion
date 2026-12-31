@@ -1,6 +1,6 @@
-import {exampleVideos} from '@remotion/example-videos';
-import {parseMedia} from '@remotion/media-parser';
-import {nodeReader} from '@remotion/media-parser/node';
+import {exampleVideos} from '@arckhe-remotion/example-videos';
+import {parseMedia} from '@arckhe-remotion/media-parser';
+import {nodeReader} from '@arckhe-remotion/media-parser/node';
 import assert from 'node:assert';
 import {test} from 'node:test';
 

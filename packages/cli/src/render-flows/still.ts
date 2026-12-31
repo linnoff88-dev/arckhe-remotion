@@ -18,7 +18,7 @@ import type {
 import type {BrowserDownloadState} from '@arckhe-remotion/studio-shared';
 import {existsSync, mkdirSync} from 'node:fs';
 import path from 'node:path';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {defaultBrowserDownloadProgress} from '../browser-download-bar';
 import {chalk} from '../chalk';
 import {registerCleanupJob} from '../cleanup-before-quit';

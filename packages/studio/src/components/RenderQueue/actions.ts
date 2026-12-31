@@ -21,7 +21,7 @@ import type {
 	VisualControlChange,
 } from '@arckhe-remotion/studio-shared';
 import type {_InternalTypes} from 'remotion';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {callApi} from '../call-api';
 
 export const addStillRenderJob = ({

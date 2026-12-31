@@ -1,6 +1,6 @@
 import {rmSync, writeFileSync} from 'fs';
 import {join} from 'path';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import {callFf} from './call-ffmpeg';
 import type {LogLevel} from './log-level';
 import {Log} from './logger';

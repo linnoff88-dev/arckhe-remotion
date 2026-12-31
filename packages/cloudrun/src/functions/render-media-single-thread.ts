@@ -6,8 +6,8 @@ import type {
 	RenderMediaOnProgress,
 } from '@arckhe-remotion/renderer';
 import {RenderInternals} from '@arckhe-remotion/renderer';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
-import {VERSION} from 'arckhe-remotion/version';
+import {NoReactInternals} from 'remotion/no-react';
+import {VERSION} from 'remotion/version';
 import {randomHash} from '../shared/random-hash';
 import {getCompositionFromBody} from './helpers/get-composition-from-body';
 import {getDownloadBehaviorSetting} from './helpers/get-download-behavior-setting';

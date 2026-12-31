@@ -1,6 +1,6 @@
-import {enableScss} from '@remotion/enable-scss';
-import {enableSkia} from '@remotion/skia/enable';
-import {enableTailwind} from '@remotion/tailwind-v4';
+import {enableScss} from '@arckhe-remotion/enable-scss';
+import {enableSkia} from '@arckhe-remotion/skia/enable';
+import {enableTailwind} from '@arckhe-remotion/tailwind-v4';
 
 import path from 'node:path';
 
@@ -15,34 +15,34 @@ const resolveCwd = (p) => {
 // this is so the studio live reloads when the CJS modules are changed
 // probably a bad idea and we should slowly get rid of the ones which compile MJS with turbo
 const aliases = {
-	'@remotion/gif': resolveCwd('@remotion/gif'),
-	'@remotion/layout-utils': resolveCwd('@remotion/layout-utils'),
-	'@remotion/lottie': resolveCwd('@remotion/lottie'),
-	'@remotion/media-utils': resolveCwd('@remotion/media-utils'),
-	'@remotion/motion-blur': resolveCwd('@remotion/motion-blur'),
-	'@remotion/noise': resolveCwd('@remotion/noise'),
-	'@remotion/paths': resolveCwd('@remotion/paths'),
-	'@remotion/fonts': resolveCwd('@remotion/fonts'),
-	'@remotion/player': resolveCwd('@remotion/player'),
-	'@remotion/preload': resolveCwd('@remotion/preload'),
-	'@remotion/rive': resolveCwd('@remotion/rive'),
-	'@remotion/shapes': resolveCwd('@remotion/shapes'),
-	'@remotion/animated-emoji': resolveCwd('@remotion/animated-emoji'),
-	'@remotion/skia': resolveCwd('@remotion/skia'),
-	'@remotion/three': resolveCwd('@remotion/three'),
-	'@remotion/transitions/fade': resolveCwd('@remotion/transitions/fade'),
-	'@remotion/transitions/slide': resolveCwd('@remotion/transitions/slide'),
-	'@remotion/transitions/flip': resolveCwd('@remotion/transitions/flip'),
-	'@remotion/transitions/clock-wipe': resolveCwd(
-		'@remotion/transitions/clock-wipe',
+	'@arckhe-remotion/gif': resolveCwd('@arckhe-remotion/gif'),
+	'@arckhe-remotion/layout-utils': resolveCwd('@arckhe-remotion/layout-utils'),
+	'@arckhe-remotion/lottie': resolveCwd('@arckhe-remotion/lottie'),
+	'@arckhe-remotion/media-utils': resolveCwd('@arckhe-remotion/media-utils'),
+	'@arckhe-remotion/motion-blur': resolveCwd('@arckhe-remotion/motion-blur'),
+	'@arckhe-remotion/noise': resolveCwd('@arckhe-remotion/noise'),
+	'@arckhe-remotion/paths': resolveCwd('@arckhe-remotion/paths'),
+	'@arckhe-remotion/fonts': resolveCwd('@arckhe-remotion/fonts'),
+	'@arckhe-remotion/player': resolveCwd('@arckhe-remotion/player'),
+	'@arckhe-remotion/preload': resolveCwd('@arckhe-remotion/preload'),
+	'@arckhe-remotion/rive': resolveCwd('@arckhe-remotion/rive'),
+	'@arckhe-remotion/shapes': resolveCwd('@arckhe-remotion/shapes'),
+	'@arckhe-remotion/animated-emoji': resolveCwd('@arckhe-remotion/animated-emoji'),
+	'@arckhe-remotion/skia': resolveCwd('@arckhe-remotion/skia'),
+	'@arckhe-remotion/three': resolveCwd('@arckhe-remotion/three'),
+	'@arckhe-remotion/transitions/fade': resolveCwd('@arckhe-remotion/transitions/fade'),
+	'@arckhe-remotion/transitions/slide': resolveCwd('@arckhe-remotion/transitions/slide'),
+	'@arckhe-remotion/transitions/flip': resolveCwd('@arckhe-remotion/transitions/flip'),
+	'@arckhe-remotion/transitions/clock-wipe': resolveCwd(
+		'@arckhe-remotion/transitions/clock-wipe',
 	),
-	'@remotion/transitions/wipe': resolveCwd('@remotion/transitions/wipe'),
-	'@remotion/transitions': resolveCwd('@remotion/transitions'),
-	'@remotion/zod-types': resolveCwd('@remotion/zod-types'),
+	'@arckhe-remotion/transitions/wipe': resolveCwd('@arckhe-remotion/transitions/wipe'),
+	'@arckhe-remotion/transitions': resolveCwd('@arckhe-remotion/transitions'),
+	'@arckhe-remotion/zod-types': resolveCwd('@arckhe-remotion/zod-types'),
 };
 
 /**
- * @typedef {import('@remotion/bundler').WebpackOverrideFn} WebpackOverrideFn
+ * @typedef {import('@arckhe-remotion/bundler').WebpackOverrideFn} WebpackOverrideFn
  */
 export const webpackOverride = (currentConfiguration) => {
 	const replaced = (() => {
@@ -55,7 +55,7 @@ export const webpackOverride = (currentConfiguration) => {
 					'..',
 					'example',
 					'node_modules',
-					'@remotion/babel-loader',
+					'@arckhe-remotion/babel-loader',
 				),
 			);
 			return replaceLoadersWithBabel(currentConfiguration);

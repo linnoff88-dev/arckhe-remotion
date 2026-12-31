@@ -12,7 +12,7 @@ import type {
 	FullClientSpecifics,
 	ProviderSpecifics,
 } from '@arckhe-remotion/serverless';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import {awsFullClientSpecifics} from '../functions/full-client-implementation';
 import {FUNCTION_ZIP_ARM64} from '../shared/function-zip-path';
 import {validateRuntimePreference} from '../shared/get-layers';

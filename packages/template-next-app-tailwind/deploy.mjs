@@ -2,7 +2,7 @@ import {
   deployFunction,
   deploySite,
   getOrCreateBucket,
-} from "@remotion/lambda";
+} from "@arckhe-remotion/lambda";
 import dotenv from "dotenv";
 import path from "path";
 import { DISK, RAM, REGION, SITE_NAME, TIMEOUT } from "./config.mjs";

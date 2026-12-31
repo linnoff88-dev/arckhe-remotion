@@ -1,6 +1,6 @@
 import {useContext, useMemo} from 'react';
 import {Internals} from 'remotion';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {restartStudio} from '../api/restart-studio';
 import {askAiModalRef} from '../components/AskAiModal';
 import type {Menu} from '../components/Menu/MenuItem';

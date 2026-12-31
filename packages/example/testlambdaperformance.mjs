@@ -2,7 +2,7 @@ import {
 	getFunctions,
 	getRenderProgress,
 	renderMediaOnLambda,
-} from '@remotion/lambda/client';
+} from '@arckhe-remotion/lambda/client';
 import assert from 'assert';
 import {config} from 'dotenv';
 

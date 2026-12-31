@@ -1,4 +1,4 @@
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 
 let stillFrame = 0;
 

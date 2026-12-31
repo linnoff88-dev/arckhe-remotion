@@ -12,7 +12,7 @@ import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import type {ProviderSpecifics} from '@arckhe-remotion/serverless';
 import {validatePrivacy} from '@arckhe-remotion/serverless';
 import path from 'path';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {internalDownloadMedia} from '../../api/download-media';
 import {validateMaxRetries} from '../../shared/validate-retries';
 import {parsedLambdaCli} from '../args';

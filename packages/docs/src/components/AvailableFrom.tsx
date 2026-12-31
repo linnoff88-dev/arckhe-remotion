@@ -1,5 +1,5 @@
 import React from 'react';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 
 const link: React.CSSProperties = {
 	textDecoration: 'none',

@@ -1,5 +1,5 @@
-import {bundle} from '@remotion/bundler';
-import {renderMedia, selectComposition} from '@remotion/renderer';
+import {bundle} from '@arckhe-remotion/bundler';
+import {renderMedia, selectComposition} from '@arckhe-remotion/renderer';
 import {createRequire} from 'node:module';
 
 const require = createRequire(import.meta.url);

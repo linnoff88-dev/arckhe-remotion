@@ -1,7 +1,7 @@
 const assert = require("assert");
 const { interpolate } = require("remotion");
 const { Player } = require("@arckhe-remotion/player");
-const { VERSION } = require("arckhe-remotion/version");
+const { VERSION } = require("remotion/version");
 const { enableSkia } = require("@arckhe-remotion/skia/enable");
 const { Gif } = require("@arckhe-remotion/gif");
 const { CameraMotionBlur } = require("@arckhe-remotion/motion-blur");

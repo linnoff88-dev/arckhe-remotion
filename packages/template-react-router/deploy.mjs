@@ -2,7 +2,7 @@ import {
   deploySite,
   getOrCreateBucket,
   deployFunction,
-} from "@remotion/lambda";
+} from "@arckhe-remotion/lambda";
 import dotenv from "dotenv";
 import path from "path";
 import {

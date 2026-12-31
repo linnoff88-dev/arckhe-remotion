@@ -3,7 +3,7 @@ import {
 	speculateFunctionName,
 } from '@arckhe-remotion/lambda-client';
 import {expect, test} from 'bun:test';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import {internalDeployFunction} from '../../api/deploy-function';
 import {mockFullClientSpecifics} from '../mock-implementation';
 import {

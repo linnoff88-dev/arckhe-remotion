@@ -4,7 +4,7 @@ import type {
 	FunctionInfo,
 	GetFunctions,
 } from '@arckhe-remotion/serverless';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 
 export let mockFunctionsStore: (FunctionInfo & {
 	region: AwsRegion;

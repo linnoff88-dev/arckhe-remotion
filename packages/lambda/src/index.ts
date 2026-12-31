@@ -37,7 +37,7 @@ import {
 	validateWebhookSignature,
 } from '@arckhe-remotion/lambda-client';
 import type {FunctionInfo} from '@arckhe-remotion/serverless';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import type {DeleteSiteInput, DeleteSiteOutput} from './api/delete-site';
 import {deleteSite} from './api/delete-site';
 import type {

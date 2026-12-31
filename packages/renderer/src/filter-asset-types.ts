@@ -3,7 +3,7 @@ import type {
 	AudioOrVideoAsset,
 	InlineAudioAsset,
 	TRenderAsset,
-} from 'arckhe-remotion/no-react';
+} from 'remotion/no-react';
 import type {EmittedArtifact} from './serialize-artifact';
 import {truthy} from './truthy';
 

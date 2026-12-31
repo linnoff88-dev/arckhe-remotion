@@ -1,6 +1,7 @@
 import {$, build} from 'bun';
+import path from 'node:path';
 
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 
 if (process.env.NODE_ENV !== 'production') {
 	throw new Error('This script must be run using NODE_ENV=production');
@@ -58,7 +59,10 @@ if (!result.success) {
 }
 
 for (const output of result.outputs) {
-	await Bun.write('dist/' + output.path, await output.text());
+	const target = path.isAbsolute(output.path)
+		? output.path
+		: path.join('dist', output.path);
+	await Bun.write(target, await output.text());
 }
 
 export {};

@@ -1,6 +1,6 @@
 import {ServerlessRoutines} from '@arckhe-remotion/serverless';
 import {expect, test} from 'bun:test';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import {mockImplementation} from '../mocks/mock-implementation';
 
 test('Call function locally', async () => {

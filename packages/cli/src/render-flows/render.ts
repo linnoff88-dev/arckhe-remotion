@@ -39,7 +39,7 @@ import fs, {existsSync} from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import type {_InternalTypes} from 'remotion';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {defaultBrowserDownloadProgress} from '../browser-download-bar';
 import {chalk} from '../chalk';
 import {ConfigInternals} from '../config';

@@ -1,7 +1,7 @@
 import type {ChromiumOptions, LogLevel} from '@arckhe-remotion/renderer';
 import {RenderInternals} from '@arckhe-remotion/renderer';
 import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {defaultBrowserDownloadProgress} from './browser-download-bar';
 import {registerCleanupJob} from './cleanup-before-quit';
 import {getRendererPortFromConfigFileAndCliFlag} from './config/preview-server';

@@ -7,7 +7,7 @@ import {AwsProvider} from '@arckhe-remotion/lambda-client';
 import {BINARY_NAME} from '@arckhe-remotion/lambda-client/constants';
 import type {ProviderSpecifics} from '@arckhe-remotion/serverless';
 import {internalGetOrCreateBucket, type Privacy} from '@arckhe-remotion/serverless';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {awsFullClientSpecifics} from '../../../functions/full-client-implementation';
 import {LambdaInternals} from '../../../internals';
 import {validateSiteName} from '../../../shared/validate-site-name';

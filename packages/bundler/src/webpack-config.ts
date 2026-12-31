@@ -1,7 +1,7 @@
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import ReactDOM from 'react-dom';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import type {Configuration} from 'webpack';
 import webpack, {ProgressPlugin} from 'webpack';
 import {CaseSensitivePathsPlugin} from './case-sensitive-paths';

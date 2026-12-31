@@ -1,4 +1,4 @@
-import { getAvailableFonts } from "@remotion/google-fonts";
+import { getAvailableFonts } from "@arckhe-remotion/google-fonts";
 import sortBy from "lodash.sortby";
 import prettier from "prettier";
 
@@ -34,7 +34,7 @@ const remotionList = topFonts.map((t) => {
   const { importName } = availableFonts.find((f) => f.fontFamily === t.family);
   return `{family: "${t.family}", load: () => import("@remotion/google-fonts/${importName}") as Promise<GoogleFont>},`;
 });
-const js = `import type {GoogleFont} from '@remotion/google-fonts';\n\nexport const top${amount} = [${remotionList.join(
+const js = `import type {GoogleFont} from '@arckhe-remotion/google-fonts';\n\nexport const top${amount} = [${remotionList.join(
   "",
 )}]`;
 const prettified = await prettier.format(js, {

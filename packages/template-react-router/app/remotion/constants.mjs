@@ -12,6 +12,6 @@ export const SITE_NAME = "remotion-react-router-example-" + VERSION;
 
 /**
  * Use autocomplete to get a list of available regions.
- * @type {import('@remotion/lambda').AwsRegion}
+ * @type {import('@arckhe-remotion/lambda').AwsRegion}
  */
 export const REGION = "us-east-1";

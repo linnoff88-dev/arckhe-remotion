@@ -1,4 +1,4 @@
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import type {Page} from './browser/BrowserPage';
 import {DEFAULT_TIMEOUT} from './browser/TimeoutSettings';
 import {gotoPageOrThrow} from './goto-page-or-throw';

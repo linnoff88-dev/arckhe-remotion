@@ -8,7 +8,7 @@ import {
 } from '@arckhe-remotion/lambda-client/constants';
 import type {LogLevel} from '@arckhe-remotion/renderer';
 import {FullClientSpecifics, ProviderSpecifics} from '@arckhe-remotion/serverless';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import {internalDeployFunction} from '../../../api/deploy-function';
 import {validateCustomRoleArn} from '../../../shared/validate-custom-role-arn';
 import {validateTimeout} from '../../../shared/validate-timeout';

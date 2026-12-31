@@ -1,4 +1,4 @@
-import {remotionFlatConfig} from '@remotion/eslint-config-internal';
+import {remotionFlatConfig} from '@arckhe-remotion/eslint-config-internal';
 
 const config = remotionFlatConfig({react: false});
 
@@ -13,7 +13,7 @@ export default [
 			'no-restricted-imports': [
 				'error',
 				{
-					patterns: ['@remotion/cli', '@remotion/*/src/*', 'remotion/src/*'],
+					patterns: ['@arckhe-remotion/cli', '@remotion/*/src/*', 'remotion/src/*'],
 					paths: ['remotion', 'react', 'react-dom'],
 				},
 			],

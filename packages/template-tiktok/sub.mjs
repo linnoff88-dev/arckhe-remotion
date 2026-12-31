@@ -19,7 +19,7 @@ import {
   installWhisperCpp,
   transcribe,
   toCaptions,
-} from "@remotion/install-whisper-cpp";
+} from "@arckhe-remotion/install-whisper-cpp";
 
 const extractToTempAudioFile = (fileToTranscribe, tempOutFile) => {
   // Extracting audio from mp4 and save it as 16khz wav file

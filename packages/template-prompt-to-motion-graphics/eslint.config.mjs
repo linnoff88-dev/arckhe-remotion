@@ -1,6 +1,6 @@
 import js from "@eslint/js";
 import nextPlugin from "@next/eslint-plugin-next";
-import remotion from "@remotion/eslint-plugin";
+import remotion from "@arckhe-remotion/eslint-plugin";
 import tseslint from "typescript-eslint";
 
 // Build Next.js recommended rules and an "off" map for overrides

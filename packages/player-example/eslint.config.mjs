@@ -1,3 +1,3 @@
-import {config} from '@remotion/eslint-config-flat';
+import {config} from '@arckhe-remotion/eslint-config-flat';
 
 export default config;

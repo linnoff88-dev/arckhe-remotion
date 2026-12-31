@@ -4,7 +4,7 @@ import type {ChromiumOptions, LogLevel} from '@arckhe-remotion/renderer';
 import {RenderInternals} from '@arckhe-remotion/renderer';
 import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import path from 'path';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
+import {NoReactInternals} from 'remotion/no-react';
 import {internalDownloadMedia} from '../../../api/download-media';
 
 import {

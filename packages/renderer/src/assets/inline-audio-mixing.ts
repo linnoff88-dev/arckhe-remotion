@@ -1,6 +1,6 @@
 import fs, {writeSync} from 'node:fs';
 import path from 'node:path';
-import type {InlineAudioAsset} from 'arckhe-remotion/no-react';
+import type {InlineAudioAsset} from 'remotion/no-react';
 import {deleteDirectory} from '../delete-directory';
 import type {LogLevel} from '../log-level';
 import type {CancelSignal} from '../make-cancel-signal';

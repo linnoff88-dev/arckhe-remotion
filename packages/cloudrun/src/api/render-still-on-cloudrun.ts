@@ -5,8 +5,8 @@ import type {
 } from '@arckhe-remotion/renderer';
 import {BrowserSafeApis} from '@arckhe-remotion/renderer/client';
 import {wrapWithErrorHandling} from '@arckhe-remotion/renderer/error-handling';
-import {NoReactInternals} from 'arckhe-remotion/no-react';
-import {VERSION} from 'arckhe-remotion/version';
+import {NoReactInternals} from 'remotion/no-react';
+import {VERSION} from 'remotion/version';
 import type {z} from 'zod';
 import type {Privacy} from '../defaults';
 import type {

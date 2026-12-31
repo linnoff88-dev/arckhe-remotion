@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 
 type Environment = 'development' | 'production';
 

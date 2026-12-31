@@ -5,7 +5,7 @@ import {
 	type InstallPackageResponse,
 } from '@arckhe-remotion/studio-shared';
 import {spawn} from 'node:child_process';
-import {VERSION} from 'arckhe-remotion/version';
+import {VERSION} from 'remotion/version';
 import {getInstallCommand} from '../../helpers/install-command';
 import type {ApiHandler} from '../api-types';
 import {getPackageManager, lockFilePaths} from '../get-package-manager';

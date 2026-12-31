@@ -16,7 +16,7 @@ const external = [
 	'@arckhe-remotion/renderer/error-handling',
 	'source-map',
 	'zod',
-	'arckhe-remotion/no-react',
+	'remotion/no-react',
 	'react/jsx-runtime',
 ];
 
